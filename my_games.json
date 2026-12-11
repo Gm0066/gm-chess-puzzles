@@ -1,0 +1,12 @@
+[
+{"id":"MG01","fen":"4rrk1/4ppb1/p1p1n2p/1p2PB2/7B/5Q2/qP1R1PP1/4R1K1 w - - 1 23","solution":["f5b1","a2b1","e1b1"],"theme":"trappedPiece"},
+{"id":"MG02","fen":"5rk1/5p2/Q3p2p/1p6/3bB3/5P2/1Pr1K1P1/4B3 w - - 5 32","solution":["e4c2"],"theme":"hangingPiece"},
+{"id":"MG03","fen":"5Q2/5p2/4pk2/6r1/1B1rB3/1K3P1p/1P6/8 w - - 2 42","solution":["b4e7","f6e5","f8b8","d4d6","b8d6"],"theme":"mateIn3"},
+{"id":"MG04","fen":"r2qk2r/ppp1nppp/1bnpb3/4p3/2PPP3/4BN2/PP1Q1PPP/RN2KB1R w KQkq - 1 8","solution":["d4d5"],"theme":"fork"},
+{"id":"MG05","fen":"rn2r1k1/pp4pp/8/q1p5/2PpnBP1/P7/2PN2PP/R2QKB1R b KQ - 0 15","solution":["e4c3"],"theme":"discoveredCheck"},
+{"id":"MG06","fen":"r1bk1b1r/pp3p2/4pp1p/2n4B/7B/8/PPP2PPP/R3K1NR w KQ - 0 12","solution":["h4f6"],"theme":"fork"},
+{"id":"MG07","fen":"8/ppk3r1/3b2bp/2n5/2BR4/5p2/PPP3PP/2KR4 b - - 1 23","solution":["f3g2"],"theme":"hangingPiece"},
+{"id":"MG08","fen":"5rk1/pR1n1ppp/8/4P3/N2p1Pq1/5R2/4K3/8 b - - 1 28","solution":["g4g2","f3f2","g2b7"],"theme":"exposedKing"},
+{"id":"MG09","fen":"2r3k1/p2n1ppp/8/2NKP3/1q3P2/8/8/8 b - - 5 33","solution":["d7b6","d5d6","b4c5"],"theme":"mateIn2"},
+{"id":"MG10","fen":"8/5k2/2b5/p6p/p1pq1pp1/8/8/5K2 b - - 1 47","solution":["d4d1","f1f2","g4g3"],"theme":"mateIn2"}
+]

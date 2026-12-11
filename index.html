@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16181d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GM Puzzles">
+<title>GM Puzzles: daily 10 minutes</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <!-- HOME -->
+  <section id="home" class="screen">
+    <header class="brand">GM Puzzles</header>
+    <div class="cards">
+      <div class="stat"><span class="big" id="h-streak">0</span><span>day streak</span></div>
+      <div class="stat"><span class="big" id="h-rating">600</span><span>puzzle rating</span></div>
+    </div>
+    <p id="h-today" class="muted center"></p>
+    <button id="btn-start" class="primary huge">Start today's 10 minutes</button>
+    <button id="btn-speed" class="secondary"></button>
+    <p id="h-mg" class="muted center small"></p>
+  </section>
+
+  <!-- SESSION -->
+  <section id="session" class="screen hidden">
+    <div class="topbar">
+      <button class="icon" id="btn-quit" aria-label="Quit session">✕</button>
+      <span id="s-phase" class="phase"></span>
+      <span id="s-clock" class="clock">10:00</span>
+    </div>
+    <div id="s-warm" class="panel hidden">
+      <h2>Blunder check</h2>
+      <ol class="questions">
+        <li>What are all the checks, captures and threats?</li>
+        <li>What did my opponent's last move attack?</li>
+        <li>What does my move leave undefended?</li>
+      </ol>
+      <p id="w-prompt" class="prompt"></p>
+    </div>
+    <div class="infobar" id="s-info">
+      <span id="s-counter"></span>
+      <span id="s-turn"></span>
+      <span id="s-ptimer" class="ptimer"></span>
+    </div>
+    <div id="board-wrap"><div id="board" class="board"></div></div>
+    <div id="s-result" class="panel hidden"></div>
+    <div class="actions" id="s-actions">
+      <button id="btn-hint" class="secondary" disabled>Hint (60s)</button>
+      <button id="btn-next" class="primary hidden">Next</button>
+      <button id="btn-warm-done" class="primary hidden">Start puzzles</button>
+      <button id="btn-warm-nothing" class="secondary hidden">Nothing is attacked</button>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section id="review" class="screen hidden">
+    <div class="topbar">
+      <span class="phase">Review</span>
+      <span id="r-clock" class="clock"></span>
+    </div>
+    <div id="r-summary" class="muted center"></div>
+    <div id="r-body"></div>
+    <button id="btn-finish" class="primary huge">Finish</button>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats" class="screen hidden">
+    <header class="brand">Stats</header>
+    <div id="st-body"></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="settings" class="screen hidden">
+    <header class="brand">Settings</header>
+    <div class="panel">
+      <h3>Back up your progress</h3>
+      <p class="muted small">Progress is saved in this browser only. Export it now and then, and import it on a new phone or after clearing Safari data.</p>
+      <button id="btn-export" class="secondary">Export progress</button>
+      <label class="secondary filebtn">Import progress<input type="file" id="inp-import" accept="application/json,.json"></label>
+    </div>
+    <div class="panel">
+      <h3>Install on your iPhone</h3>
+      <p class="muted small">In Safari, tap Share, then "Add to Home Screen". It opens full screen and works offline.</p>
+    </div>
+    <div class="panel">
+      <h3>Reset</h3>
+      <button id="btn-reset" class="danger">Reset all progress</button>
+    </div>
+    <p class="muted small center">Puzzles from the Lichess puzzle database (CC0). Rules by chess.js.</p>
+  </section>
+
+  <nav id="tabs">
+    <button data-go="home" class="active">Home</button>
+    <button data-go="stats">Stats</button>
+    <button data-go="settings">Settings</button>
+  </nav>
+  <div id="promo" class="promo hidden"></div>
+  <div id="toast" class="toast hidden"></div>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
