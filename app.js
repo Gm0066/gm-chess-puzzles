@@ -1,5 +1,7 @@
 import { Chess } from './chess.js';
 
+const VERSION = '2026-12-11.4';
+
 // ---------- constants from the spec ----------
 const SESSION_SECS = 600, WARM_END = 60, PUZZLE_END = 480, MAX_PUZZLES = 10;
 const SPEED_SECS = 180, HINT_AFTER = 60, TARGET_SECS = 45;
@@ -575,6 +577,7 @@ function bind() {
   };
   $('chk-timer').checked = !!S.showTimer;
   $('chk-timer').onchange = (e) => { S.showTimer = e.target.checked; save(); };
+  $('btn-update').onclick = () => location.reload();
   $('btn-reset').onclick = () => { if (confirm('Reset all progress? This cannot be undone.')) { S = freshState(); save(); toast('Progress reset'); show('home'); } };
 }
 function quit() { if (sess) { sess.clock && sess.clock.stop(); sess.cur = null; } sess = null; board.interactive = false; $('btn-next').textContent = 'Next'; show('home'); }
@@ -587,6 +590,20 @@ async function init() {
     for (const p of [...POOL, ...MG]) BYID[p.id] = p;
   } catch (e) { toast('Could not load puzzles', 5000); }
   show('home');
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  $('app-version').textContent = VERSION;
+  // pick up new versions automatically: when the app is reopened, check for an update and reload if one arrived
+  let hiddenAt = 0, reloading = false;
+  const safeReload = () => { if (!sess && !reloading) { reloading = true; location.reload(); } };
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').then((reg) => {
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+    }).catch(() => {});
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) safeReload(); });
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') hiddenAt = Date.now();
+    else if (hiddenAt && Date.now() - hiddenAt > 15 * 60 * 1000) safeReload();
+  });
 }
 init();
