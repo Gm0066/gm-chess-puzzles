@@ -244,11 +244,24 @@ function choosePromotion(color) {
 }
 
 // ---------- screens ----------
+// keep the whole session (board + buttons) on one screen without scrolling
+const STANDALONE = window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+function fitBoard() {
+  const sess = $('session'), wrap = $('board-wrap'); if (sess.classList.contains('hidden')) return;
+  wrap.style.width = '100%';
+  const res = $('s-result');
+  const others = sess.scrollHeight - wrap.offsetHeight - (res.classList.contains('hidden') ? 0 : res.offsetHeight + 8);
+  const safety = STANDALONE ? 16 : 90; // room for Safari's floating toolbar
+  const avail = window.innerHeight - others - safety - 24;
+  wrap.style.width = Math.max(220, Math.min(sess.clientWidth, avail)) + 'px';
+}
+addEventListener('resize', fitBoard);
 function show(id) {
   for (const s of document.querySelectorAll('.screen')) s.classList.toggle('hidden', s.id !== id);
   document.body.classList.toggle('in-session', id === 'session' || id === 'review');
   for (const b of document.querySelectorAll('#tabs button')) b.classList.toggle('active', b.dataset.go === id);
   if (id === 'home') renderHome(); if (id === 'stats') renderStats();
+  requestAnimationFrame(fitBoard);
   window.scrollTo(0, 0);
 }
 function currentStreak() { return S.lastSession && S.lastSession >= addDays(today(), -1) ? S.streak : 0; }
@@ -297,6 +310,7 @@ async function startSession(speed = false) {
   $('btn-hint').classList.toggle('hidden', speed);
   if (speed) { $('s-phase').textContent = 'Speed round'; sess.speedPool = shuffle(POOL.filter((p) => (p.themes.includes('mateIn1') || p.themes.includes('hangingPiece')) && p.rating <= S.rating + 200)); nextPuzzle(); }
   else startWarmup();
+  requestAnimationFrame(fitBoard);
 }
 
 function startWarmup() {
@@ -321,6 +335,7 @@ function startWarmup() {
   board.opts.onTap = (sq) => revealWarm(sq); board.interactive = true;
 }
 function revealWarm(sq) {
+  requestAnimationFrame(fitBoard);
   const w = sess.warm; board.interactive = false; board.opts.onTap = null;
   const right = sq && w.targets.includes(sq);
   board.marks = {}; for (const t of w.targets) board.marks[t] = 'good'; if (sq && !right) board.marks[sq] = 'bad';
@@ -337,6 +352,7 @@ function endWarmup() {
 }
 
 function nextPuzzle() {
+  window.scrollTo(0, 0); requestAnimationFrame(fitBoard);
   $('s-result').classList.add('hidden'); $('btn-next').classList.add('hidden');
   const el = sess.clock.elapsed();
   if (!sess.speed && (el >= PUZZLE_END || sess.idx >= sess.queue.length)) return endPuzzles();
@@ -435,6 +451,7 @@ function finish(correct, msg) {
     <div class="rule">${esc(ruleFor(p))}</div><div class="muted small">Solution: ${esc(san)}</div>`;
   r.classList.remove('hidden'); $('btn-next').classList.remove('hidden');
   $('btn-hint').disabled = true;
+  requestAnimationFrame(() => $('btn-next').scrollIntoView({ block: 'end', behavior: 'smooth' }));
 }
 
 function endPuzzles() {
