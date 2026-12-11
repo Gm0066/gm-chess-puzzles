@@ -77,3 +77,6 @@ body.in-session #tabs{display:none}
 body.in-session{padding-bottom:env(safe-area-inset-bottom)}
 #session{max-width:560px}
 
+
+#s-result .stepper{display:flex;gap:8px;margin-top:8px}#s-result .stepper button{min-height:48px;padding:0;font-size:20px}
+.toggle{display:flex;align-items:center;gap:10px;font-weight:600}.toggle input{width:24px;height:24px}

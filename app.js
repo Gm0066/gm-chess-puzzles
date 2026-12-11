@@ -53,7 +53,7 @@ function toast(msg, ms = 1800) { const t = $('toast'); t.textContent = msg; t.cl
 // ---------- saved progress ----------
 const KEY = 'gmPuzzles.v1';
 function freshState() {
-  return { rating: START_RATING, history: [], repeats: {}, solved: [], streak: 0, lastSession: null,
+  return { showTimer: false, rating: START_RATING, history: [], repeats: {}, solved: [], streak: 0, lastSession: null,
     mg: { next: 0, run: {}, learned: [], lastDate: null }, notes: {}, speed: [] };
 }
 function load() {
@@ -201,7 +201,7 @@ class Board {
       if (this.opts.onTap) { this.opts.onTap(sq); return; }
       const p = this.game.get(sq);
       if (this.sel && this.sel !== sq && this.isTarget(sq)) { this.tryMove(this.sel, sq); return; }
-      if (p && p.color === this.game.turn() && p.color === this.myColor) {
+      if (p && p.color === this.game.turn() && (this.myColor === 'any' || p.color === this.myColor)) {
         this.sel = sq; this.render();
         const pc = el.querySelector(`[data-sq="${sq}"] .pc`);
         const ghost = document.createElement('span'); ghost.className = 'pc ghost ' + p.color; ghost.textContent = pc.textContent;
@@ -260,7 +260,7 @@ function show(id) {
   for (const s of document.querySelectorAll('.screen')) s.classList.toggle('hidden', s.id !== id);
   document.body.classList.toggle('in-session', id === 'session' || id === 'review');
   for (const b of document.querySelectorAll('#tabs button')) b.classList.toggle('active', b.dataset.go === id);
-  if (id === 'home') renderHome(); if (id === 'stats') renderStats();
+  if (id === 'home') renderHome(); if (id === 'stats') renderStats(); if (id === 'settings') $('chk-timer').checked = !!S.showTimer;
   requestAnimationFrame(fitBoard);
   window.scrollTo(0, 0);
 }
@@ -280,7 +280,7 @@ function renderHome() {
 
 // ---------- session ----------
 let sess = null;
-const board = new Board($('board'), { onMove: (u) => { if (sess && sess.cur) onUserMoveImpl(u); }, onTap: null });
+const board = new Board($('board'), { onMove: (u) => { if (!sess || !sess.cur) return; if (sess.cur.state === 'analysis') board.play(u); else onUserMoveImpl(u); }, onTap: null });
 
 function startClock(total, onTick) {
   const t0 = performance.now();
@@ -299,7 +299,7 @@ async function startSession(speed = false) {
     if (sess.phase === 'warm' && el >= WARM_END) endWarmup();
     if (sess.phase === 'puzzles' && sess.cur) {
       const ps = (performance.now() - sess.cur.t0) / 1000;
-      if (sess.cur.state === 'play') { $('s-ptimer').textContent = fmt(ps); $('s-ptimer').classList.toggle('slow', ps > TARGET_SECS); }
+      if (sess.cur.state === 'play' && (S.showTimer || sess.speed)) { $('s-ptimer').textContent = fmt(ps); $('s-ptimer').classList.toggle('slow', ps > TARGET_SECS); }
       if (!speed && ps >= HINT_AFTER && sess.cur.state === 'play') { const h = $('btn-hint'); h.disabled = false; h.textContent = 'Hint'; }
     }
     if (left <= 0) {
@@ -369,7 +369,7 @@ function runPuzzle(p) {
   board.game = new Chess(p.fen); board.flip = p.color === 'b'; board.myColor = p.color; board.marks = {}; board.last = null; board.sel = null;
   board.interactive = false; board.render();
   $('s-turn').textContent = `${p.color === 'w' ? 'White' : 'Black'} to play` + (p.src === 'mine' ? ' · from your games' : '');
-  $('s-ptimer').textContent = '0:00'; $('s-ptimer').classList.remove('slow');
+  $('s-ptimer').textContent = (S.showTimer || sess.speed) ? '0:00' : ''; $('s-ptimer').classList.remove('slow');
   const go = () => { if (!sess || sess.cur !== cur) return; cur.state = 'play'; cur.t0 = performance.now(); board.interactive = true; };
   if (p.pre) setTimeout(() => { if (!sess || sess.cur !== cur) return; board.play(p.pre); setTimeout(go, 250); }, 550);
   else go();
@@ -448,10 +448,30 @@ function finish(correct, msg) {
   const r = $('s-result');
   r.innerHTML = `<div class="result-title ${correct ? 'ok' : 'bad'}">${correct ? 'Solved' : esc(msg || 'Not quite')} <span class="muted small">${secs}s · rating ${S.rating} (${correct ? '+' : '−'}${STEP})</span></div>
     <span class="tag">${esc(TAG_NAMES[p.tag] || p.tag)}</span><span class="tag">${esc(catName(p.cat))}</span>
-    <div class="rule">${esc(ruleFor(p))}</div><div class="muted small">Solution: ${esc(san)}</div>`;
-  r.classList.remove('hidden'); $('btn-next').classList.remove('hidden');
+    <div class="rule">${esc(ruleFor(p))}</div><div class="muted small">Solution: ${esc(san)}</div>
+    <div class="stepper"><button class="secondary" data-step="first" aria-label="Start">⏮</button><button class="secondary" data-step="prev" aria-label="Back">◀</button><button class="secondary" data-step="next" aria-label="Forward">▶</button><button class="secondary" data-step="last" aria-label="End">⏭</button></div>
+    <div class="muted small center">Step through the answer, or move any piece to try your own ideas.</div>`;
+  r.classList.remove('hidden');
+  startAnalysis(p); $('btn-next').classList.remove('hidden');
   $('btn-hint').disabled = true;
   requestAnimationFrame(() => $('btn-next').scrollIntoView({ block: 'end', behavior: 'smooth' }));
+}
+
+function startAnalysis(p) {
+  const cur = sess.cur, start = new Chess(p.fen);
+  if (p.pre) start.move({ from: p.pre.slice(0, 2), to: p.pre.slice(2, 4), promotion: p.pre[4] });
+  const fen0 = start.fen(); let step = p.line.length;
+  const draw = () => {
+    board.game = new Chess(fen0); board.last = null; board.marks = {}; board.sel = null;
+    for (let i = 0; i < step; i++) { const u = p.line[i]; board.last = board.game.move({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] }); }
+    board.render();
+  };
+  cur.state = 'analysis'; board.myColor = 'any'; board.interactive = true; draw();
+  for (const b of $('s-result').querySelectorAll('[data-step]')) b.onclick = () => {
+    const k = b.dataset.step;
+    step = k === 'first' ? 0 : k === 'last' ? p.line.length : k === 'prev' ? Math.max(0, step - 1) : Math.min(p.line.length, step + 1);
+    draw();
+  };
 }
 
 function endPuzzles() {
@@ -553,6 +573,8 @@ function bind() {
     catch (err) { toast('That file is not a progress export'); }
     e.target.value = '';
   };
+  $('chk-timer').checked = !!S.showTimer;
+  $('chk-timer').onchange = (e) => { S.showTimer = e.target.checked; save(); };
   $('btn-reset').onclick = () => { if (confirm('Reset all progress? This cannot be undone.')) { S = freshState(); save(); toast('Progress reset'); show('home'); } };
 }
 function quit() { if (sess) { sess.clock && sess.clock.stop(); sess.cur = null; } sess = null; board.interactive = false; $('btn-next').textContent = 'Next'; show('home'); }
