@@ -27,6 +27,7 @@
     <button id="btn-start" class="primary huge">Start today's 10 minutes</button>
     <button id="btn-speed" class="secondary"></button>
     <p id="h-mg" class="muted center small"></p>
+    <p id="h-sync" class="muted center small hidden"></p>
     <details class="panel habits">
       <summary>Habits for real games</summary>
       <ol>
@@ -95,9 +96,32 @@
   <!-- SETTINGS -->
   <section id="settings" class="screen hidden">
     <header class="brand">Settings</header>
+    <div class="panel" id="sync-panel">
+      <h3>Sync across devices</h3>
+      <div id="sync-off" class="hidden"><p class="muted small">Sync isn't switched on yet.</p></div>
+      <div id="sync-out" class="hidden">
+        <p class="muted small">Sign in on each device with the same email and your progress stays the same everywhere. Progress already on this device is kept and combined.</p>
+        <p id="sync-out-msg" class="muted small"></p>
+        <div id="sync-step-email">
+          <input id="inp-email" class="field" type="email" inputmode="email" autocomplete="email" autocapitalize="off" placeholder="you@gmail.com">
+          <button id="btn-send-code" class="primary">Email me a sign-in code</button>
+        </div>
+        <div id="sync-step-code" class="hidden">
+          <p class="small">We sent a code to <b id="sync-code-to"></b>. Type it here (check spam if you don't see it).</p>
+          <input id="inp-code" class="field code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="123456">
+          <button id="btn-verify" class="primary">Sign in</button>
+          <button id="btn-new-email" class="secondary">Use a different email or resend</button>
+        </div>
+      </div>
+      <div id="sync-in" class="hidden">
+        <p class="small">Signed in as <b id="sync-who"></b>.<br><span id="sync-when" class="muted"></span></p>
+        <button id="btn-sync-now" class="secondary">Sync now</button>
+        <button id="btn-sign-out" class="secondary">Sign out</button>
+      </div>
+    </div>
     <div class="panel">
       <h3>Back up your progress</h3>
-      <p class="muted small">Progress is saved in this browser only. Export it now and then, and import it on a new phone or after clearing Safari data.</p>
+      <p class="muted small">Export a copy now and then as an extra backup. Importing a file replaces your progress, on every signed-in device.</p>
       <button id="btn-export" class="secondary">Export progress</button>
       <label class="secondary filebtn">Import progress<input type="file" id="inp-import" accept="application/json,.json"></label>
     </div>
