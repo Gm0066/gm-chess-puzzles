@@ -80,3 +80,4 @@ body.in-session{padding-bottom:env(safe-area-inset-bottom)}
 
 #s-result .stepper{display:flex;gap:8px;margin-top:8px}#s-result .stepper button{min-height:48px;padding:0;font-size:20px}
 .toggle{display:flex;align-items:center;gap:10px;font-weight:600}.toggle input{width:24px;height:24px}
+.habits summary{font-weight:700;cursor:pointer;min-height:32px}.habits ol{padding-left:20px;margin:8px 0 0;font-size:14px}.habits li{margin-bottom:8px}

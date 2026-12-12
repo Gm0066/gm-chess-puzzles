@@ -1,6 +1,6 @@
 import { Chess } from './chess.js';
 
-const VERSION = '2026-12-11.4';
+const VERSION = '2026-12-12.1';
 
 // ---------- constants from the spec ----------
 const SESSION_SECS = 600, WARM_END = 60, PUZZLE_END = 480, MAX_PUZZLES = 10;
@@ -9,35 +9,37 @@ const START_RATING = 600, STEP = 15, OPENING_SHARE = 0.2;
 const MY_OPENINGS = ['London_System', 'Caro-Kann', 'Slav', 'Englund'];
 const REPEAT_DAYS = [1, 3, 7];
 const TAG_ORDER = ['hangingPiece', 'capturingDefender', 'fork', 'mateIn1', 'mateIn2', 'mateIn3', 'exposedKing',
-  'pin', 'discoveredAttack', 'discoveredCheck', 'defensiveMove', 'intermezzo', 'trappedPiece', 'endgame', 'queenEndgame', 'crushing'];
+  'pin', 'discoveredAttack', 'discoveredCheck', 'defensiveMove', 'intermezzo', 'trappedPiece', 'endgame', 'queenEndgame', 'crushing', 'recapture'];
 const CATS = [
-  { key: 'hanging', name: 'Hanging and undefended pieces', tags: ['hangingPiece', 'capturingDefender'], share: .25 },
+  { key: 'hanging', name: 'Hanging and undefended pieces', tags: ['hangingPiece', 'capturingDefender', 'recapture'], share: .25 },
   { key: 'fork', name: 'Forks', tags: ['fork'], share: .20 },
   { key: 'mate', name: 'Checks and mates', tags: ['mateIn1', 'mateIn2', 'mateIn3', 'exposedKing'], share: .20 },
   { key: 'pin', name: 'Pins and discovered attacks', tags: ['pin', 'discoveredAttack', 'discoveredCheck'], share: .15 },
-  { key: 'capture', name: 'Right capture and threats', tags: ['defensiveMove', 'intermezzo'], share: .10 },
+  { key: 'capture', name: 'Counting and picking the right capture', tags: ['defensiveMove', 'intermezzo'], share: .10 },
   { key: 'trapped', name: 'Trapped pieces', tags: ['trappedPiece'], share: .05 },
   { key: 'endgame', name: 'Converting won endgames', tags: ['endgame', 'queenEndgame', 'crushing'], share: .05 },
 ];
+const R_HANG = 'What does my move leave undefended? Is anything of theirs undefended?';
+const R_MATE = 'Checks first, every move. If their f-pawn has moved, look at Qh5+.';
+const R_DISC = "Never move the one piece blocking a line to my king. Never block my own defender's line.";
+const R_COUNT = "Count attackers and defenders before any capture or knight jump. When blocking a check, keep my king's escape square free.";
+const R_END = 'When winning, simplify, and make sure they still have a legal move.';
 const RULES = {
-  hangingPiece: 'What does my move leave undefended?', capturingDefender: 'What does my move leave undefended?',
-  fork: 'Two pieces one square apart are a fork target.',
+  hangingPiece: R_HANG, capturingDefender: R_HANG,
+  recapture: 'When they take, my first thought is: can I take back?',
+  fork: 'Two pieces one square apart are a fork target, mine or theirs.',
   pin: "Attack the pinned piece again; it can't move.",
-  discoveredAttack: 'Never move the one piece blocking a line to my king.',
-  discoveredCheck: 'Never move the one piece blocking a line to my king.',
-  mateIn1: 'Checks first, every move.', mateIn2: 'Checks first, every move.', mateIn3: 'Checks first, every move.',
-  exposedKing: 'Checks first, every move.',
-  trappedPiece: 'When their queen grabs a pawn deep in my camp, can it get out?',
-  defensiveMove: 'What did their last move attack?', intermezzo: 'What did their last move attack?',
-  endgame: 'When winning, simplify, and make sure they still have a legal move.',
-  queenEndgame: 'When winning, simplify, and make sure they still have a legal move.',
-  crushing: 'When winning, simplify, and make sure they still have a legal move.',
+  discoveredAttack: R_DISC, discoveredCheck: R_DISC,
+  mateIn1: R_MATE, mateIn2: R_MATE, mateIn3: R_MATE, exposedKing: R_MATE,
+  trappedPiece: 'Can that queen get out? Does my bishop have an escape square?',
+  defensiveMove: R_COUNT, intermezzo: R_COUNT,
+  endgame: R_END, queenEndgame: R_END, crushing: R_END,
 };
 const TAG_NAMES = {
   hangingPiece: 'Hanging piece', capturingDefender: 'Capture the defender', fork: 'Fork', mateIn1: 'Mate in 1',
   mateIn2: 'Mate in 2', mateIn3: 'Mate in 3', exposedKing: 'Exposed king', pin: 'Pin', discoveredAttack: 'Discovered attack',
   discoveredCheck: 'Discovered check', defensiveMove: 'Defensive move', intermezzo: 'In-between move',
-  trappedPiece: 'Trapped piece', endgame: 'Endgame', queenEndgame: 'Queen endgame', crushing: 'Crushing',
+  trappedPiece: 'Trapped piece', recapture: 'Recapture', endgame: 'Endgame', queenEndgame: 'Queen endgame', crushing: 'Crushing',
 };
 const GLYPH = { k: '♚', q: '♛', r: '♜', b: '♝', n: '♞', p: '♟' };
 
@@ -66,7 +68,7 @@ let S = load();
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save progress'); } }
 
 // ---------- puzzles ----------
-let POOL = [], MG = [], BYID = {};
+let POOL = [], MG = [], CW = [], BYID = {};
 function primaryTag(themes) { return TAG_ORDER.find((t) => themes.includes(t)) || themes[0] || 'tactic'; }
 function catOf(themes) { const c = CATS.find((c) => c.tags.some((t) => themes.includes(t))); return c ? c.key : 'other'; }
 function normLichess(p) {
@@ -317,8 +319,31 @@ async function startSession(speed = false) {
 
 function startWarmup() {
   $('s-phase').textContent = 'Warm-up'; $('s-warm').classList.remove('hidden');
-  $('btn-warm-done').classList.remove('hidden'); $('btn-warm-nothing').classList.remove('hidden');
+  $('btn-warm-done').classList.remove('hidden');
   $('btn-hint').classList.add('hidden'); $('s-counter').textContent = ''; $('s-ptimer').textContent = '';
+  if (CW.length) startCount(); else startThreat();
+}
+function startCount() {
+  const q = CW[(S.cwNext || 0) % CW.length]; sess.cw = q;
+  board.game = new Chess(q.fen); board.flip = q.fen.split(' ')[1] === 'b'; board.myColor = null; board.last = null; board.sel = null;
+  board.marks = { [q.move.slice(0, 2)]: 'mark', [q.move.slice(2, 4)]: 'mark' }; board.interactive = false; board.render();
+  $('s-turn').textContent = `Count before you move · ${board.flip ? 'Black' : 'White'} to play`;
+  $('w-prompt').textContent = q.question;
+  for (const id of ['btn-yes', 'btn-no']) $(id).classList.remove('hidden');
+  $('btn-warm-nothing').classList.add('hidden'); $('btn-warm-threat').classList.add('hidden');
+  requestAnimationFrame(fitBoard);
+}
+function answerCount(yes) {
+  const q = sess.cw, right = (yes ? 'yes' : 'no') === q.answer;
+  if (right) S.cwNext = (S.cwNext || 0) + 1; save(); // a wrong answer brings the same position back next time
+  board.marks = { [q.move.slice(0, 2)]: 'bad', [q.move.slice(2, 4)]: 'bad', [q.better.slice(0, 2)]: 'good', [q.better.slice(2, 4)]: 'good' }; board.render();
+  $('w-prompt').textContent = (right ? 'Right! ' : 'Not quite. ') + q.explanation;
+  for (const id of ['btn-yes', 'btn-no']) $(id).classList.add('hidden');
+  $('btn-warm-threat').classList.remove('hidden');
+  requestAnimationFrame(fitBoard);
+}
+function startThreat() {
+  $('btn-warm-threat').classList.add('hidden'); $('btn-warm-nothing').classList.remove('hidden');
   // find a position where the opponent's last move attacks one of my pieces
   let pick = null;
   for (const p of shuffle(POOL.slice()).slice(0, 60)) {
@@ -348,7 +373,7 @@ function revealWarm(sq) {
 function endWarmup() {
   if (sess.phase !== 'warm') return;
   sess.phase = 'puzzles'; board.opts.onTap = null; board.marks = {};
-  $('s-warm').classList.add('hidden'); $('btn-warm-done').classList.add('hidden'); $('btn-warm-nothing').classList.add('hidden');
+  $('s-warm').classList.add('hidden'); for (const id of ['btn-warm-done', 'btn-warm-nothing', 'btn-yes', 'btn-no', 'btn-warm-threat']) $(id).classList.add('hidden');
   $('btn-hint').classList.remove('hidden'); $('s-phase').textContent = 'Puzzles';
   nextPuzzle();
 }
@@ -555,6 +580,9 @@ function bind() {
   $('btn-speed').onclick = () => startSession(true);
   $('btn-warm-done').onclick = () => endWarmup();
   $('btn-warm-nothing').onclick = () => revealWarm(null);
+  $('btn-yes').onclick = () => answerCount(true);
+  $('btn-no').onclick = () => answerCount(false);
+  $('btn-warm-threat').onclick = () => startThreat();
   $('btn-next').onclick = () => {
     if (sess.speed && sess.phase === 'done') { $('btn-next').textContent = 'Next'; quit(); return; }
     nextPuzzle();
@@ -585,8 +613,8 @@ function quit() { if (sess) { sess.clock && sess.clock.stop(); sess.cur = null; 
 async function init() {
   bind();
   try {
-    const [pz, mg] = await Promise.all([fetch('puzzles.json').then((r) => r.json()), fetch('my_games.json').then((r) => r.json())]);
-    POOL = pz.map(normLichess); MG = mg.map(normMG);
+    const [pz, mg, cw] = await Promise.all(['puzzles.json', 'my_games.json', 'warmups.json'].map((f) => fetch(f).then((r) => r.json())));
+    POOL = pz.map(normLichess); MG = mg.map(normMG); CW = cw;
     for (const p of [...POOL, ...MG]) BYID[p.id] = p;
   } catch (e) { toast('Could not load puzzles', 5000); }
   show('home');

@@ -1,0 +1,4 @@
+[
+{"id":"CW01","fen":"r4rk1/pp1n2pp/1qp1p3/2b2p2/2P5/P2B3Q/1P3PPP/R1B2RK1 b - - 1 15","question":"Is 15...Bxf2+ a good idea?","move":"c5f2","answer":"no","better":"a7a5","explanation":"f2 has 2 attackers (Bc5, Qb6) and 2 defenders (Rf1, Kg1). After 15...Bxf2+ 16.Rxf2 Qxf2+ 17.Kxf2, I give 12 points for 6. Play 15...a5."},
+{"id":"CW02","fen":"rn1qk2r/pp2ppbp/2p1bnp1/4N3/4p3/3P4/PPP1BPPP/RNBQ1RK1 b kq - 0 9","question":"Is 9...Ng4 safe?","move":"f6g4","answer":"no","better":"d8c7","explanation":"g4 is attacked twice (Ne5, Be2) and defended once (Be6). 10.Nxg4 Bxg4 11.Bxg4 wins a piece. Play 9...Qc7."}
+]
