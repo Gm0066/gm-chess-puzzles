@@ -1,7 +1,7 @@
 import { Chess } from './chess.js';
-import { syncConfigured, initSync, sendCode, verifyCode, signOut, scheduleSync, syncNow, getStatus } from './sync.js';
+import { syncConfigured, initSync, sendCode, verifyCode, signOut, scheduleSync, syncNow, getStatus, linkErrorInUrl } from './sync.js';
 
-const VERSION = '2026-12-12.2';
+const VERSION = '2026-12-17.1';
 
 // ---------- constants from the spec ----------
 const SESSION_SECS = 600, WARM_END = 60, PUZZLE_END = 480, MAX_PUZZLES = 10;
@@ -606,14 +606,14 @@ function bindSync() {
     const b = $('btn-send-code'); b.disabled = true; b.textContent = 'Sending…';
     try { await sendCode(email); syncEmail = email; localStorage.setItem('gmPuzzles.email', email); codeSent = true; $('inp-code').value = ''; renderSync(); setTimeout(() => $('inp-code').focus(), 50); }
     catch (e) { toast(/rate|seconds/i.test(e.message || '') ? 'Too many emails. Wait a few minutes and try again.' : 'Could not send the code. Check your connection.', 4000); }
-    b.disabled = false; b.textContent = 'Email me a sign-in code';
+    b.disabled = false; b.textContent = 'Email me a sign-in link';
   };
   $('btn-verify').onclick = async () => {
-    const code = $('inp-code').value.replace(/\D/g, '');
-    if (code.length < 6) { toast('Enter the code from the email'); return; }
+    const code = $('inp-code').value.trim();
+    if (!code) { toast('Paste the link from the email first'); return; }
     const b = $('btn-verify'); b.disabled = true; b.textContent = 'Signing in…';
     try { await verifyCode(syncEmail, code); codeSent = false; toast('Signed in. Your progress will now sync.', 3000); }
-    catch (e) { toast('That code did not work. Check it, or send a new one.', 4000); }
+    catch (e) { toast(/not a sign-in link/.test(e.message) ? "That doesn't look like the link from the email. Copy the link itself and paste it again." : 'That link has expired or was already used. Send a new one and paste it without tapping it.', 5000); }
     b.disabled = false; b.textContent = 'Sign in';
   };
   $('btn-new-email').onclick = () => { codeSent = false; renderSync(); };
@@ -627,6 +627,7 @@ initSync({
   onStatus: () => renderSync(),
 });
 addEventListener('online', () => scheduleSync(500));
+{ const e = linkErrorInUrl(); if (e) setTimeout(() => toast('That sign-in link had expired or was already used. Send a new one from Settings.', 5000), 600); }
 
 // ---------- wiring ----------
 function bind() {

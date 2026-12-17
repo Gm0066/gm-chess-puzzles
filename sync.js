@@ -76,7 +76,7 @@ export async function initSync(h) {
   if (!syncConfigured) { setStatus({ state: 'unconfigured' }); return; }
   try { await loadSdk(); } catch (e) { setStatus({ state: 'error', msg: 'Could not load sync (offline?)' }); return; }
   client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
-    auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, storageKey: 'gmPuzzles.auth' },
+    auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'implicit', storageKey: 'gmPuzzles.auth' },
   });
   client.auth.onAuthStateChange((_ev, session) => {
     const was = user && user.id; user = session ? session.user : null;
@@ -89,13 +89,43 @@ export async function initSync(h) {
   if (user) syncNow();
 }
 
+// where the email link sends you if you tap it (laptop): back to this app
+const appUrl = () => location.origin + location.pathname;
 export async function sendCode(email) {
-  const { error } = await client.auth.signInWithOtp({ email, options: { shouldCreateUser: true } });
+  const { error } = await client.auth.signInWithOtp({ email, options: { shouldCreateUser: true, emailRedirectTo: appUrl() } });
   if (error) throw error;
 }
-export async function verifyCode(email, token) {
-  const { error } = await client.auth.verifyOtp({ email, token, type: 'email' });
+// Accepts what the person pastes: the link from the email (copied, not tapped), the page address after tapping it,
+// or a 6-digit code if the email ever shows one.
+export async function verifyCode(email, input) {
+  const text = String(input).trim();
+  const m = text.match(/https?:\/\/\S+/);
+  if (m) {
+    const u = new URL(m[0].replace(/[>)\].,]+$/, ''));
+    const hash = new URLSearchParams(u.hash.replace(/^#/, ''));
+    if (hash.get('access_token') && hash.get('refresh_token')) {
+      const { error } = await client.auth.setSession({ access_token: hash.get('access_token'), refresh_token: hash.get('refresh_token') });
+      if (error) throw error; return;
+    }
+    if (hash.get('error_code') || hash.get('error')) throw new Error('expired');
+    const token_hash = u.searchParams.get('token_hash') || u.searchParams.get('token');
+    if (!token_hash) throw new Error('not a sign-in link');
+    const t = u.searchParams.get('type');
+    const type = ['signup', 'magiclink', 'invite', 'email', 'recovery', 'email_change'].includes(t) ? t : 'email';
+    const { error } = await client.auth.verifyOtp({ token_hash, type });
+    if (error) throw error; return;
+  }
+  const code = text.replace(/\D/g, '');
+  if (code.length < 6) throw new Error('not a sign-in link');
+  const { error } = await client.auth.verifyOtp({ email, token: code, type: 'email' });
   if (error) throw error;
+}
+// a sign-in link tapped on this device lands here with an error in the address (for example, already used)
+export function linkErrorInUrl() {
+  const h = new URLSearchParams(location.hash.replace(/^#/, ''));
+  const e = h.get('error_description') || h.get('error');
+  if (e) history.replaceState(null, '', location.pathname + location.search);
+  return e;
 }
 export async function signOut() { if (client) await client.auth.signOut(); user = null; setStatus({ state: 'signedOut', at: null }); }
 

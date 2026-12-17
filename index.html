@@ -104,11 +104,16 @@
         <p id="sync-out-msg" class="muted small"></p>
         <div id="sync-step-email">
           <input id="inp-email" class="field" type="email" inputmode="email" autocomplete="email" autocapitalize="off" placeholder="you@gmail.com">
-          <button id="btn-send-code" class="primary">Email me a sign-in code</button>
+          <button id="btn-send-code" class="primary">Email me a sign-in link</button>
         </div>
         <div id="sync-step-code" class="hidden">
-          <p class="small">We sent a code to <b id="sync-code-to"></b>. Type it here (check spam if you don't see it).</p>
-          <input id="inp-code" class="field code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="123456">
+          <p class="small">We emailed a sign-in link to <b id="sync-code-to"></b> (check spam if you don't see it).</p>
+          <ol class="small steps">
+            <li><b>On iPhone, don't tap the link.</b> Press and hold it, then choose <b>Copy Link</b>.</li>
+            <li>Come back here, paste it in the box below, and tap <b>Sign in</b>.</li>
+            <li>On a laptop you can simply click the link instead.</li>
+          </ol>
+          <input id="inp-code" class="field" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste the link here">
           <button id="btn-verify" class="primary">Sign in</button>
           <button id="btn-new-email" class="secondary">Use a different email or resend</button>
         </div>
