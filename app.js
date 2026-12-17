@@ -1,7 +1,7 @@
 import { Chess } from './chess.js';
-import { syncConfigured, initSync, sendCode, verifyCode, signOut, scheduleSync, syncNow, getStatus, linkErrorInUrl } from './sync.js';
+import { syncConfigured, initSync, signInOrUp, setPassword, signOut, scheduleSync, syncNow, getStatus, linkErrorInUrl } from './sync.js';
 
-const VERSION = '2026-12-17.1';
+const VERSION = '2026-12-17.2';
 
 // ---------- constants from the spec ----------
 const SESSION_SECS = 600, WARM_END = 60, PUZZLE_END = 480, MAX_PUZZLES = 10;
@@ -579,17 +579,14 @@ function renderStats() {
 }
 
 // ---------- sync across devices ----------
-let syncEmail = localStorage.getItem('gmPuzzles.email') || '', codeSent = false;
+let syncEmail = localStorage.getItem('gmPuzzles.email') || '';
 function screenNow() { const s = [...document.querySelectorAll('.screen')].find((x) => !x.classList.contains('hidden')); return s && s.id; }
 function renderSync() {
   const st = getStatus(), on = st.state === 'signedIn';
   $('sync-off').classList.toggle('hidden', st.state !== 'unconfigured');
   $('sync-out').classList.toggle('hidden', !(st.state === 'signedOut' || st.state === 'error'));
   $('sync-in').classList.toggle('hidden', !on);
-  $('sync-step-code').classList.toggle('hidden', !codeSent);
-  $('sync-step-email').classList.toggle('hidden', codeSent);
   if (!$('inp-email').value) $('inp-email').value = syncEmail;
-  $('sync-code-to').textContent = syncEmail;
   if (st.state === 'error') $('sync-out-msg').textContent = st.msg;
   if (on) {
     $('sync-who').textContent = st.email || '';
@@ -600,23 +597,30 @@ function renderSync() {
   h.classList.toggle('hidden', !on);
 }
 function bindSync() {
-  $('btn-send-code').onclick = async () => {
-    const email = $('inp-email').value.trim().toLowerCase();
+  $('btn-sign-in').onclick = async () => {
+    const email = $('inp-email').value.trim().toLowerCase(), pass = $('inp-pass').value;
     if (!/^\S+@\S+\.\S+$/.test(email)) { toast('Enter your email address'); return; }
-    const b = $('btn-send-code'); b.disabled = true; b.textContent = 'Sending…';
-    try { await sendCode(email); syncEmail = email; localStorage.setItem('gmPuzzles.email', email); codeSent = true; $('inp-code').value = ''; renderSync(); setTimeout(() => $('inp-code').focus(), 50); }
-    catch (e) { toast(/rate|seconds/i.test(e.message || '') ? 'Too many emails. Wait a few minutes and try again.' : 'Could not send the code. Check your connection.', 4000); }
-    b.disabled = false; b.textContent = 'Email me a sign-in link';
-  };
-  $('btn-verify').onclick = async () => {
-    const code = $('inp-code').value.trim();
-    if (!code) { toast('Paste the link from the email first'); return; }
-    const b = $('btn-verify'); b.disabled = true; b.textContent = 'Signing in…';
-    try { await verifyCode(syncEmail, code); codeSent = false; toast('Signed in. Your progress will now sync.', 3000); }
-    catch (e) { toast(/not a sign-in link/.test(e.message) ? "That doesn't look like the link from the email. Copy the link itself and paste it again." : 'That link has expired or was already used. Send a new one and paste it without tapping it.', 5000); }
+    if (pass.length < 6) { toast('Use a password of at least 6 characters'); return; }
+    const b = $('btn-sign-in'); b.disabled = true; b.textContent = 'Signing in…'; $('sync-out-msg').textContent = '';
+    try {
+      const r = await signInOrUp(email, pass);
+      syncEmail = email; localStorage.setItem('gmPuzzles.email', email);
+      if (r === 'confirm') $('sync-out-msg').textContent = 'Almost done: we sent you a confirmation email. Tap the link in it once (on any device), then come back here and tap Sign in again.';
+      else { $('inp-pass').value = ''; toast(r === 'created' ? 'Account created. Your progress will now sync.' : 'Signed in. Your progress will now sync.', 3000); }
+    } catch (e) {
+      const m = e.message || '';
+      $('sync-out-msg').textContent = m === 'wrong-password' ? "That password doesn't match this email. Check it and try again."
+        : m === 'not-confirmed' ? 'Tap the link in the confirmation email first, then tap Sign in again.'
+        : /rate|seconds|too many/i.test(m) ? 'Too many tries. Wait a few minutes and try again.'
+        : 'Could not sign in. Check your connection and try again.';
+    }
     b.disabled = false; b.textContent = 'Sign in';
   };
-  $('btn-new-email').onclick = () => { codeSent = false; renderSync(); };
+  $('btn-set-pass').onclick = async () => {
+    const p = $('inp-newpass').value; if (p.length < 6) { toast('Use at least 6 characters'); return; }
+    try { await setPassword(p); $('inp-newpass').value = ''; toast('Password saved. Use it to sign in on your other devices.', 3500); }
+    catch (e) { toast('Could not save the password. Try again.', 3000); }
+  };
   $('btn-sync-now').onclick = async () => { const ok = await syncNow(); toast(ok ? 'Synced' : getStatus().msg || 'Could not sync', 2500); };
   $('btn-sign-out').onclick = async () => { if (confirm('Sign out on this device? Your progress stays here, it just stops syncing.')) { await signOut(); renderSync(); } };
 }

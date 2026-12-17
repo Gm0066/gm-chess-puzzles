@@ -100,27 +100,22 @@
       <h3>Sync across devices</h3>
       <div id="sync-off" class="hidden"><p class="muted small">Sync isn't switched on yet.</p></div>
       <div id="sync-out" class="hidden">
-        <p class="muted small">Sign in on each device with the same email and your progress stays the same everywhere. Progress already on this device is kept and combined.</p>
-        <p id="sync-out-msg" class="muted small"></p>
-        <div id="sync-step-email">
-          <input id="inp-email" class="field" type="email" inputmode="email" autocomplete="email" autocapitalize="off" placeholder="you@gmail.com">
-          <button id="btn-send-code" class="primary">Email me a sign-in link</button>
-        </div>
-        <div id="sync-step-code" class="hidden">
-          <p class="small">We emailed a sign-in link to <b id="sync-code-to"></b> (check spam if you don't see it).</p>
-          <ol class="small steps">
-            <li><b>On iPhone, don't tap the link.</b> Press and hold it, then choose <b>Copy Link</b>.</li>
-            <li>Come back here, paste it in the box below, and tap <b>Sign in</b>.</li>
-            <li>On a laptop you can simply click the link instead.</li>
-          </ol>
-          <input id="inp-code" class="field" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste the link here">
-          <button id="btn-verify" class="primary">Sign in</button>
-          <button id="btn-new-email" class="secondary">Use a different email or resend</button>
-        </div>
+        <p class="muted small">Sign in with the same email and password on each device, and your progress stays the same everywhere. Progress already on this device is kept and combined.</p>
+        <p id="sync-out-msg" class="small"></p>
+        <form id="sync-form" onsubmit="return false">
+          <input id="inp-email" class="field" type="email" name="email" inputmode="email" autocomplete="username" autocapitalize="off" placeholder="Email">
+          <input id="inp-pass" class="field" type="password" name="password" autocomplete="current-password" placeholder="Password (at least 6 characters)">
+          <button id="btn-sign-in" class="primary" type="submit">Sign in</button>
+        </form>
+        <p class="muted small">First time? The same button creates your account.</p>
       </div>
       <div id="sync-in" class="hidden">
         <p class="small">Signed in as <b id="sync-who"></b>.<br><span id="sync-when" class="muted"></span></p>
         <button id="btn-sync-now" class="secondary">Sync now</button>
+        <details class="setpass"><summary class="small">Set or change your password</summary>
+          <input id="inp-newpass" class="field" type="password" autocomplete="new-password" placeholder="New password (at least 6 characters)">
+          <button id="btn-set-pass" class="secondary">Save password</button>
+        </details>
         <button id="btn-sign-out" class="secondary">Sign out</button>
       </div>
     </div>

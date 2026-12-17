@@ -89,6 +89,25 @@ export async function initSync(h) {
   if (user) syncNow();
 }
 
+// Email + password: sign in, or create the account the first time.
+// Returns 'in', 'created' or 'confirm' (Supabase wants the email confirmed first).
+export async function signInOrUp(email, password) {
+  const a = await client.auth.signInWithPassword({ email, password });
+  if (!a.error) return 'in';
+  if (a.error.code === 'email_not_confirmed') throw new Error('not-confirmed');
+  if (a.error.code !== 'invalid_credentials' && !/invalid login/i.test(a.error.message)) throw a.error;
+  const b = await client.auth.signUp({ email, password, options: { emailRedirectTo: appUrl() } });
+  if (b.error) {
+    if (b.error.code === 'user_already_exists' || /already registered/i.test(b.error.message)) throw new Error('wrong-password');
+    throw b.error;
+  }
+  if (b.data.session) return 'created';
+  // an existing account answers sign-up with an empty identity list
+  if (b.data.user && Array.isArray(b.data.user.identities) && b.data.user.identities.length === 0) throw new Error('wrong-password');
+  return 'confirm';
+}
+export async function setPassword(password) { const { error } = await client.auth.updateUser({ password }); if (error) throw error; }
+
 // where the email link sends you if you tap it (laptop): back to this app
 const appUrl = () => location.origin + location.pathname;
 export async function sendCode(email) {
