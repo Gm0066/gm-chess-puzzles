@@ -1,6 +1,7 @@
 import { Chess } from './chess.js';
+import { syncConfigured, initSync, sendCode, verifyCode, signOut, scheduleSync, syncNow, getStatus, linkErrorInUrl } from './sync.js';
 
-const VERSION = '2026-12-15.1';
+const VERSION = '2026-12-17.1';
 
 // ---------- constants from the spec ----------
 const SESSION_SECS = 600, WARM_END = 60, PUZZLE_END = 480, MAX_PUZZLES = 10;
@@ -65,7 +66,11 @@ function load() {
   return freshState();
 }
 let S = load();
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save progress'); } }
+function save(touch = true) {
+  if (touch) S.updatedAt = Date.now();
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save progress'); }
+  if (touch) scheduleSync();
+}
 
 // ---------- puzzles ----------
 let POOL = [], MG = [], CW = [], BYID = {};
@@ -264,7 +269,7 @@ function show(id) {
   for (const s of document.querySelectorAll('.screen')) s.classList.toggle('hidden', s.id !== id);
   document.body.classList.toggle('in-session', id === 'session' || id === 'review');
   for (const b of document.querySelectorAll('#tabs button')) b.classList.toggle('active', b.dataset.go === id);
-  if (id === 'home') renderHome(); if (id === 'stats') renderStats(); if (id === 'settings') $('chk-timer').checked = !!S.showTimer;
+  if (id === 'home') renderHome(); if (id === 'stats') renderStats(); if (id === 'settings') { $('chk-timer').checked = !!S.showTimer; renderSync(); }
   requestAnimationFrame(fitBoard);
   window.scrollTo(0, 0);
 }
@@ -456,7 +461,7 @@ function finish(correct, msg) {
   sess.results.push(res);
   if (!sess.speed) {
     S.rating = Math.max(100, S.rating + (correct ? STEP : -STEP));
-    S.history.push({ id: p.id, date: t, correct, secs, cat: p.cat, r: S.rating });
+    S.history.push({ id: p.id, date: t, correct, secs, cat: p.cat, r: S.rating, ts: Date.now() });
     if (correct && p.src === 'lichess' && !S.solved.includes(p.id)) S.solved.push(p.id);
     const rep = S.repeats[p.id];
     if (!correct) S.repeats[p.id] = { due: addDays(t, REPEAT_DAYS[0]), step: 0, run: 0 };
@@ -573,6 +578,57 @@ function renderStats() {
     <div class="panel"><h3>More</h3><div class="muted">Own-game puzzles learned: ${S.mg.learned.length}/${MG.length}<br>Puzzles waiting to repeat: ${Object.keys(S.repeats).length}<br>Best speed round: ${speedBest}</div></div>`;
 }
 
+// ---------- sync across devices ----------
+let syncEmail = localStorage.getItem('gmPuzzles.email') || '', codeSent = false;
+function screenNow() { const s = [...document.querySelectorAll('.screen')].find((x) => !x.classList.contains('hidden')); return s && s.id; }
+function renderSync() {
+  const st = getStatus(), on = st.state === 'signedIn';
+  $('sync-off').classList.toggle('hidden', st.state !== 'unconfigured');
+  $('sync-out').classList.toggle('hidden', !(st.state === 'signedOut' || st.state === 'error'));
+  $('sync-in').classList.toggle('hidden', !on);
+  $('sync-step-code').classList.toggle('hidden', !codeSent);
+  $('sync-step-email').classList.toggle('hidden', codeSent);
+  if (!$('inp-email').value) $('inp-email').value = syncEmail;
+  $('sync-code-to').textContent = syncEmail;
+  if (st.state === 'error') $('sync-out-msg').textContent = st.msg;
+  if (on) {
+    $('sync-who').textContent = st.email || '';
+    $('sync-when').textContent = st.msg || (st.at ? `Last synced ${new Date(st.at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}` : 'Syncing…');
+  }
+  const h = $('h-sync');
+  h.textContent = on ? (st.msg && !st.at ? st.msg : st.at ? 'Progress synced' : 'Syncing…') : '';
+  h.classList.toggle('hidden', !on);
+}
+function bindSync() {
+  $('btn-send-code').onclick = async () => {
+    const email = $('inp-email').value.trim().toLowerCase();
+    if (!/^\S+@\S+\.\S+$/.test(email)) { toast('Enter your email address'); return; }
+    const b = $('btn-send-code'); b.disabled = true; b.textContent = 'Sending…';
+    try { await sendCode(email); syncEmail = email; localStorage.setItem('gmPuzzles.email', email); codeSent = true; $('inp-code').value = ''; renderSync(); setTimeout(() => $('inp-code').focus(), 50); }
+    catch (e) { toast(/rate|seconds/i.test(e.message || '') ? 'Too many emails. Wait a few minutes and try again.' : 'Could not send the code. Check your connection.', 4000); }
+    b.disabled = false; b.textContent = 'Email me a sign-in link';
+  };
+  $('btn-verify').onclick = async () => {
+    const code = $('inp-code').value.trim();
+    if (!code) { toast('Paste the link from the email first'); return; }
+    const b = $('btn-verify'); b.disabled = true; b.textContent = 'Signing in…';
+    try { await verifyCode(syncEmail, code); codeSent = false; toast('Signed in. Your progress will now sync.', 3000); }
+    catch (e) { toast(/not a sign-in link/.test(e.message) ? "That doesn't look like the link from the email. Copy the link itself and paste it again." : 'That link has expired or was already used. Send a new one and paste it without tapping it.', 5000); }
+    b.disabled = false; b.textContent = 'Sign in';
+  };
+  $('btn-new-email').onclick = () => { codeSent = false; renderSync(); };
+  $('btn-sync-now').onclick = async () => { const ok = await syncNow(); toast(ok ? 'Synced' : getStatus().msg || 'Could not sync', 2500); };
+  $('btn-sign-out').onclick = async () => { if (confirm('Sign out on this device? Your progress stays here, it just stops syncing.')) { await signOut(); renderSync(); } };
+}
+initSync({
+  isBusy: () => !!sess,
+  getState: () => S,
+  setState: (next) => { S = { ...freshState(), ...next }; save(false); const id = screenNow(); if (id === 'home' || id === 'stats') show(id); },
+  onStatus: () => renderSync(),
+});
+addEventListener('online', () => scheduleSync(500));
+{ const e = linkErrorInUrl(); if (e) setTimeout(() => toast('That sign-in link had expired or was already used. Send a new one from Settings.', 5000), 600); }
+
 // ---------- wiring ----------
 function bind() {
   for (const b of document.querySelectorAll('#tabs button')) b.onclick = () => show(b.dataset.go);
@@ -599,16 +655,17 @@ function bind() {
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `gm-puzzles-progress-${today()}.json`; a.click();
   };
   $('inp-import').onchange = async (e) => {
-    try { const s = JSON.parse(await e.target.files[0].text()); if (typeof s.rating !== 'number') throw 0; S = { ...freshState(), ...s }; save(); toast('Progress imported'); show('home'); }
+    try { const s = JSON.parse(await e.target.files[0].text()); if (typeof s.rating !== 'number') throw 0; S = { ...freshState(), ...s, resetAt: Date.now() }; save(); toast('Progress imported'); show('home'); }
     catch (err) { toast('That file is not a progress export'); }
     e.target.value = '';
   };
   $('chk-timer').checked = !!S.showTimer;
   $('chk-timer').onchange = (e) => { S.showTimer = e.target.checked; save(); };
   $('btn-update').onclick = () => location.reload();
-  $('btn-reset').onclick = () => { if (confirm('Reset all progress? This cannot be undone.')) { S = freshState(); save(); toast('Progress reset'); show('home'); } };
+  bindSync();
+  $('btn-reset').onclick = () => { if (confirm('Reset all progress? This cannot be undone.')) { S = { ...freshState(), resetAt: Date.now() }; save(); toast('Progress reset'); show('home'); } };
 }
-function quit() { if (sess) { sess.clock && sess.clock.stop(); sess.cur = null; } sess = null; board.interactive = false; $('btn-next').textContent = 'Next'; show('home'); }
+function quit() { if (sess) { sess.clock && sess.clock.stop(); sess.cur = null; } sess = null; board.interactive = false; $('btn-next').textContent = 'Next'; show('home'); scheduleSync(300); }
 
 async function init() {
   bind();
@@ -632,6 +689,7 @@ async function init() {
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') hiddenAt = Date.now();
     else if (hiddenAt && Date.now() - hiddenAt > 15 * 60 * 1000) safeReload();
+    else scheduleSync(300);
   });
 }
 init();
