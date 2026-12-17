@@ -1,6 +1,6 @@
 import { Chess } from './chess.js';
 
-const VERSION = '2026-12-12.1';
+const VERSION = '2026-12-15.1';
 
 // ---------- constants from the spec ----------
 const SESSION_SECS = 600, WARM_END = 60, PUZZLE_END = 480, MAX_PUZZLES = 10;

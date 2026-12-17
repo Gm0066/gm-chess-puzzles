@@ -186,5 +186,23 @@
 "b8a7"
 ],
 "theme": "mateIn1"
+},
+{
+"id": "MG22",
+"fen": "r1b1k1nr/pppp2pp/2n5/4p2q/2B2B2/4PN2/PPPQ1PPP/R3K2R w KQkq - 0 9",
+"solution": [
+"g2g4",
+"h5g4",
+"f3e5"
+],
+"theme": "intermezzo"
+},
+{
+"id": "MG23",
+"fen": "2r2r1k/p5pp/8/7q/1P2bP2/P3P1RP/1Q4P1/R5K1 w - - 2 27",
+"solution": [
+"b2g7"
+],
+"theme": "mateIn1"
 }
 ]
