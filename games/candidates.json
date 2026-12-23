@@ -32,6 +32,7 @@
   "1bcf5dd9-fcde-11f1-bdaf-8dede301000f",
   "1c3ad4f3-da5c-11f1-8983-f0570601000f",
   "1c68e4b5-e71d-11f1-ac9d-eac64901000f",
+  "1c99ce86-fe70-11f1-b7f9-2465a601000f",
   "1cc1627f-e586-11f1-90fa-d9e74401000f",
   "1d1f35a0-dc1e-11f1-834e-d2215a01000f",
   "1dfa5c61-d8f5-11f1-be6c-6cec1d01000f",
@@ -54,6 +55,7 @@
   "2e99b05f-e30d-11f1-a659-2a0f5901000f",
   "2f314df0-de7b-11f1-8db1-a05fa501000f",
   "3158e4c2-f082-11f1-87cf-51212801000f",
+  "371ea9a3-fe6e-11f1-924d-f9fbe301000f",
   "39f6a171-d678-11f1-bf8b-9d324101000f",
   "3ae2aa7c-fcd6-11f1-bdaf-8dede301000f",
   "3c26ff4f-fcd8-11f1-9122-60008701000f",
@@ -22827,7 +22829,39 @@
    "eval_after_cp": -721,
    "drop_cp": 278,
    "status": "skipped"
+  },
+  {
+   "game": "371ea9a3-fe6e-11f1-924d-f9fbe301000f",
+   "link": "https://www.chess.com/game/live/371ea9a3-fe6e-11f1-924d-f9fbe301000f",
+   "date": "2026.12.23",
+   "color": "white",
+   "opponent": "zingy_450",
+   "result": "win",
+   "move_no": 13,
+   "fen": "r1bqk2r/pp4bp/1np1p1p1/3n1p2/3P1B2/2PB1N2/PP1N1PPP/R2QR1K1 w kq - 3 13",
+   "played": "Ne5",
+   "best": "Be5",
+   "best_uci": [
+    "f4e5",
+    "e8g8",
+    "a2a4",
+    "a7a5",
+    "d2c4",
+    "d5f6"
+   ],
+   "best_line_san": [
+    "Be5",
+    "O-O",
+    "a4",
+    "a5",
+    "Nc4",
+    "Nf6"
+   ],
+   "eval_before_cp": 240,
+   "eval_after_cp": -451,
+   "drop_cp": 691,
+   "status": "skipped"
   }
  ],
- "updated": "2026-12-23T00:41:04Z"
+ "updated": "2026-12-23T18:25:58Z"
 }
