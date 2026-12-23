@@ -262,7 +262,7 @@
    "eval_before_cp": 234,
    "eval_after_cp": 30,
    "drop_cp": 204,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "65e93b30-f9fa-11f1-8d9b-cadc1d01000f",
@@ -294,7 +294,7 @@
    "eval_before_cp": 677,
    "eval_after_cp": 421,
    "drop_cp": 256,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "80d39a72-f9f9-11f1-a931-847bb001000f",
@@ -326,7 +326,7 @@
    "eval_before_cp": 54,
    "eval_after_cp": -491,
    "drop_cp": 545,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "80d39a72-f9f9-11f1-a931-847bb001000f",
@@ -358,7 +358,7 @@
    "eval_before_cp": 530,
    "eval_after_cp": 285,
    "drop_cp": 245,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "80d39a72-f9f9-11f1-a931-847bb001000f",
@@ -390,7 +390,7 @@
    "eval_before_cp": 792,
    "eval_after_cp": 506,
    "drop_cp": 286,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "b6373b58-f9f6-11f1-91c2-6d626e01000f",
@@ -422,7 +422,7 @@
    "eval_before_cp": -49,
    "eval_after_cp": -277,
    "drop_cp": 228,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b6373b58-f9f6-11f1-91c2-6d626e01000f",
@@ -454,7 +454,7 @@
    "eval_before_cp": 569,
    "eval_after_cp": 337,
    "drop_cp": 232,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b6373b58-f9f6-11f1-91c2-6d626e01000f",
@@ -486,7 +486,7 @@
    "eval_before_cp": 704,
    "eval_after_cp": 444,
    "drop_cp": 260,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b6373b58-f9f6-11f1-91c2-6d626e01000f",
@@ -518,7 +518,7 @@
    "eval_before_cp": 680,
    "eval_after_cp": 441,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7f59e49b-f9f4-11f1-a7c7-04eefe01000f",
@@ -550,7 +550,7 @@
    "eval_before_cp": 35,
    "eval_after_cp": -323,
    "drop_cp": 358,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7f59e49b-f9f4-11f1-a7c7-04eefe01000f",
@@ -582,7 +582,7 @@
    "eval_before_cp": 684,
    "eval_after_cp": 349,
    "drop_cp": 335,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "7f59e49b-f9f4-11f1-a7c7-04eefe01000f",
@@ -614,7 +614,7 @@
    "eval_before_cp": 572,
    "eval_after_cp": 368,
    "drop_cp": 204,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7f59e49b-f9f4-11f1-a7c7-04eefe01000f",
@@ -646,7 +646,7 @@
    "eval_before_cp": 397,
    "eval_after_cp": -144,
    "drop_cp": 541,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7f59e49b-f9f4-11f1-a7c7-04eefe01000f",
@@ -678,7 +678,7 @@
    "eval_before_cp": 305,
    "eval_after_cp": -606,
    "drop_cp": 911,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1f9275d4-f9f2-11f1-ad84-de16af01000f",
@@ -710,7 +710,7 @@
    "eval_before_cp": 222,
    "eval_after_cp": 15,
    "drop_cp": 207,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1f9275d4-f9f2-11f1-ad84-de16af01000f",
@@ -742,7 +742,7 @@
    "eval_before_cp": 749,
    "eval_after_cp": 517,
    "drop_cp": 232,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1f9275d4-f9f2-11f1-ad84-de16af01000f",
@@ -774,7 +774,7 @@
    "eval_before_cp": 457,
    "eval_after_cp": 128,
    "drop_cp": 329,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1f9275d4-f9f2-11f1-ad84-de16af01000f",
@@ -806,7 +806,7 @@
    "eval_before_cp": 713,
    "eval_after_cp": 505,
    "drop_cp": 208,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d8a811bb-f83e-11f1-911c-5ed63201000f",
@@ -838,7 +838,7 @@
    "eval_before_cp": 266,
    "eval_after_cp": -18,
    "drop_cp": 284,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d8a811bb-f83e-11f1-911c-5ed63201000f",
@@ -870,7 +870,7 @@
    "eval_before_cp": 208,
    "eval_after_cp": -155,
    "drop_cp": 363,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d8a811bb-f83e-11f1-911c-5ed63201000f",
@@ -902,7 +902,7 @@
    "eval_before_cp": 336,
    "eval_after_cp": -199,
    "drop_cp": 535,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "d8a811bb-f83e-11f1-911c-5ed63201000f",
@@ -934,7 +934,7 @@
    "eval_before_cp": -252,
    "eval_after_cp": -609,
    "drop_cp": 357,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "53290ea7-f839-11f1-921f-972bf401000f",
@@ -966,7 +966,7 @@
    "eval_before_cp": 199,
    "eval_after_cp": -228,
    "drop_cp": 427,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "af94420a-f835-11f1-8d94-ba7a4901000f",
@@ -998,7 +998,7 @@
    "eval_before_cp": 358,
    "eval_after_cp": 143,
    "drop_cp": 215,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "af94420a-f835-11f1-8d94-ba7a4901000f",
@@ -1030,7 +1030,7 @@
    "eval_before_cp": 164,
    "eval_after_cp": -203,
    "drop_cp": 367,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "af94420a-f835-11f1-8d94-ba7a4901000f",
@@ -1062,7 +1062,7 @@
    "eval_before_cp": -220,
    "eval_after_cp": -430,
    "drop_cp": 210,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1094,7 +1094,7 @@
    "eval_before_cp": 184,
    "eval_after_cp": -292,
    "drop_cp": 476,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1126,7 +1126,7 @@
    "eval_before_cp": -373,
    "eval_after_cp": -624,
    "drop_cp": 251,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1158,7 +1158,7 @@
    "eval_before_cp": 706,
    "eval_after_cp": 428,
    "drop_cp": 278,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1190,7 +1190,7 @@
    "eval_before_cp": 473,
    "eval_after_cp": 223,
    "drop_cp": 250,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1222,7 +1222,7 @@
    "eval_before_cp": 217,
    "eval_after_cp": 0,
    "drop_cp": 217,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1254,7 +1254,7 @@
    "eval_before_cp": -57,
    "eval_after_cp": -406,
    "drop_cp": 349,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1286,7 +1286,7 @@
    "eval_before_cp": -258,
    "eval_after_cp": -595,
    "drop_cp": 337,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1318,7 +1318,7 @@
    "eval_before_cp": 237,
    "eval_after_cp": -518,
    "drop_cp": 755,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7518430b-f7ed-11f1-a993-9bd55201000f",
@@ -1350,7 +1350,7 @@
    "eval_before_cp": -536,
    "eval_after_cp": -772,
    "drop_cp": 236,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c686e3c8-f7eb-11f1-afa5-32b3f701000f",
@@ -1382,7 +1382,7 @@
    "eval_before_cp": 442,
    "eval_after_cp": 159,
    "drop_cp": 283,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "07b837b0-f7e9-11f1-8b25-42b91a01000f",
@@ -1414,7 +1414,7 @@
    "eval_before_cp": -26,
    "eval_after_cp": -365,
    "drop_cp": 339,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "6a7f9c81-f7e7-11f1-921f-972bf401000f",
@@ -1446,7 +1446,7 @@
    "eval_before_cp": 457,
    "eval_after_cp": -32,
    "drop_cp": 489,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "6a7f9c81-f7e7-11f1-921f-972bf401000f",
@@ -1478,7 +1478,7 @@
    "eval_before_cp": 407,
    "eval_after_cp": -160,
    "drop_cp": 567,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "6a7f9c81-f7e7-11f1-921f-972bf401000f",
@@ -1510,7 +1510,7 @@
    "eval_before_cp": 90,
    "eval_after_cp": -318,
    "drop_cp": 408,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "6a7f9c81-f7e7-11f1-921f-972bf401000f",
@@ -1542,7 +1542,7 @@
    "eval_before_cp": -66,
    "eval_after_cp": -749,
    "drop_cp": 683,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "88856208-f7e5-11f1-9478-d88af501000f",
@@ -1574,7 +1574,7 @@
    "eval_before_cp": -131,
    "eval_after_cp": -659,
    "drop_cp": 528,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3e6bba1d-f65b-11f1-afd3-a6f88901000f",
@@ -1606,7 +1606,7 @@
    "eval_before_cp": 17,
    "eval_after_cp": -293,
    "drop_cp": 310,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3e6bba1d-f65b-11f1-afd3-a6f88901000f",
@@ -1638,7 +1638,7 @@
    "eval_before_cp": -1,
    "eval_after_cp": -282,
    "drop_cp": 281,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3e6bba1d-f65b-11f1-afd3-a6f88901000f",
@@ -1670,7 +1670,7 @@
    "eval_before_cp": -282,
    "eval_after_cp": -518,
    "drop_cp": 236,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cf43666b-f60b-11f1-a9a1-2146e701000f",
@@ -1702,7 +1702,7 @@
    "eval_before_cp": 478,
    "eval_after_cp": 239,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "69408d82-f60a-11f1-a9a1-2146e701000f",
@@ -1734,7 +1734,7 @@
    "eval_before_cp": 15,
    "eval_after_cp": -350,
    "drop_cp": 365,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "69408d82-f60a-11f1-a9a1-2146e701000f",
@@ -1766,7 +1766,7 @@
    "eval_before_cp": 228,
    "eval_after_cp": -431,
    "drop_cp": 659,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "69408d82-f60a-11f1-a9a1-2146e701000f",
@@ -1798,7 +1798,7 @@
    "eval_before_cp": 15,
    "eval_after_cp": -399,
    "drop_cp": 414,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "69408d82-f60a-11f1-a9a1-2146e701000f",
@@ -1830,7 +1830,7 @@
    "eval_before_cp": -24,
    "eval_after_cp": -421,
    "drop_cp": 397,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "69408d82-f60a-11f1-a9a1-2146e701000f",
@@ -1862,7 +1862,7 @@
    "eval_before_cp": -272,
    "eval_after_cp": -583,
    "drop_cp": 311,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "69408d82-f60a-11f1-a9a1-2146e701000f",
@@ -1894,7 +1894,7 @@
    "eval_before_cp": -541,
    "eval_after_cp": -810,
    "drop_cp": 269,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "6f014a73-f609-11f1-a9a1-2146e701000f",
@@ -1926,7 +1926,7 @@
    "eval_before_cp": 77,
    "eval_after_cp": -207,
    "drop_cp": 284,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "6f014a73-f609-11f1-a9a1-2146e701000f",
@@ -1958,7 +1958,7 @@
    "eval_before_cp": 70,
    "eval_after_cp": -198,
    "drop_cp": 268,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a075e259-f607-11f1-9521-8dd04901000f",
@@ -1990,7 +1990,7 @@
    "eval_before_cp": 271,
    "eval_after_cp": -48,
    "drop_cp": 319,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cf57a49e-f606-11f1-8fb8-9f671601000f",
@@ -2022,7 +2022,7 @@
    "eval_before_cp": -16,
    "eval_after_cp": -9998,
    "drop_cp": 9982,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d74c13b0-f5ec-11f1-a9a1-2146e701000f",
@@ -2054,7 +2054,7 @@
    "eval_before_cp": 303,
    "eval_after_cp": -170,
    "drop_cp": 473,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "d74c13b0-f5ec-11f1-a9a1-2146e701000f",
@@ -2086,7 +2086,7 @@
    "eval_before_cp": 110,
    "eval_after_cp": -579,
    "drop_cp": 689,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3cfd79b5-f5e0-11f1-9521-8dd04901000f",
@@ -2118,7 +2118,7 @@
    "eval_before_cp": 258,
    "eval_after_cp": -27,
    "drop_cp": 285,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3cfd79b5-f5e0-11f1-9521-8dd04901000f",
@@ -2150,7 +2150,7 @@
    "eval_before_cp": 212,
    "eval_after_cp": -344,
    "drop_cp": 556,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3cfd79b5-f5e0-11f1-9521-8dd04901000f",
@@ -2176,7 +2176,7 @@
    "eval_before_cp": 29,
    "eval_after_cp": -319,
    "drop_cp": 348,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3cfd79b5-f5e0-11f1-9521-8dd04901000f",
@@ -2208,7 +2208,7 @@
    "eval_before_cp": 32,
    "eval_after_cp": -191,
    "drop_cp": 223,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3cfd79b5-f5e0-11f1-9521-8dd04901000f",
@@ -2240,7 +2240,7 @@
    "eval_before_cp": 572,
    "eval_after_cp": 311,
    "drop_cp": 261,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3cfd79b5-f5e0-11f1-9521-8dd04901000f",
@@ -2272,7 +2272,7 @@
    "eval_before_cp": 588,
    "eval_after_cp": 216,
    "drop_cp": 372,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b343e01e-f5bd-11f1-b87a-4389cf01000f",
@@ -2304,7 +2304,7 @@
    "eval_before_cp": 435,
    "eval_after_cp": 130,
    "drop_cp": 305,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b343e01e-f5bd-11f1-b87a-4389cf01000f",
@@ -2336,7 +2336,7 @@
    "eval_before_cp": 151,
    "eval_after_cp": -246,
    "drop_cp": 397,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b343e01e-f5bd-11f1-b87a-4389cf01000f",
@@ -2358,7 +2358,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 287,
    "drop_cp": 9712,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b343e01e-f5bd-11f1-b87a-4389cf01000f",
@@ -2390,7 +2390,7 @@
    "eval_before_cp": 303,
    "eval_after_cp": -195,
    "drop_cp": 498,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b343e01e-f5bd-11f1-b87a-4389cf01000f",
@@ -2422,7 +2422,7 @@
    "eval_before_cp": 471,
    "eval_after_cp": 27,
    "drop_cp": 444,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4761626c-f5bb-11f1-9be8-d84f3601000f",
@@ -2454,7 +2454,7 @@
    "eval_before_cp": 139,
    "eval_after_cp": -275,
    "drop_cp": 414,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4761626c-f5bb-11f1-9be8-d84f3601000f",
@@ -2486,7 +2486,7 @@
    "eval_before_cp": -520,
    "eval_after_cp": -762,
    "drop_cp": 242,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "aeda715e-f5ab-11f1-b87a-4389cf01000f",
@@ -2518,7 +2518,7 @@
    "eval_before_cp": 50,
    "eval_after_cp": -223,
    "drop_cp": 273,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "aeda715e-f5ab-11f1-b87a-4389cf01000f",
@@ -2550,7 +2550,7 @@
    "eval_before_cp": -188,
    "eval_after_cp": -451,
    "drop_cp": 263,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "aeda715e-f5ab-11f1-b87a-4389cf01000f",
@@ -2582,7 +2582,7 @@
    "eval_before_cp": -419,
    "eval_after_cp": -9998,
    "drop_cp": 9579,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bd51a1fe-f548-11f1-8ab3-4dd61901000f",
@@ -2614,7 +2614,7 @@
    "eval_before_cp": 762,
    "eval_after_cp": 399,
    "drop_cp": 363,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bd51a1fe-f548-11f1-8ab3-4dd61901000f",
@@ -2646,7 +2646,7 @@
    "eval_before_cp": 535,
    "eval_after_cp": 8,
    "drop_cp": 527,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bd51a1fe-f548-11f1-8ab3-4dd61901000f",
@@ -2678,7 +2678,7 @@
    "eval_before_cp": 312,
    "eval_after_cp": -299,
    "drop_cp": 611,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bd51a1fe-f548-11f1-8ab3-4dd61901000f",
@@ -2710,7 +2710,7 @@
    "eval_before_cp": -441,
    "eval_after_cp": -9991,
    "drop_cp": 9550,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1a270fae-f542-11f1-8ab3-4dd61901000f",
@@ -2742,7 +2742,7 @@
    "eval_before_cp": 443,
    "eval_after_cp": 136,
    "drop_cp": 307,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1a270fae-f542-11f1-8ab3-4dd61901000f",
@@ -2774,7 +2774,7 @@
    "eval_before_cp": 463,
    "eval_after_cp": 255,
    "drop_cp": 208,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fdb10a56-f521-11f1-a5d8-29eaa301000f",
@@ -2806,7 +2806,7 @@
    "eval_before_cp": -57,
    "eval_after_cp": -538,
    "drop_cp": 481,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fdb10a56-f521-11f1-a5d8-29eaa301000f",
@@ -2838,7 +2838,7 @@
    "eval_before_cp": 359,
    "eval_after_cp": 159,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fdb10a56-f521-11f1-a5d8-29eaa301000f",
@@ -2870,7 +2870,7 @@
    "eval_before_cp": 548,
    "eval_after_cp": -33,
    "drop_cp": 581,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "785fafba-f50e-11f1-a9a1-2146e701000f",
@@ -2902,7 +2902,7 @@
    "eval_before_cp": 36,
    "eval_after_cp": -415,
    "drop_cp": 451,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d46b6ba7-f504-11f1-9337-ac181801000f",
@@ -2934,7 +2934,7 @@
    "eval_before_cp": 76,
    "eval_after_cp": -375,
    "drop_cp": 451,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d46b6ba7-f504-11f1-9337-ac181801000f",
@@ -2966,7 +2966,7 @@
    "eval_before_cp": 94,
    "eval_after_cp": -229,
    "drop_cp": 323,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d46b6ba7-f504-11f1-9337-ac181801000f",
@@ -2996,7 +2996,7 @@
    "eval_before_cp": 618,
    "eval_after_cp": 10,
    "drop_cp": 608,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d46b6ba7-f504-11f1-9337-ac181801000f",
@@ -3028,7 +3028,7 @@
    "eval_before_cp": 503,
    "eval_after_cp": 228,
    "drop_cp": 275,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "baa0daa0-f454-11f1-9337-ac181801000f",
@@ -3060,7 +3060,7 @@
    "eval_before_cp": 186,
    "eval_after_cp": -17,
    "drop_cp": 203,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "baa0daa0-f454-11f1-9337-ac181801000f",
@@ -3092,7 +3092,7 @@
    "eval_before_cp": 482,
    "eval_after_cp": 33,
    "drop_cp": 449,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c2c39c92-f2e8-11f1-aff7-b95be701000f",
@@ -3124,7 +3124,7 @@
    "eval_before_cp": -447,
    "eval_after_cp": -722,
    "drop_cp": 275,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d1c4bcf7-f2e5-11f1-b9f8-a6615201000f",
@@ -3156,7 +3156,7 @@
    "eval_before_cp": -105,
    "eval_after_cp": -360,
    "drop_cp": 255,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d1c4bcf7-f2e5-11f1-b9f8-a6615201000f",
@@ -3188,7 +3188,7 @@
    "eval_before_cp": -200,
    "eval_after_cp": -481,
    "drop_cp": 281,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d1c4bcf7-f2e5-11f1-b9f8-a6615201000f",
@@ -3220,7 +3220,7 @@
    "eval_before_cp": 535,
    "eval_after_cp": 32,
    "drop_cp": 503,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d1c4bcf7-f2e5-11f1-b9f8-a6615201000f",
@@ -3252,7 +3252,7 @@
    "eval_before_cp": 19,
    "eval_after_cp": -320,
    "drop_cp": 339,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d1c4bcf7-f2e5-11f1-b9f8-a6615201000f",
@@ -3284,7 +3284,7 @@
    "eval_before_cp": 581,
    "eval_after_cp": 362,
    "drop_cp": 219,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d1c4bcf7-f2e5-11f1-b9f8-a6615201000f",
@@ -3316,7 +3316,7 @@
    "eval_before_cp": 573,
    "eval_after_cp": 122,
    "drop_cp": 451,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3348,7 +3348,7 @@
    "eval_before_cp": 654,
    "eval_after_cp": 292,
    "drop_cp": 362,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3380,7 +3380,7 @@
    "eval_before_cp": 582,
    "eval_after_cp": -82,
    "drop_cp": 664,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3412,7 +3412,7 @@
    "eval_before_cp": -41,
    "eval_after_cp": -542,
    "drop_cp": 501,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3444,7 +3444,7 @@
    "eval_before_cp": 333,
    "eval_after_cp": -599,
    "drop_cp": 932,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3476,7 +3476,7 @@
    "eval_before_cp": 234,
    "eval_after_cp": -478,
    "drop_cp": 712,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3508,7 +3508,7 @@
    "eval_before_cp": 586,
    "eval_after_cp": -402,
    "drop_cp": 988,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3540,7 +3540,7 @@
    "eval_before_cp": 299,
    "eval_after_cp": -3,
    "drop_cp": 302,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3572,7 +3572,7 @@
    "eval_before_cp": -8,
    "eval_after_cp": -277,
    "drop_cp": 269,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3604,7 +3604,7 @@
    "eval_before_cp": -89,
    "eval_after_cp": -334,
    "drop_cp": 245,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3636,7 +3636,7 @@
    "eval_before_cp": -352,
    "eval_after_cp": -558,
    "drop_cp": 206,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3666,7 +3666,7 @@
    "eval_before_cp": -508,
    "eval_after_cp": -9985,
    "drop_cp": 9477,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a516d21c-f2e3-11f1-8c94-91998401000f",
@@ -3698,7 +3698,7 @@
    "eval_before_cp": -532,
    "eval_after_cp": -9989,
    "drop_cp": 9457,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca31df87-f2be-11f1-a318-bc853001000f",
@@ -3730,7 +3730,7 @@
    "eval_before_cp": 546,
    "eval_after_cp": 336,
    "drop_cp": 210,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca31df87-f2be-11f1-a318-bc853001000f",
@@ -3762,7 +3762,7 @@
    "eval_before_cp": 502,
    "eval_after_cp": 199,
    "drop_cp": 303,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca31df87-f2be-11f1-a318-bc853001000f",
@@ -3794,7 +3794,7 @@
    "eval_before_cp": 479,
    "eval_after_cp": 264,
    "drop_cp": 215,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca31df87-f2be-11f1-a318-bc853001000f",
@@ -3826,7 +3826,7 @@
    "eval_before_cp": 549,
    "eval_after_cp": 186,
    "drop_cp": 363,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "526a2022-f29d-11f1-ac27-aeef6201000f",
@@ -3858,7 +3858,7 @@
    "eval_before_cp": 105,
    "eval_after_cp": -436,
    "drop_cp": 541,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "526a2022-f29d-11f1-ac27-aeef6201000f",
@@ -3890,7 +3890,7 @@
    "eval_before_cp": 476,
    "eval_after_cp": 67,
    "drop_cp": 409,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "526a2022-f29d-11f1-ac27-aeef6201000f",
@@ -3922,7 +3922,7 @@
    "eval_before_cp": 647,
    "eval_after_cp": 416,
    "drop_cp": 231,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "526a2022-f29d-11f1-ac27-aeef6201000f",
@@ -3954,7 +3954,7 @@
    "eval_before_cp": 369,
    "eval_after_cp": -515,
    "drop_cp": 884,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "526a2022-f29d-11f1-ac27-aeef6201000f",
@@ -3986,7 +3986,7 @@
    "eval_before_cp": -540,
    "eval_after_cp": -9998,
    "drop_cp": 9458,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "91cfadfe-f1d9-11f1-8c94-91998401000f",
@@ -4018,7 +4018,7 @@
    "eval_before_cp": 171,
    "eval_after_cp": -94,
    "drop_cp": 265,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "91cfadfe-f1d9-11f1-8c94-91998401000f",
@@ -4050,7 +4050,7 @@
    "eval_before_cp": 44,
    "eval_after_cp": -218,
    "drop_cp": 262,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "91cfadfe-f1d9-11f1-8c94-91998401000f",
@@ -4082,7 +4082,7 @@
    "eval_before_cp": -205,
    "eval_after_cp": -770,
    "drop_cp": 565,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "91cfadfe-f1d9-11f1-8c94-91998401000f",
@@ -4114,7 +4114,7 @@
    "eval_before_cp": -255,
    "eval_after_cp": -717,
    "drop_cp": 462,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "91cfadfe-f1d9-11f1-8c94-91998401000f",
@@ -4146,7 +4146,7 @@
    "eval_before_cp": -259,
    "eval_after_cp": -671,
    "drop_cp": 412,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "91cfadfe-f1d9-11f1-8c94-91998401000f",
@@ -4178,7 +4178,7 @@
    "eval_before_cp": -178,
    "eval_after_cp": -413,
    "drop_cp": 235,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "91cfadfe-f1d9-11f1-8c94-91998401000f",
@@ -4210,7 +4210,7 @@
    "eval_before_cp": -21,
    "eval_after_cp": -373,
    "drop_cp": 352,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4242,7 +4242,7 @@
    "eval_before_cp": 167,
    "eval_after_cp": -312,
    "drop_cp": 479,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4274,7 +4274,7 @@
    "eval_before_cp": 447,
    "eval_after_cp": -192,
    "drop_cp": 639,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4304,7 +4304,7 @@
    "eval_before_cp": 9997,
    "eval_after_cp": 506,
    "drop_cp": 9491,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4336,7 +4336,7 @@
    "eval_before_cp": 524,
    "eval_after_cp": -46,
    "drop_cp": 570,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4368,7 +4368,7 @@
    "eval_before_cp": -97,
    "eval_after_cp": -585,
    "drop_cp": 488,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4400,7 +4400,7 @@
    "eval_before_cp": -33,
    "eval_after_cp": -618,
    "drop_cp": 585,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4432,7 +4432,7 @@
    "eval_before_cp": -101,
    "eval_after_cp": -637,
    "drop_cp": 536,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "552078f2-f1d7-11f1-b839-734f5801000f",
@@ -4464,7 +4464,7 @@
    "eval_before_cp": -427,
    "eval_after_cp": -713,
    "drop_cp": 286,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "15286e4c-f0d4-11f1-b839-734f5801000f",
@@ -4496,7 +4496,7 @@
    "eval_before_cp": 123,
    "eval_after_cp": -516,
    "drop_cp": 639,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "15286e4c-f0d4-11f1-b839-734f5801000f",
@@ -4528,7 +4528,7 @@
    "eval_before_cp": 437,
    "eval_after_cp": -327,
    "drop_cp": 764,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "15286e4c-f0d4-11f1-b839-734f5801000f",
@@ -4560,7 +4560,7 @@
    "eval_before_cp": 254,
    "eval_after_cp": -354,
    "drop_cp": 608,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "15286e4c-f0d4-11f1-b839-734f5801000f",
@@ -4592,7 +4592,7 @@
    "eval_before_cp": -66,
    "eval_after_cp": -304,
    "drop_cp": 238,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "15286e4c-f0d4-11f1-b839-734f5801000f",
@@ -4624,7 +4624,7 @@
    "eval_before_cp": -322,
    "eval_after_cp": -655,
    "drop_cp": 333,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "93cbee58-f0d2-11f1-ac27-aeef6201000f",
@@ -4656,7 +4656,7 @@
    "eval_before_cp": 196,
    "eval_after_cp": -27,
    "drop_cp": 223,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d4457a40-f0d1-11f1-a361-a8d58a01000f",
@@ -4688,7 +4688,7 @@
    "eval_before_cp": 713,
    "eval_after_cp": -389,
    "drop_cp": 1102,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "d4457a40-f0d1-11f1-a361-a8d58a01000f",
@@ -4720,7 +4720,7 @@
    "eval_before_cp": -365,
    "eval_after_cp": -585,
    "drop_cp": 220,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7acd136a-f086-11f1-b839-734f5801000f",
@@ -4752,7 +4752,7 @@
    "eval_before_cp": 29,
    "eval_after_cp": -272,
    "drop_cp": 301,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7acd136a-f086-11f1-b839-734f5801000f",
@@ -4784,7 +4784,7 @@
    "eval_before_cp": -386,
    "eval_after_cp": -9999,
    "drop_cp": 9613,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "41a02753-f084-11f1-a361-a8d58a01000f",
@@ -4816,7 +4816,7 @@
    "eval_before_cp": 411,
    "eval_after_cp": -63,
    "drop_cp": 474,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "41a02753-f084-11f1-a361-a8d58a01000f",
@@ -4848,7 +4848,7 @@
    "eval_before_cp": 276,
    "eval_after_cp": -293,
    "drop_cp": 569,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "41a02753-f084-11f1-a361-a8d58a01000f",
@@ -4880,7 +4880,7 @@
    "eval_before_cp": -281,
    "eval_after_cp": -481,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "41a02753-f084-11f1-a361-a8d58a01000f",
@@ -4912,7 +4912,7 @@
    "eval_before_cp": 327,
    "eval_after_cp": 0,
    "drop_cp": 327,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "41a02753-f084-11f1-a361-a8d58a01000f",
@@ -4944,7 +4944,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -293,
    "drop_cp": 293,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "41a02753-f084-11f1-a361-a8d58a01000f",
@@ -4970,7 +4970,7 @@
    "eval_before_cp": 56,
    "eval_after_cp": -665,
    "drop_cp": 721,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "926a70ec-f082-11f1-a361-a8d58a01000f",
@@ -5002,7 +5002,7 @@
    "eval_before_cp": 519,
    "eval_after_cp": 288,
    "drop_cp": 231,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3158e4c2-f082-11f1-87cf-51212801000f",
@@ -5034,7 +5034,7 @@
    "eval_before_cp": 64,
    "eval_after_cp": -170,
    "drop_cp": 234,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3158e4c2-f082-11f1-87cf-51212801000f",
@@ -5066,7 +5066,7 @@
    "eval_before_cp": 554,
    "eval_after_cp": 212,
    "drop_cp": 342,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f6ee149-f081-11f1-87cf-51212801000f",
@@ -5098,7 +5098,7 @@
    "eval_before_cp": 238,
    "eval_after_cp": -131,
    "drop_cp": 369,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f6ee149-f081-11f1-87cf-51212801000f",
@@ -5130,7 +5130,7 @@
    "eval_before_cp": 287,
    "eval_after_cp": -139,
    "drop_cp": 426,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f6ee149-f081-11f1-87cf-51212801000f",
@@ -5162,7 +5162,7 @@
    "eval_before_cp": 305,
    "eval_after_cp": -15,
    "drop_cp": 320,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f6ee149-f081-11f1-87cf-51212801000f",
@@ -5194,7 +5194,7 @@
    "eval_before_cp": 238,
    "eval_after_cp": -99,
    "drop_cp": 337,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a70ebeaa-f07f-11f1-8c94-91998401000f",
@@ -5226,7 +5226,7 @@
    "eval_before_cp": 91,
    "eval_after_cp": -117,
    "drop_cp": 208,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a70ebeaa-f07f-11f1-8c94-91998401000f",
@@ -5258,7 +5258,7 @@
    "eval_before_cp": 52,
    "eval_after_cp": -206,
    "drop_cp": 258,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a70ebeaa-f07f-11f1-8c94-91998401000f",
@@ -5280,7 +5280,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 560,
    "drop_cp": 9439,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "a70ebeaa-f07f-11f1-8c94-91998401000f",
@@ -5302,7 +5302,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": -577,
    "drop_cp": 10576,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "a70ebeaa-f07f-11f1-8c94-91998401000f",
@@ -5324,7 +5324,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 0,
    "drop_cp": 9999,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a70ebeaa-f07f-11f1-8c94-91998401000f",
@@ -5346,7 +5346,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 410,
    "drop_cp": 9589,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "a70ebeaa-f07f-11f1-8c94-91998401000f",
@@ -5378,7 +5378,7 @@
    "eval_before_cp": 9991,
    "eval_after_cp": -731,
    "drop_cp": 10722,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4e05953d-ecf4-11f1-a12c-bed76f01000f",
@@ -5410,7 +5410,7 @@
    "eval_before_cp": 247,
    "eval_after_cp": -46,
    "drop_cp": 293,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4e05953d-ecf4-11f1-a12c-bed76f01000f",
@@ -5442,7 +5442,7 @@
    "eval_before_cp": 413,
    "eval_after_cp": 115,
    "drop_cp": 298,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4e05953d-ecf4-11f1-a12c-bed76f01000f",
@@ -5472,7 +5472,7 @@
    "eval_before_cp": 9997,
    "eval_after_cp": -366,
    "drop_cp": 10363,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "c2dff037-ecf3-11f1-9615-7937be01000f",
@@ -5504,7 +5504,7 @@
    "eval_before_cp": 96,
    "eval_after_cp": -252,
    "drop_cp": 348,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cd0b8561-ec7c-11f1-8a35-9f6b7c01000f",
@@ -5536,7 +5536,7 @@
    "eval_before_cp": -133,
    "eval_after_cp": -372,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cd0b8561-ec7c-11f1-8a35-9f6b7c01000f",
@@ -5568,7 +5568,7 @@
    "eval_before_cp": 279,
    "eval_after_cp": -152,
    "drop_cp": 431,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "cd0b8561-ec7c-11f1-8a35-9f6b7c01000f",
@@ -5600,7 +5600,7 @@
    "eval_before_cp": 610,
    "eval_after_cp": -503,
    "drop_cp": 1113,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4a4d1a27-ec33-11f1-9286-75b54501000f",
@@ -5632,7 +5632,7 @@
    "eval_before_cp": 305,
    "eval_after_cp": -17,
    "drop_cp": 322,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4a4d1a27-ec33-11f1-9286-75b54501000f",
@@ -5664,7 +5664,7 @@
    "eval_before_cp": 260,
    "eval_after_cp": -374,
    "drop_cp": 634,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4a4d1a27-ec33-11f1-9286-75b54501000f",
@@ -5696,7 +5696,7 @@
    "eval_before_cp": 48,
    "eval_after_cp": -852,
    "drop_cp": 900,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5728,7 +5728,7 @@
    "eval_before_cp": 398,
    "eval_after_cp": 63,
    "drop_cp": 335,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5760,7 +5760,7 @@
    "eval_before_cp": 291,
    "eval_after_cp": -162,
    "drop_cp": 453,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5792,7 +5792,7 @@
    "eval_before_cp": 410,
    "eval_after_cp": -325,
    "drop_cp": 735,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5824,7 +5824,7 @@
    "eval_before_cp": 525,
    "eval_after_cp": -436,
    "drop_cp": 961,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5856,7 +5856,7 @@
    "eval_before_cp": -417,
    "eval_after_cp": -671,
    "drop_cp": 254,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5888,7 +5888,7 @@
    "eval_before_cp": -435,
    "eval_after_cp": -675,
    "drop_cp": 240,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5920,7 +5920,7 @@
    "eval_before_cp": -9,
    "eval_after_cp": -318,
    "drop_cp": 309,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e352b66d-ec30-11f1-af89-cba78e01000f",
@@ -5952,7 +5952,7 @@
    "eval_before_cp": -327,
    "eval_after_cp": -566,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e501e6d9-ebde-11f1-9aae-3c219501000f",
@@ -5984,7 +5984,7 @@
    "eval_before_cp": -40,
    "eval_after_cp": -348,
    "drop_cp": 308,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e501e6d9-ebde-11f1-9aae-3c219501000f",
@@ -6016,7 +6016,7 @@
    "eval_before_cp": 663,
    "eval_after_cp": 358,
    "drop_cp": 305,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e501e6d9-ebde-11f1-9aae-3c219501000f",
@@ -6048,7 +6048,7 @@
    "eval_before_cp": 525,
    "eval_after_cp": 268,
    "drop_cp": 257,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e501e6d9-ebde-11f1-9aae-3c219501000f",
@@ -6080,7 +6080,7 @@
    "eval_before_cp": 731,
    "eval_after_cp": 445,
    "drop_cp": 286,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e501e6d9-ebde-11f1-9aae-3c219501000f",
@@ -6112,7 +6112,7 @@
    "eval_before_cp": 757,
    "eval_after_cp": -9996,
    "drop_cp": 10753,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "eac16ae2-e947-11f1-99c9-00282801000f",
@@ -6144,7 +6144,7 @@
    "eval_before_cp": 645,
    "eval_after_cp": 162,
    "drop_cp": 483,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "eac16ae2-e947-11f1-99c9-00282801000f",
@@ -6176,7 +6176,7 @@
    "eval_before_cp": 779,
    "eval_after_cp": 564,
    "drop_cp": 215,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1e8c2210-e8de-11f1-9085-ab301801000f",
@@ -6208,7 +6208,7 @@
    "eval_before_cp": 548,
    "eval_after_cp": -10,
    "drop_cp": 558,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1e8c2210-e8de-11f1-9085-ab301801000f",
@@ -6240,7 +6240,7 @@
    "eval_before_cp": -43,
    "eval_after_cp": -319,
    "drop_cp": 276,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1e8c2210-e8de-11f1-9085-ab301801000f",
@@ -6272,7 +6272,7 @@
    "eval_before_cp": -99,
    "eval_after_cp": -531,
    "drop_cp": 432,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1e8c2210-e8de-11f1-9085-ab301801000f",
@@ -6304,7 +6304,7 @@
    "eval_before_cp": -91,
    "eval_after_cp": -434,
    "drop_cp": 343,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1e8c2210-e8de-11f1-9085-ab301801000f",
@@ -6336,7 +6336,7 @@
    "eval_before_cp": -302,
    "eval_after_cp": -806,
    "drop_cp": 504,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "87ea6c27-e879-11f1-90fa-d9e74401000f",
@@ -6368,7 +6368,7 @@
    "eval_before_cp": 212,
    "eval_after_cp": -298,
    "drop_cp": 510,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "87ea6c27-e879-11f1-90fa-d9e74401000f",
@@ -6400,7 +6400,7 @@
    "eval_before_cp": 443,
    "eval_after_cp": -76,
    "drop_cp": 519,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "87ea6c27-e879-11f1-90fa-d9e74401000f",
@@ -6432,7 +6432,7 @@
    "eval_before_cp": -72,
    "eval_after_cp": -584,
    "drop_cp": 512,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "87ea6c27-e879-11f1-90fa-d9e74401000f",
@@ -6464,7 +6464,7 @@
    "eval_before_cp": 367,
    "eval_after_cp": -500,
    "drop_cp": 867,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "87ea6c27-e879-11f1-90fa-d9e74401000f",
@@ -6496,7 +6496,7 @@
    "eval_before_cp": -565,
    "eval_after_cp": -791,
    "drop_cp": 226,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2d0c50e9-e877-11f1-85c3-d9fa4401000f",
@@ -6528,7 +6528,7 @@
    "eval_before_cp": 161,
    "eval_after_cp": -430,
    "drop_cp": 591,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2d0c50e9-e877-11f1-85c3-d9fa4401000f",
@@ -6560,7 +6560,7 @@
    "eval_before_cp": 386,
    "eval_after_cp": 121,
    "drop_cp": 265,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "2d0c50e9-e877-11f1-85c3-d9fa4401000f",
@@ -6592,7 +6592,7 @@
    "eval_before_cp": 856,
    "eval_after_cp": 598,
    "drop_cp": 258,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "2d0c50e9-e877-11f1-85c3-d9fa4401000f",
@@ -6624,7 +6624,7 @@
    "eval_before_cp": 934,
    "eval_after_cp": 562,
    "drop_cp": 372,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "2d0c50e9-e877-11f1-85c3-d9fa4401000f",
@@ -6656,7 +6656,7 @@
    "eval_before_cp": 771,
    "eval_after_cp": 540,
    "drop_cp": 231,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "2d0c50e9-e877-11f1-85c3-d9fa4401000f",
@@ -6688,7 +6688,7 @@
    "eval_before_cp": 9994,
    "eval_after_cp": 28,
    "drop_cp": 9966,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "88e67825-e827-11f1-af33-2b31e401000f",
@@ -6720,7 +6720,7 @@
    "eval_before_cp": 615,
    "eval_after_cp": 415,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "88e67825-e827-11f1-af33-2b31e401000f",
@@ -6752,7 +6752,7 @@
    "eval_before_cp": 455,
    "eval_after_cp": -244,
    "drop_cp": 699,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "88e67825-e827-11f1-af33-2b31e401000f",
@@ -6784,7 +6784,7 @@
    "eval_before_cp": 207,
    "eval_after_cp": -204,
    "drop_cp": 411,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f5f64fd0-e825-11f1-ac9d-eac64901000f",
@@ -6816,7 +6816,7 @@
    "eval_before_cp": 97,
    "eval_after_cp": -401,
    "drop_cp": 498,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f5f64fd0-e825-11f1-ac9d-eac64901000f",
@@ -6848,7 +6848,7 @@
    "eval_before_cp": -103,
    "eval_after_cp": -535,
    "drop_cp": 432,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bd2856d0-e824-11f1-86f3-b0464e01000f",
@@ -6880,7 +6880,7 @@
    "eval_before_cp": 510,
    "eval_after_cp": 297,
    "drop_cp": 213,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "623314c6-e823-11f1-86f3-b0464e01000f",
@@ -6912,7 +6912,7 @@
    "eval_before_cp": 40,
    "eval_after_cp": -160,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "623314c6-e823-11f1-86f3-b0464e01000f",
@@ -6944,7 +6944,7 @@
    "eval_before_cp": -204,
    "eval_after_cp": -496,
    "drop_cp": 292,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d64e4cf5-e7d2-11f1-99c9-00282801000f",
@@ -6976,7 +6976,7 @@
    "eval_before_cp": 598,
    "eval_after_cp": 0,
    "drop_cp": 598,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d64e4cf5-e7d2-11f1-99c9-00282801000f",
@@ -7008,7 +7008,7 @@
    "eval_before_cp": -181,
    "eval_after_cp": -531,
    "drop_cp": 350,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d64e4cf5-e7d2-11f1-99c9-00282801000f",
@@ -7040,7 +7040,7 @@
    "eval_before_cp": -592,
    "eval_after_cp": -836,
    "drop_cp": 244,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bba32c0a-e7d1-11f1-9972-1b556d01000f",
@@ -7072,7 +7072,7 @@
    "eval_before_cp": -57,
    "eval_after_cp": -351,
    "drop_cp": 294,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bba32c0a-e7d1-11f1-9972-1b556d01000f",
@@ -7104,7 +7104,7 @@
    "eval_before_cp": 67,
    "eval_after_cp": -140,
    "drop_cp": 207,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bba32c0a-e7d1-11f1-9972-1b556d01000f",
@@ -7136,7 +7136,7 @@
    "eval_before_cp": 758,
    "eval_after_cp": -177,
    "drop_cp": 935,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "0d6fa384-e7d0-11f1-af48-6cd56901000f",
@@ -7168,7 +7168,7 @@
    "eval_before_cp": 276,
    "eval_after_cp": -173,
    "drop_cp": 449,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0d6fa384-e7d0-11f1-af48-6cd56901000f",
@@ -7200,7 +7200,7 @@
    "eval_before_cp": 362,
    "eval_after_cp": -757,
    "drop_cp": 1119,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "95dcb553-e7a7-11f1-85c3-d9fa4401000f",
@@ -7232,7 +7232,7 @@
    "eval_before_cp": 133,
    "eval_after_cp": -274,
    "drop_cp": 407,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc0c84ba-e723-11f1-8dd6-d669c801000f",
@@ -7264,7 +7264,7 @@
    "eval_before_cp": 264,
    "eval_after_cp": 43,
    "drop_cp": 221,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc0c84ba-e723-11f1-8dd6-d669c801000f",
@@ -7296,7 +7296,7 @@
    "eval_before_cp": 67,
    "eval_after_cp": -168,
    "drop_cp": 235,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc0c84ba-e723-11f1-8dd6-d669c801000f",
@@ -7328,7 +7328,7 @@
    "eval_before_cp": 271,
    "eval_after_cp": -383,
    "drop_cp": 654,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc0c84ba-e723-11f1-8dd6-d669c801000f",
@@ -7360,7 +7360,7 @@
    "eval_before_cp": -159,
    "eval_after_cp": -436,
    "drop_cp": 277,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc0c84ba-e723-11f1-8dd6-d669c801000f",
@@ -7392,7 +7392,7 @@
    "eval_before_cp": -444,
    "eval_after_cp": -748,
    "drop_cp": 304,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc0c84ba-e723-11f1-8dd6-d669c801000f",
@@ -7424,7 +7424,7 @@
    "eval_before_cp": 330,
    "eval_after_cp": -614,
    "drop_cp": 944,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc0c84ba-e723-11f1-8dd6-d669c801000f",
@@ -7456,7 +7456,7 @@
    "eval_before_cp": -558,
    "eval_after_cp": -861,
    "drop_cp": 303,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a229f967-e722-11f1-9085-ab301801000f",
@@ -7488,7 +7488,7 @@
    "eval_before_cp": 182,
    "eval_after_cp": -168,
    "drop_cp": 350,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a229f967-e722-11f1-9085-ab301801000f",
@@ -7520,7 +7520,7 @@
    "eval_before_cp": 398,
    "eval_after_cp": 197,
    "drop_cp": 201,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a229f967-e722-11f1-9085-ab301801000f",
@@ -7552,7 +7552,7 @@
    "eval_before_cp": 182,
    "eval_after_cp": -25,
    "drop_cp": 207,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a229f967-e722-11f1-9085-ab301801000f",
@@ -7584,7 +7584,7 @@
    "eval_before_cp": 739,
    "eval_after_cp": 232,
    "drop_cp": 507,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "e72dbcee-e720-11f1-ac9d-eac64901000f",
@@ -7616,7 +7616,7 @@
    "eval_before_cp": 46,
    "eval_after_cp": -214,
    "drop_cp": 260,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2b9abeb0-e71f-11f1-9972-1b556d01000f",
@@ -7648,7 +7648,7 @@
    "eval_before_cp": 219,
    "eval_after_cp": -397,
    "drop_cp": 616,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2b9abeb0-e71f-11f1-9972-1b556d01000f",
@@ -7680,7 +7680,7 @@
    "eval_before_cp": -582,
    "eval_after_cp": -906,
    "drop_cp": 324,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1c68e4b5-e71d-11f1-ac9d-eac64901000f",
@@ -7712,7 +7712,7 @@
    "eval_before_cp": 124,
    "eval_after_cp": -80,
    "drop_cp": 204,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1c68e4b5-e71d-11f1-ac9d-eac64901000f",
@@ -7744,7 +7744,7 @@
    "eval_before_cp": 192,
    "eval_after_cp": -11,
    "drop_cp": 203,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1c68e4b5-e71d-11f1-ac9d-eac64901000f",
@@ -7776,7 +7776,7 @@
    "eval_before_cp": 387,
    "eval_after_cp": 160,
    "drop_cp": 227,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1c68e4b5-e71d-11f1-ac9d-eac64901000f",
@@ -7808,7 +7808,7 @@
    "eval_before_cp": 252,
    "eval_after_cp": 0,
    "drop_cp": 252,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "66480a7b-fb62-11f1-97c4-5a9c4001000f",
@@ -7840,7 +7840,7 @@
    "eval_before_cp": -36,
    "eval_after_cp": -312,
    "drop_cp": 276,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "66480a7b-fb62-11f1-97c4-5a9c4001000f",
@@ -7872,7 +7872,7 @@
    "eval_before_cp": -423,
    "eval_after_cp": -689,
    "drop_cp": 266,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f13b616-fb60-11f1-898e-5a07d901000f",
@@ -7904,7 +7904,7 @@
    "eval_before_cp": 302,
    "eval_after_cp": -30,
    "drop_cp": 332,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f13b616-fb60-11f1-898e-5a07d901000f",
@@ -7936,7 +7936,7 @@
    "eval_before_cp": 491,
    "eval_after_cp": 0,
    "drop_cp": 491,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f13b616-fb60-11f1-898e-5a07d901000f",
@@ -7968,7 +7968,7 @@
    "eval_before_cp": 3,
    "eval_after_cp": -215,
    "drop_cp": 218,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4f13b616-fb60-11f1-898e-5a07d901000f",
@@ -8000,7 +8000,7 @@
    "eval_before_cp": 479,
    "eval_after_cp": 252,
    "drop_cp": 227,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4befa46f-fb5e-11f1-97c4-5a9c4001000f",
@@ -8032,7 +8032,7 @@
    "eval_before_cp": -24,
    "eval_after_cp": -272,
    "drop_cp": 248,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4befa46f-fb5e-11f1-97c4-5a9c4001000f",
@@ -8064,7 +8064,7 @@
    "eval_before_cp": 740,
    "eval_after_cp": 418,
    "drop_cp": 322,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4befa46f-fb5e-11f1-97c4-5a9c4001000f",
@@ -8096,7 +8096,7 @@
    "eval_before_cp": 588,
    "eval_after_cp": 286,
    "drop_cp": 302,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "96e63c2a-fb5c-11f1-bdaf-8dede301000f",
@@ -8128,7 +8128,7 @@
    "eval_before_cp": 12,
    "eval_after_cp": -197,
    "drop_cp": 209,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "96e63c2a-fb5c-11f1-bdaf-8dede301000f",
@@ -8160,7 +8160,7 @@
    "eval_before_cp": -99,
    "eval_after_cp": -566,
    "drop_cp": 467,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5422bd98-fb59-11f1-b336-fcf43801000f",
@@ -8192,7 +8192,7 @@
    "eval_before_cp": 173,
    "eval_after_cp": -276,
    "drop_cp": 449,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5422bd98-fb59-11f1-b336-fcf43801000f",
@@ -8224,7 +8224,7 @@
    "eval_before_cp": -38,
    "eval_after_cp": -480,
    "drop_cp": 442,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5422bd98-fb59-11f1-b336-fcf43801000f",
@@ -8256,7 +8256,7 @@
    "eval_before_cp": -304,
    "eval_after_cp": -532,
    "drop_cp": 228,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e403aa09-fa7c-11f1-b4b9-8ba94801000f",
@@ -8288,7 +8288,7 @@
    "eval_before_cp": 255,
    "eval_after_cp": -16,
    "drop_cp": 271,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e403aa09-fa7c-11f1-b4b9-8ba94801000f",
@@ -8320,7 +8320,7 @@
    "eval_before_cp": -37,
    "eval_after_cp": -274,
    "drop_cp": 237,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e403aa09-fa7c-11f1-b4b9-8ba94801000f",
@@ -8352,7 +8352,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -611,
    "drop_cp": 611,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "74d02cc2-fa7a-11f1-b4ef-f71f4101000f",
@@ -8384,7 +8384,7 @@
    "eval_before_cp": 81,
    "eval_after_cp": -167,
    "drop_cp": 248,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "74d02cc2-fa7a-11f1-b4ef-f71f4101000f",
@@ -8416,7 +8416,7 @@
    "eval_before_cp": 122,
    "eval_after_cp": -97,
    "drop_cp": 219,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "74d02cc2-fa7a-11f1-b4ef-f71f4101000f",
@@ -8448,7 +8448,7 @@
    "eval_before_cp": 109,
    "eval_after_cp": -109,
    "drop_cp": 218,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "74d02cc2-fa7a-11f1-b4ef-f71f4101000f",
@@ -8480,7 +8480,7 @@
    "eval_before_cp": -222,
    "eval_after_cp": -499,
    "drop_cp": 277,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "74d02cc2-fa7a-11f1-b4ef-f71f4101000f",
@@ -8512,7 +8512,7 @@
    "eval_before_cp": -137,
    "eval_after_cp": -366,
    "drop_cp": 229,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "74d02cc2-fa7a-11f1-b4ef-f71f4101000f",
@@ -8544,7 +8544,7 @@
    "eval_before_cp": -495,
    "eval_after_cp": -889,
    "drop_cp": 394,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "de93e616-fa78-11f1-bcf6-879ced01000f",
@@ -8566,7 +8566,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 135,
    "drop_cp": 9864,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "de93e616-fa78-11f1-bcf6-879ced01000f",
@@ -8598,7 +8598,7 @@
    "eval_before_cp": 207,
    "eval_after_cp": -306,
    "drop_cp": 513,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "de93e616-fa78-11f1-bcf6-879ced01000f",
@@ -8630,7 +8630,7 @@
    "eval_before_cp": 187,
    "eval_after_cp": -9999,
    "drop_cp": 10186,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "8725ca32-e71b-11f1-8dd6-d669c801000f",
@@ -8662,7 +8662,7 @@
    "eval_before_cp": 53,
    "eval_after_cp": -540,
    "drop_cp": 593,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0bc3b56f-e719-11f1-8dd6-d669c801000f",
@@ -8694,7 +8694,7 @@
    "eval_before_cp": 82,
    "eval_after_cp": -199,
    "drop_cp": 281,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0bc3b56f-e719-11f1-8dd6-d669c801000f",
@@ -8726,7 +8726,7 @@
    "eval_before_cp": -200,
    "eval_after_cp": -404,
    "drop_cp": 204,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "eaf10769-e715-11f1-86f3-b0464e01000f",
@@ -8758,7 +8758,7 @@
    "eval_before_cp": 739,
    "eval_after_cp": 489,
    "drop_cp": 250,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "eaf10769-e715-11f1-86f3-b0464e01000f",
@@ -8790,7 +8790,7 @@
    "eval_before_cp": 653,
    "eval_after_cp": -478,
    "drop_cp": 1131,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "eaf10769-e715-11f1-86f3-b0464e01000f",
@@ -8822,7 +8822,7 @@
    "eval_before_cp": 9990,
    "eval_after_cp": 569,
    "drop_cp": 9421,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1cc1627f-e586-11f1-90fa-d9e74401000f",
@@ -8854,7 +8854,7 @@
    "eval_before_cp": 506,
    "eval_after_cp": 272,
    "drop_cp": 234,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1cc1627f-e586-11f1-90fa-d9e74401000f",
@@ -8886,7 +8886,7 @@
    "eval_before_cp": 380,
    "eval_after_cp": 137,
    "drop_cp": 243,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1cc1627f-e586-11f1-90fa-d9e74401000f",
@@ -8918,7 +8918,7 @@
    "eval_before_cp": 598,
    "eval_after_cp": 344,
    "drop_cp": 254,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "acfb5e3b-e582-11f1-85c3-d9fa4401000f",
@@ -8950,7 +8950,7 @@
    "eval_before_cp": 180,
    "eval_after_cp": -136,
    "drop_cp": 316,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "acfb5e3b-e582-11f1-85c3-d9fa4401000f",
@@ -8982,7 +8982,7 @@
    "eval_before_cp": -203,
    "eval_after_cp": -550,
    "drop_cp": 347,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9014,7 +9014,7 @@
    "eval_before_cp": 280,
    "eval_after_cp": -29,
    "drop_cp": 309,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9046,7 +9046,7 @@
    "eval_before_cp": 428,
    "eval_after_cp": 212,
    "drop_cp": 216,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9078,7 +9078,7 @@
    "eval_before_cp": 472,
    "eval_after_cp": 206,
    "drop_cp": 266,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9110,7 +9110,7 @@
    "eval_before_cp": 367,
    "eval_after_cp": -340,
    "drop_cp": 707,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9142,7 +9142,7 @@
    "eval_before_cp": 402,
    "eval_after_cp": 202,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9174,7 +9174,7 @@
    "eval_before_cp": 277,
    "eval_after_cp": -7,
    "drop_cp": 284,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9206,7 +9206,7 @@
    "eval_before_cp": 612,
    "eval_after_cp": 126,
    "drop_cp": 486,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9238,7 +9238,7 @@
    "eval_before_cp": 180,
    "eval_after_cp": -459,
    "drop_cp": 639,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9270,7 +9270,7 @@
    "eval_before_cp": 9990,
    "eval_after_cp": 593,
    "drop_cp": 9397,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "751b56a8-e57b-11f1-86f3-b0464e01000f",
@@ -9302,7 +9302,7 @@
    "eval_before_cp": 631,
    "eval_after_cp": 0,
    "drop_cp": 631,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bc6a90cf-e579-11f1-af33-2b31e401000f",
@@ -9334,7 +9334,7 @@
    "eval_before_cp": 359,
    "eval_after_cp": 48,
    "drop_cp": 311,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "bc6a90cf-e579-11f1-af33-2b31e401000f",
@@ -9366,7 +9366,7 @@
    "eval_before_cp": -122,
    "eval_after_cp": -518,
    "drop_cp": 396,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c1a75af-e575-11f1-9d92-b8bff601000f",
@@ -9398,7 +9398,7 @@
    "eval_before_cp": 264,
    "eval_after_cp": 55,
    "drop_cp": 209,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c1a75af-e575-11f1-9d92-b8bff601000f",
@@ -9430,7 +9430,7 @@
    "eval_before_cp": 147,
    "eval_after_cp": -56,
    "drop_cp": 203,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c1a75af-e575-11f1-9d92-b8bff601000f",
@@ -9462,7 +9462,7 @@
    "eval_before_cp": 136,
    "eval_after_cp": -299,
    "drop_cp": 435,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c1a75af-e575-11f1-9d92-b8bff601000f",
@@ -9494,7 +9494,7 @@
    "eval_before_cp": 271,
    "eval_after_cp": -474,
    "drop_cp": 745,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f00669f6-e498-11f1-a6e9-0fd1cb01000f",
@@ -9526,7 +9526,7 @@
    "eval_before_cp": 46,
    "eval_after_cp": -462,
    "drop_cp": 508,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "637e00a7-e498-11f1-a1bc-5dcba301000f",
@@ -9558,7 +9558,7 @@
    "eval_before_cp": 71,
    "eval_after_cp": -173,
    "drop_cp": 244,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "637e00a7-e498-11f1-a1bc-5dcba301000f",
@@ -9590,7 +9590,7 @@
    "eval_before_cp": -327,
    "eval_after_cp": -9999,
    "drop_cp": 9672,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e202cdd8-e47f-11f1-baf4-33d19f01000f",
@@ -9622,7 +9622,7 @@
    "eval_before_cp": 53,
    "eval_after_cp": -418,
    "drop_cp": 471,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e202cdd8-e47f-11f1-baf4-33d19f01000f",
@@ -9654,7 +9654,7 @@
    "eval_before_cp": 354,
    "eval_after_cp": 61,
    "drop_cp": 293,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e202cdd8-e47f-11f1-baf4-33d19f01000f",
@@ -9686,7 +9686,7 @@
    "eval_before_cp": 116,
    "eval_after_cp": -101,
    "drop_cp": 217,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e202cdd8-e47f-11f1-baf4-33d19f01000f",
@@ -9718,7 +9718,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -316,
    "drop_cp": 316,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e202cdd8-e47f-11f1-baf4-33d19f01000f",
@@ -9750,7 +9750,7 @@
    "eval_before_cp": -237,
    "eval_after_cp": -610,
    "drop_cp": 373,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0c2fa55c-e47d-11f1-b5d2-8d30a901000f",
@@ -9782,7 +9782,7 @@
    "eval_before_cp": 388,
    "eval_after_cp": 126,
    "drop_cp": 262,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1754f734-e465-11f1-baf4-33d19f01000f",
@@ -9814,7 +9814,7 @@
    "eval_before_cp": 94,
    "eval_after_cp": -186,
    "drop_cp": 280,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1754f734-e465-11f1-baf4-33d19f01000f",
@@ -9846,7 +9846,7 @@
    "eval_before_cp": -162,
    "eval_after_cp": -491,
    "drop_cp": 329,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1754f734-e465-11f1-baf4-33d19f01000f",
@@ -9878,7 +9878,7 @@
    "eval_before_cp": -478,
    "eval_after_cp": -929,
    "drop_cp": 451,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1754f734-e465-11f1-baf4-33d19f01000f",
@@ -9908,7 +9908,7 @@
    "eval_before_cp": 9997,
    "eval_after_cp": -499,
    "drop_cp": 10496,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1754f734-e465-11f1-baf4-33d19f01000f",
@@ -9940,7 +9940,7 @@
    "eval_before_cp": -436,
    "eval_after_cp": -844,
    "drop_cp": 408,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9dc03d39-e464-11f1-b93d-52960f01000f",
@@ -9972,7 +9972,7 @@
    "eval_before_cp": 62,
    "eval_after_cp": -169,
    "drop_cp": 231,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9dc03d39-e464-11f1-b93d-52960f01000f",
@@ -10004,7 +10004,7 @@
    "eval_before_cp": -383,
    "eval_after_cp": -9999,
    "drop_cp": 9616,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1482619c-e463-11f1-8c1f-bbcb5f01000f",
@@ -10036,7 +10036,7 @@
    "eval_before_cp": 596,
    "eval_after_cp": -319,
    "drop_cp": 915,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "472d23ec-e460-11f1-8c1f-bbcb5f01000f",
@@ -10068,7 +10068,7 @@
    "eval_before_cp": 51,
    "eval_after_cp": -349,
    "drop_cp": 400,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "472d23ec-e460-11f1-8c1f-bbcb5f01000f",
@@ -10100,7 +10100,7 @@
    "eval_before_cp": -293,
    "eval_after_cp": -532,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "472d23ec-e460-11f1-8c1f-bbcb5f01000f",
@@ -10132,7 +10132,7 @@
    "eval_before_cp": 184,
    "eval_after_cp": -312,
    "drop_cp": 496,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "472d23ec-e460-11f1-8c1f-bbcb5f01000f",
@@ -10164,7 +10164,7 @@
    "eval_before_cp": -76,
    "eval_after_cp": -343,
    "drop_cp": 267,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "db4e744e-e459-11f1-b5d2-8d30a901000f",
@@ -10196,7 +10196,7 @@
    "eval_before_cp": -113,
    "eval_after_cp": -321,
    "drop_cp": 208,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "db4e744e-e459-11f1-b5d2-8d30a901000f",
@@ -10228,7 +10228,7 @@
    "eval_before_cp": 298,
    "eval_after_cp": 79,
    "drop_cp": 219,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "db4e744e-e459-11f1-b5d2-8d30a901000f",
@@ -10260,7 +10260,7 @@
    "eval_before_cp": 628,
    "eval_after_cp": -539,
    "drop_cp": 1167,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "db4e744e-e459-11f1-b5d2-8d30a901000f",
@@ -10292,7 +10292,7 @@
    "eval_before_cp": -494,
    "eval_after_cp": -9992,
    "drop_cp": 9498,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "db4e744e-e459-11f1-b5d2-8d30a901000f",
@@ -10324,7 +10324,7 @@
    "eval_before_cp": -497,
    "eval_after_cp": -9996,
    "drop_cp": 9499,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10356,7 +10356,7 @@
    "eval_before_cp": 10,
    "eval_after_cp": -460,
    "drop_cp": 470,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10388,7 +10388,7 @@
    "eval_before_cp": 5,
    "eval_after_cp": -496,
    "drop_cp": 501,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10420,7 +10420,7 @@
    "eval_before_cp": 2,
    "eval_after_cp": -521,
    "drop_cp": 523,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10452,7 +10452,7 @@
    "eval_before_cp": -472,
    "eval_after_cp": -930,
    "drop_cp": 458,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10484,7 +10484,7 @@
    "eval_before_cp": -552,
    "eval_after_cp": -991,
    "drop_cp": 439,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10516,7 +10516,7 @@
    "eval_before_cp": -581,
    "eval_after_cp": -866,
    "drop_cp": 285,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10548,7 +10548,7 @@
    "eval_before_cp": -569,
    "eval_after_cp": -898,
    "drop_cp": 329,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10580,7 +10580,7 @@
    "eval_before_cp": -2,
    "eval_after_cp": -657,
    "drop_cp": 655,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10612,7 +10612,7 @@
    "eval_before_cp": -586,
    "eval_after_cp": -871,
    "drop_cp": 285,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10634,7 +10634,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -870,
    "drop_cp": 870,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79c839d6-e32b-11f1-a7df-389cf701000f",
@@ -10666,7 +10666,7 @@
    "eval_before_cp": -427,
    "eval_after_cp": -893,
    "drop_cp": 466,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "00951266-e30f-11f1-b595-be8e3401000f",
@@ -10698,7 +10698,7 @@
    "eval_before_cp": 43,
    "eval_after_cp": -387,
    "drop_cp": 430,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "00951266-e30f-11f1-b595-be8e3401000f",
@@ -10730,7 +10730,7 @@
    "eval_before_cp": -568,
    "eval_after_cp": -9999,
    "drop_cp": 9431,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "00951266-e30f-11f1-b595-be8e3401000f",
@@ -10762,7 +10762,7 @@
    "eval_before_cp": 343,
    "eval_after_cp": -371,
    "drop_cp": 714,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2e99b05f-e30d-11f1-a659-2a0f5901000f",
@@ -10794,7 +10794,7 @@
    "eval_before_cp": 423,
    "eval_after_cp": -116,
    "drop_cp": 539,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "2e99b05f-e30d-11f1-a659-2a0f5901000f",
@@ -10826,7 +10826,7 @@
    "eval_before_cp": 52,
    "eval_after_cp": -255,
    "drop_cp": 307,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "061c1636-e30d-11f1-9785-8d5f7301000f",
@@ -10858,7 +10858,7 @@
    "eval_before_cp": -138,
    "eval_after_cp": -9999,
    "drop_cp": 9861,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "426eb496-e30c-11f1-9785-8d5f7301000f",
@@ -10890,7 +10890,7 @@
    "eval_before_cp": -178,
    "eval_after_cp": -389,
    "drop_cp": 211,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ad9674e5-e30b-11f1-9b70-3c02e201000f",
@@ -10922,7 +10922,7 @@
    "eval_before_cp": 327,
    "eval_after_cp": -154,
    "drop_cp": 481,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ad9674e5-e30b-11f1-9b70-3c02e201000f",
@@ -10954,7 +10954,7 @@
    "eval_before_cp": -95,
    "eval_after_cp": -313,
    "drop_cp": 218,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ad9674e5-e30b-11f1-9b70-3c02e201000f",
@@ -10986,7 +10986,7 @@
    "eval_before_cp": 21,
    "eval_after_cp": -388,
    "drop_cp": 409,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ad9674e5-e30b-11f1-9b70-3c02e201000f",
@@ -11018,7 +11018,7 @@
    "eval_before_cp": -402,
    "eval_after_cp": -9998,
    "drop_cp": 9596,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79b293c2-e2cf-11f1-9d84-c780d401000f",
@@ -11050,7 +11050,7 @@
    "eval_before_cp": 212,
    "eval_after_cp": -61,
    "drop_cp": 273,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79b293c2-e2cf-11f1-9d84-c780d401000f",
@@ -11082,7 +11082,7 @@
    "eval_before_cp": 217,
    "eval_after_cp": -18,
    "drop_cp": 235,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79b293c2-e2cf-11f1-9d84-c780d401000f",
@@ -11114,7 +11114,7 @@
    "eval_before_cp": -190,
    "eval_after_cp": -411,
    "drop_cp": 221,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79b293c2-e2cf-11f1-9d84-c780d401000f",
@@ -11146,7 +11146,7 @@
    "eval_before_cp": 364,
    "eval_after_cp": 147,
    "drop_cp": 217,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79b293c2-e2cf-11f1-9d84-c780d401000f",
@@ -11178,7 +11178,7 @@
    "eval_before_cp": 633,
    "eval_after_cp": -562,
    "drop_cp": 1195,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "002b0bc2-e2cd-11f1-a5ef-ba0f2a01000f",
@@ -11210,7 +11210,7 @@
    "eval_before_cp": 469,
    "eval_after_cp": 86,
    "drop_cp": 383,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "18bf57bd-e2ca-11f1-9b70-3c02e201000f",
@@ -11242,7 +11242,7 @@
    "eval_before_cp": 584,
    "eval_after_cp": 33,
    "drop_cp": 551,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "18bf57bd-e2ca-11f1-9b70-3c02e201000f",
@@ -11274,7 +11274,7 @@
    "eval_before_cp": 304,
    "eval_after_cp": -13,
    "drop_cp": 317,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "18bf57bd-e2ca-11f1-9b70-3c02e201000f",
@@ -11306,7 +11306,7 @@
    "eval_before_cp": 670,
    "eval_after_cp": 422,
    "drop_cp": 248,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "18bf57bd-e2ca-11f1-9b70-3c02e201000f",
@@ -11338,7 +11338,7 @@
    "eval_before_cp": 557,
    "eval_after_cp": 306,
    "drop_cp": 251,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7600d077-e2c7-11f1-afe9-18956601000f",
@@ -11360,7 +11360,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 456,
    "drop_cp": 9543,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "b5896b41-e2c6-11f1-9b70-3c02e201000f",
@@ -11392,7 +11392,7 @@
    "eval_before_cp": 3,
    "eval_after_cp": -480,
    "drop_cp": 483,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b5896b41-e2c6-11f1-9b70-3c02e201000f",
@@ -11424,7 +11424,7 @@
    "eval_before_cp": 82,
    "eval_after_cp": -308,
    "drop_cp": 390,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b5896b41-e2c6-11f1-9b70-3c02e201000f",
@@ -11456,7 +11456,7 @@
    "eval_before_cp": -354,
    "eval_after_cp": -9999,
    "drop_cp": 9645,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f",
@@ -11488,7 +11488,7 @@
    "eval_before_cp": 383,
    "eval_after_cp": 161,
    "drop_cp": 222,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f",
@@ -11520,7 +11520,7 @@
    "eval_before_cp": 202,
    "eval_after_cp": -72,
    "drop_cp": 274,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f",
@@ -11552,7 +11552,7 @@
    "eval_before_cp": 787,
    "eval_after_cp": 586,
    "drop_cp": 201,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f",
@@ -11584,7 +11584,7 @@
    "eval_before_cp": 1116,
    "eval_after_cp": 479,
    "drop_cp": 637,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "c43b932c-e2c1-11f1-9b70-3c02e201000f",
@@ -11616,7 +11616,7 @@
    "eval_before_cp": 106,
    "eval_after_cp": -147,
    "drop_cp": 253,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c43b932c-e2c1-11f1-9b70-3c02e201000f",
@@ -11648,7 +11648,7 @@
    "eval_before_cp": 298,
    "eval_after_cp": 1,
    "drop_cp": 297,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c43b932c-e2c1-11f1-9b70-3c02e201000f",
@@ -11680,7 +11680,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -9999,
    "drop_cp": 9999,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "44c8e355-e26b-11f1-ad04-dbea6801000f",
@@ -11712,7 +11712,7 @@
    "eval_before_cp": -17,
    "eval_after_cp": -250,
    "drop_cp": 233,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "44c8e355-e26b-11f1-ad04-dbea6801000f",
@@ -11744,7 +11744,7 @@
    "eval_before_cp": 106,
    "eval_after_cp": -258,
    "drop_cp": 364,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "44c8e355-e26b-11f1-ad04-dbea6801000f",
@@ -11776,7 +11776,7 @@
    "eval_before_cp": -581,
    "eval_after_cp": -9999,
    "drop_cp": 9418,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3fe324a9-e269-11f1-ad04-dbea6801000f",
@@ -11808,7 +11808,7 @@
    "eval_before_cp": 133,
    "eval_after_cp": -128,
    "drop_cp": 261,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3fe324a9-e269-11f1-ad04-dbea6801000f",
@@ -11840,7 +11840,7 @@
    "eval_before_cp": 50,
    "eval_after_cp": -200,
    "drop_cp": 250,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3fe324a9-e269-11f1-ad04-dbea6801000f",
@@ -11872,7 +11872,7 @@
    "eval_before_cp": 209,
    "eval_after_cp": -52,
    "drop_cp": 261,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "20861477-e268-11f1-9e7c-18b81601000f",
@@ -11904,7 +11904,7 @@
    "eval_before_cp": 433,
    "eval_after_cp": 52,
    "drop_cp": 381,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "20861477-e268-11f1-9e7c-18b81601000f",
@@ -11936,7 +11936,7 @@
    "eval_before_cp": 90,
    "eval_after_cp": -110,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "20861477-e268-11f1-9e7c-18b81601000f",
@@ -11968,7 +11968,7 @@
    "eval_before_cp": 442,
    "eval_after_cp": 0,
    "drop_cp": 442,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "22446121-e255-11f1-9e74-d4775601000f",
@@ -12000,7 +12000,7 @@
    "eval_before_cp": 441,
    "eval_after_cp": -224,
    "drop_cp": 665,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "22446121-e255-11f1-9e74-d4775601000f",
@@ -12022,7 +12022,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 491,
    "drop_cp": 9508,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "22446121-e255-11f1-9e74-d4775601000f",
@@ -12044,7 +12044,7 @@
    "eval_before_cp": 9999,
    "eval_after_cp": 593,
    "drop_cp": 9406,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "22446121-e255-11f1-9e74-d4775601000f",
@@ -12076,7 +12076,7 @@
    "eval_before_cp": 876,
    "eval_after_cp": -57,
    "drop_cp": 933,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "22446121-e255-11f1-9e74-d4775601000f",
@@ -12108,7 +12108,7 @@
    "eval_before_cp": 335,
    "eval_after_cp": -316,
    "drop_cp": 651,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "22446121-e255-11f1-9e74-d4775601000f",
@@ -12140,7 +12140,7 @@
    "eval_before_cp": 605,
    "eval_after_cp": 191,
    "drop_cp": 414,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "0b9f8638-e254-11f1-8e38-2f40b901000f",
@@ -12172,7 +12172,7 @@
    "eval_before_cp": 677,
    "eval_after_cp": 272,
    "drop_cp": 405,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "f14878b8-e252-11f1-a529-87591001000f",
@@ -12204,7 +12204,7 @@
    "eval_before_cp": 511,
    "eval_after_cp": -303,
    "drop_cp": 814,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "f14878b8-e252-11f1-a529-87591001000f",
@@ -12236,7 +12236,7 @@
    "eval_before_cp": -274,
    "eval_after_cp": -478,
    "drop_cp": 204,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f14878b8-e252-11f1-a529-87591001000f",
@@ -12268,7 +12268,7 @@
    "eval_before_cp": -392,
    "eval_after_cp": -617,
    "drop_cp": 225,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f14878b8-e252-11f1-a529-87591001000f",
@@ -12300,7 +12300,7 @@
    "eval_before_cp": 40,
    "eval_after_cp": -580,
    "drop_cp": 620,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4671ba8f-e252-11f1-9e74-d4775601000f",
@@ -12332,7 +12332,7 @@
    "eval_before_cp": 502,
    "eval_after_cp": 157,
    "drop_cp": 345,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4671ba8f-e252-11f1-9e74-d4775601000f",
@@ -12364,7 +12364,7 @@
    "eval_before_cp": 423,
    "eval_after_cp": -24,
    "drop_cp": 447,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4671ba8f-e252-11f1-9e74-d4775601000f",
@@ -12396,7 +12396,7 @@
    "eval_before_cp": 5,
    "eval_after_cp": -867,
    "drop_cp": 872,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4571b78e-e24f-11f1-a994-2bd35a01000f",
@@ -12428,7 +12428,7 @@
    "eval_before_cp": 522,
    "eval_after_cp": -79,
    "drop_cp": 601,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4571b78e-e24f-11f1-a994-2bd35a01000f",
@@ -12460,7 +12460,7 @@
    "eval_before_cp": 324,
    "eval_after_cp": -11,
    "drop_cp": 335,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4571b78e-e24f-11f1-a994-2bd35a01000f",
@@ -12492,7 +12492,7 @@
    "eval_before_cp": 474,
    "eval_after_cp": 20,
    "drop_cp": 454,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4571b78e-e24f-11f1-a994-2bd35a01000f",
@@ -12524,7 +12524,7 @@
    "eval_before_cp": 638,
    "eval_after_cp": 12,
    "drop_cp": 626,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "f41f3a48-e1a0-11f1-b75f-ed725501000f",
@@ -12556,7 +12556,7 @@
    "eval_before_cp": -132,
    "eval_after_cp": -484,
    "drop_cp": 352,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "408f5c4f-e1a0-11f1-ba4f-21e71201000f",
@@ -12588,7 +12588,7 @@
    "eval_before_cp": 8,
    "eval_after_cp": -276,
    "drop_cp": 284,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "408f5c4f-e1a0-11f1-ba4f-21e71201000f",
@@ -12620,7 +12620,7 @@
    "eval_before_cp": -390,
    "eval_after_cp": -787,
    "drop_cp": 397,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "408f5c4f-e1a0-11f1-ba4f-21e71201000f",
@@ -12652,7 +12652,7 @@
    "eval_before_cp": -530,
    "eval_after_cp": -1258,
    "drop_cp": 728,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c0588e99-e19d-11f1-bca1-dd2ac501000f",
@@ -12684,7 +12684,7 @@
    "eval_before_cp": -37,
    "eval_after_cp": -602,
    "drop_cp": 565,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c0588e99-e19d-11f1-bca1-dd2ac501000f",
@@ -12716,7 +12716,7 @@
    "eval_before_cp": 18,
    "eval_after_cp": -194,
    "drop_cp": 212,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c0588e99-e19d-11f1-bca1-dd2ac501000f",
@@ -12748,7 +12748,7 @@
    "eval_before_cp": 496,
    "eval_after_cp": 233,
    "drop_cp": 263,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c0588e99-e19d-11f1-bca1-dd2ac501000f",
@@ -12780,7 +12780,7 @@
    "eval_before_cp": 244,
    "eval_after_cp": -233,
    "drop_cp": 477,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c0588e99-e19d-11f1-bca1-dd2ac501000f",
@@ -12812,7 +12812,7 @@
    "eval_before_cp": -232,
    "eval_after_cp": -532,
    "drop_cp": 300,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c0588e99-e19d-11f1-bca1-dd2ac501000f",
@@ -12844,7 +12844,7 @@
    "eval_before_cp": 300,
    "eval_after_cp": -220,
    "drop_cp": 520,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c0588e99-e19d-11f1-bca1-dd2ac501000f",
@@ -12876,7 +12876,7 @@
    "eval_before_cp": 102,
    "eval_after_cp": -699,
    "drop_cp": 801,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c00ec5d7-e19b-11f1-bcaa-9ce65f01000f",
@@ -12908,7 +12908,7 @@
    "eval_before_cp": 450,
    "eval_after_cp": -243,
    "drop_cp": 693,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79bcdf09-e19a-11f1-bca1-dd2ac501000f",
@@ -12940,7 +12940,7 @@
    "eval_before_cp": 101,
    "eval_after_cp": -135,
    "drop_cp": 236,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "79bcdf09-e19a-11f1-bca1-dd2ac501000f",
@@ -12972,7 +12972,7 @@
    "eval_before_cp": -148,
    "eval_after_cp": -411,
    "drop_cp": 263,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc4bc892-e183-11f1-8e38-2f40b901000f",
@@ -13004,7 +13004,7 @@
    "eval_before_cp": 759,
    "eval_after_cp": 485,
    "drop_cp": 274,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "cc4bc892-e183-11f1-8e38-2f40b901000f",
@@ -13036,7 +13036,7 @@
    "eval_before_cp": 732,
    "eval_after_cp": 451,
    "drop_cp": 281,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc4bc892-e183-11f1-8e38-2f40b901000f",
@@ -13068,7 +13068,7 @@
    "eval_before_cp": 369,
    "eval_after_cp": -565,
    "drop_cp": 934,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "cc4bc892-e183-11f1-8e38-2f40b901000f",
@@ -13100,7 +13100,7 @@
    "eval_before_cp": -577,
    "eval_after_cp": -814,
    "drop_cp": 237,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "60cb2534-e182-11f1-bcaa-9ce65f01000f",
@@ -13132,7 +13132,7 @@
    "eval_before_cp": 384,
    "eval_after_cp": 44,
    "drop_cp": 340,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "60cb2534-e182-11f1-bcaa-9ce65f01000f",
@@ -13164,7 +13164,7 @@
    "eval_before_cp": 162,
    "eval_after_cp": -229,
    "drop_cp": 391,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "60cb2534-e182-11f1-bcaa-9ce65f01000f",
@@ -13196,7 +13196,7 @@
    "eval_before_cp": 487,
    "eval_after_cp": -9999,
    "drop_cp": 10486,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fb7f1877-e180-11f1-b75f-ed725501000f",
@@ -13228,7 +13228,7 @@
    "eval_before_cp": 212,
    "eval_after_cp": -278,
    "drop_cp": 490,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fb7f1877-e180-11f1-b75f-ed725501000f",
@@ -13260,7 +13260,7 @@
    "eval_before_cp": 109,
    "eval_after_cp": -563,
    "drop_cp": 672,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f3f9da23-e17f-11f1-9e74-d4775601000f",
@@ -13292,7 +13292,7 @@
    "eval_before_cp": 172,
    "eval_after_cp": -147,
    "drop_cp": 319,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f3f9da23-e17f-11f1-9e74-d4775601000f",
@@ -13324,7 +13324,7 @@
    "eval_before_cp": 299,
    "eval_after_cp": -198,
    "drop_cp": 497,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f3f9da23-e17f-11f1-9e74-d4775601000f",
@@ -13356,7 +13356,7 @@
    "eval_before_cp": 64,
    "eval_after_cp": -400,
    "drop_cp": 464,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f3f9da23-e17f-11f1-9e74-d4775601000f",
@@ -13388,7 +13388,7 @@
    "eval_before_cp": -459,
    "eval_after_cp": -728,
    "drop_cp": 269,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13420,7 +13420,7 @@
    "eval_before_cp": -8,
    "eval_after_cp": -269,
    "drop_cp": 261,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13452,7 +13452,7 @@
    "eval_before_cp": 54,
    "eval_after_cp": -234,
    "drop_cp": 288,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13484,7 +13484,7 @@
    "eval_before_cp": 73,
    "eval_after_cp": -222,
    "drop_cp": 295,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13516,7 +13516,7 @@
    "eval_before_cp": 25,
    "eval_after_cp": -274,
    "drop_cp": 299,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13548,7 +13548,7 @@
    "eval_before_cp": 135,
    "eval_after_cp": -133,
    "drop_cp": 268,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13580,7 +13580,7 @@
    "eval_before_cp": 164,
    "eval_after_cp": -172,
    "drop_cp": 336,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13612,7 +13612,7 @@
    "eval_before_cp": 275,
    "eval_after_cp": -309,
    "drop_cp": 584,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13644,7 +13644,7 @@
    "eval_before_cp": 47,
    "eval_after_cp": -249,
    "drop_cp": 296,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "46b98cbf-e17e-11f1-9e74-d4775601000f",
@@ -13676,7 +13676,7 @@
    "eval_before_cp": 474,
    "eval_after_cp": 0,
    "drop_cp": 474,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e23c73c4-e17d-11f1-8e38-2f40b901000f",
@@ -13708,7 +13708,7 @@
    "eval_before_cp": 413,
    "eval_after_cp": 60,
    "drop_cp": 353,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "479b84b5-e17a-11f1-b75f-ed725501000f",
@@ -13740,7 +13740,7 @@
    "eval_before_cp": 211,
    "eval_after_cp": -29,
    "drop_cp": 240,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "585ec67b-e177-11f1-a529-87591001000f",
@@ -13772,7 +13772,7 @@
    "eval_before_cp": 143,
    "eval_after_cp": -76,
    "drop_cp": 219,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "585ec67b-e177-11f1-a529-87591001000f",
@@ -13804,7 +13804,7 @@
    "eval_before_cp": 518,
    "eval_after_cp": 265,
    "drop_cp": 253,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "585ec67b-e177-11f1-a529-87591001000f",
@@ -13836,7 +13836,7 @@
    "eval_before_cp": 684,
    "eval_after_cp": 370,
    "drop_cp": 314,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ac38263a-e175-11f1-b75f-ed725501000f",
@@ -13868,7 +13868,7 @@
    "eval_before_cp": -100,
    "eval_after_cp": -375,
    "drop_cp": 275,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ac38263a-e175-11f1-b75f-ed725501000f",
@@ -13900,7 +13900,7 @@
    "eval_before_cp": -594,
    "eval_after_cp": -9998,
    "drop_cp": 9404,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "147736d7-e018-11f1-bcaa-9ce65f01000f",
@@ -13932,7 +13932,7 @@
    "eval_before_cp": 797,
    "eval_after_cp": 433,
    "drop_cp": 364,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ba0f402b-e016-11f1-9e74-d4775601000f",
@@ -13964,7 +13964,7 @@
    "eval_before_cp": 433,
    "eval_after_cp": 166,
    "drop_cp": 267,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "ba0f402b-e016-11f1-9e74-d4775601000f",
@@ -13996,7 +13996,7 @@
    "eval_before_cp": 258,
    "eval_after_cp": -82,
    "drop_cp": 340,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "ba0f402b-e016-11f1-9e74-d4775601000f",
@@ -14028,7 +14028,7 @@
    "eval_before_cp": 220,
    "eval_after_cp": -439,
    "drop_cp": 659,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ba0f402b-e016-11f1-9e74-d4775601000f",
@@ -14060,7 +14060,7 @@
    "eval_before_cp": -308,
    "eval_after_cp": -9999,
    "drop_cp": 9691,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c2963387-dfee-11f1-a529-87591001000f",
@@ -14092,7 +14092,7 @@
    "eval_before_cp": 427,
    "eval_after_cp": 128,
    "drop_cp": 299,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c2963387-dfee-11f1-a529-87591001000f",
@@ -14124,7 +14124,7 @@
    "eval_before_cp": 113,
    "eval_after_cp": -280,
    "drop_cp": 393,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "746afcdd-df42-11f1-9bd4-3e29fb01000f",
@@ -14156,7 +14156,7 @@
    "eval_before_cp": 15,
    "eval_after_cp": -309,
    "drop_cp": 324,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5711b5f9-de7e-11f1-8d3b-d5b1b401000f",
@@ -14188,7 +14188,7 @@
    "eval_before_cp": -67,
    "eval_after_cp": -299,
    "drop_cp": 232,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5711b5f9-de7e-11f1-8d3b-d5b1b401000f",
@@ -14220,7 +14220,7 @@
    "eval_before_cp": 544,
    "eval_after_cp": 288,
    "drop_cp": 256,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5711b5f9-de7e-11f1-8d3b-d5b1b401000f",
@@ -14252,7 +14252,7 @@
    "eval_before_cp": 429,
    "eval_after_cp": -80,
    "drop_cp": 509,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5711b5f9-de7e-11f1-8d3b-d5b1b401000f",
@@ -14284,7 +14284,7 @@
    "eval_before_cp": 477,
    "eval_after_cp": 157,
    "drop_cp": 320,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "5711b5f9-de7e-11f1-8d3b-d5b1b401000f",
@@ -14316,7 +14316,7 @@
    "eval_before_cp": 163,
    "eval_after_cp": -71,
    "drop_cp": 234,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2f314df0-de7b-11f1-8db1-a05fa501000f",
@@ -14348,7 +14348,7 @@
    "eval_before_cp": 103,
    "eval_after_cp": -101,
    "drop_cp": 204,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2f314df0-de7b-11f1-8db1-a05fa501000f",
@@ -14380,7 +14380,7 @@
    "eval_before_cp": 447,
    "eval_after_cp": -123,
    "drop_cp": 570,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "2f314df0-de7b-11f1-8db1-a05fa501000f",
@@ -14412,7 +14412,7 @@
    "eval_before_cp": 260,
    "eval_after_cp": -42,
    "drop_cp": 302,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2f314df0-de7b-11f1-8db1-a05fa501000f",
@@ -14444,7 +14444,7 @@
    "eval_before_cp": 339,
    "eval_after_cp": -135,
    "drop_cp": 474,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2f314df0-de7b-11f1-8db1-a05fa501000f",
@@ -14476,7 +14476,7 @@
    "eval_before_cp": -296,
    "eval_after_cp": -546,
    "drop_cp": 250,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2f314df0-de7b-11f1-8db1-a05fa501000f",
@@ -14508,7 +14508,7 @@
    "eval_before_cp": -429,
    "eval_after_cp": -727,
    "drop_cp": 298,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "11a9e887-de7a-11f1-8db1-a05fa501000f",
@@ -14540,7 +14540,7 @@
    "eval_before_cp": -47,
    "eval_after_cp": -532,
    "drop_cp": 485,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "11a9e887-de7a-11f1-8db1-a05fa501000f",
@@ -14572,7 +14572,7 @@
    "eval_before_cp": -156,
    "eval_after_cp": -357,
    "drop_cp": 201,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "11a9e887-de7a-11f1-8db1-a05fa501000f",
@@ -14604,7 +14604,7 @@
    "eval_before_cp": -86,
    "eval_after_cp": -643,
    "drop_cp": 557,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "11a9e887-de7a-11f1-8db1-a05fa501000f",
@@ -14636,7 +14636,7 @@
    "eval_before_cp": -140,
    "eval_after_cp": -870,
    "drop_cp": 730,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "11a9e887-de7a-11f1-8db1-a05fa501000f",
@@ -14668,7 +14668,7 @@
    "eval_before_cp": -441,
    "eval_after_cp": -806,
    "drop_cp": 365,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7130ab20-de79-11f1-ae48-6bb59401000f",
@@ -14700,7 +14700,7 @@
    "eval_before_cp": 300,
    "eval_after_cp": -241,
    "drop_cp": 541,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7130ab20-de79-11f1-ae48-6bb59401000f",
@@ -14732,7 +14732,7 @@
    "eval_before_cp": -458,
    "eval_after_cp": -912,
    "drop_cp": 454,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7130ab20-de79-11f1-ae48-6bb59401000f",
@@ -14764,7 +14764,7 @@
    "eval_before_cp": -481,
    "eval_after_cp": -9999,
    "drop_cp": 9518,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2e8cf4de-de77-11f1-a6c9-d4fc8201000f",
@@ -14794,7 +14794,7 @@
    "eval_before_cp": 9997,
    "eval_after_cp": -9997,
    "drop_cp": 19994,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "ebff374c-de74-11f1-901d-efc92901000f",
@@ -14826,7 +14826,7 @@
    "eval_before_cp": 50,
    "eval_after_cp": -459,
    "drop_cp": 509,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3e2073ef-ddb1-11f1-bdfa-86d6d601000f",
@@ -14858,7 +14858,7 @@
    "eval_before_cp": 503,
    "eval_after_cp": 0,
    "drop_cp": 503,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3e2073ef-ddb1-11f1-bdfa-86d6d601000f",
@@ -14890,7 +14890,7 @@
    "eval_before_cp": 254,
    "eval_after_cp": 0,
    "drop_cp": 254,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3e2073ef-ddb1-11f1-bdfa-86d6d601000f",
@@ -14922,7 +14922,7 @@
    "eval_before_cp": 524,
    "eval_after_cp": 0,
    "drop_cp": 524,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3e2073ef-ddb1-11f1-bdfa-86d6d601000f",
@@ -14952,7 +14952,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -633,
    "drop_cp": 633,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -14984,7 +14984,7 @@
    "eval_before_cp": -47,
    "eval_after_cp": -300,
    "drop_cp": 253,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15016,7 +15016,7 @@
    "eval_before_cp": -77,
    "eval_after_cp": -351,
    "drop_cp": 274,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15048,7 +15048,7 @@
    "eval_before_cp": 460,
    "eval_after_cp": 212,
    "drop_cp": 248,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15080,7 +15080,7 @@
    "eval_before_cp": 382,
    "eval_after_cp": 175,
    "drop_cp": 207,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15112,7 +15112,7 @@
    "eval_before_cp": 220,
    "eval_after_cp": 0,
    "drop_cp": 220,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15140,7 +15140,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -447,
    "drop_cp": 447,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15172,7 +15172,7 @@
    "eval_before_cp": 691,
    "eval_after_cp": -325,
    "drop_cp": 1016,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15204,7 +15204,7 @@
    "eval_before_cp": 704,
    "eval_after_cp": -61,
    "drop_cp": 765,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15236,7 +15236,7 @@
    "eval_before_cp": -91,
    "eval_after_cp": -421,
    "drop_cp": 330,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ce24a7fb-dceb-11f1-92fe-4aedab01000f",
@@ -15268,7 +15268,7 @@
    "eval_before_cp": -346,
    "eval_after_cp": -736,
    "drop_cp": 390,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "162c2b4a-dce9-11f1-8983-f0570601000f",
@@ -15300,7 +15300,7 @@
    "eval_before_cp": 95,
    "eval_after_cp": -137,
    "drop_cp": 232,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "162c2b4a-dce9-11f1-8983-f0570601000f",
@@ -15332,7 +15332,7 @@
    "eval_before_cp": 847,
    "eval_after_cp": 515,
    "drop_cp": 332,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "162c2b4a-dce9-11f1-8983-f0570601000f",
@@ -15364,7 +15364,7 @@
    "eval_before_cp": 559,
    "eval_after_cp": 337,
    "drop_cp": 222,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "162c2b4a-dce9-11f1-8983-f0570601000f",
@@ -15396,7 +15396,7 @@
    "eval_before_cp": -60,
    "eval_after_cp": -326,
    "drop_cp": 266,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "162c2b4a-dce9-11f1-8983-f0570601000f",
@@ -15428,7 +15428,7 @@
    "eval_before_cp": 165,
    "eval_after_cp": -427,
    "drop_cp": 592,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "162c2b4a-dce9-11f1-8983-f0570601000f",
@@ -15458,7 +15458,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -380,
    "drop_cp": 380,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9ae31d3f-dce6-11f1-9d74-5e8a5d01000f",
@@ -15490,7 +15490,7 @@
    "eval_before_cp": 177,
    "eval_after_cp": -361,
    "drop_cp": 538,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9ae31d3f-dce6-11f1-9d74-5e8a5d01000f",
@@ -15522,7 +15522,7 @@
    "eval_before_cp": -501,
    "eval_after_cp": -726,
    "drop_cp": 225,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9ae31d3f-dce6-11f1-9d74-5e8a5d01000f",
@@ -15554,7 +15554,7 @@
    "eval_before_cp": 9994,
    "eval_after_cp": -404,
    "drop_cp": 10398,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "9ae31d3f-dce6-11f1-9d74-5e8a5d01000f",
@@ -15586,7 +15586,7 @@
    "eval_before_cp": -219,
    "eval_after_cp": -460,
    "drop_cp": 241,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9ae31d3f-dce6-11f1-9d74-5e8a5d01000f",
@@ -15618,7 +15618,7 @@
    "eval_before_cp": -552,
    "eval_after_cp": -825,
    "drop_cp": 273,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "841d54c1-dcb2-11f1-92fe-4aedab01000f",
@@ -15650,7 +15650,7 @@
    "eval_before_cp": 693,
    "eval_after_cp": 450,
    "drop_cp": 243,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "841d54c1-dcb2-11f1-92fe-4aedab01000f",
@@ -15680,7 +15680,7 @@
    "eval_before_cp": 721,
    "eval_after_cp": 448,
    "drop_cp": 273,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "841d54c1-dcb2-11f1-92fe-4aedab01000f",
@@ -15712,7 +15712,7 @@
    "eval_before_cp": 835,
    "eval_after_cp": 533,
    "drop_cp": 302,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "841d54c1-dcb2-11f1-92fe-4aedab01000f",
@@ -15744,7 +15744,7 @@
    "eval_before_cp": 845,
    "eval_after_cp": 538,
    "drop_cp": 307,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "841d54c1-dcb2-11f1-92fe-4aedab01000f",
@@ -15776,7 +15776,7 @@
    "eval_before_cp": 536,
    "eval_after_cp": 329,
    "drop_cp": 207,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -15808,7 +15808,7 @@
    "eval_before_cp": 409,
    "eval_after_cp": 3,
    "drop_cp": 406,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -15840,7 +15840,7 @@
    "eval_before_cp": 484,
    "eval_after_cp": 169,
    "drop_cp": 315,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -15872,7 +15872,7 @@
    "eval_before_cp": 118,
    "eval_after_cp": -250,
    "drop_cp": 368,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -15904,7 +15904,7 @@
    "eval_before_cp": -15,
    "eval_after_cp": -256,
    "drop_cp": 241,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -15936,7 +15936,7 @@
    "eval_before_cp": -277,
    "eval_after_cp": -500,
    "drop_cp": 223,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -15968,7 +15968,7 @@
    "eval_before_cp": -12,
    "eval_after_cp": -487,
    "drop_cp": 475,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -16000,7 +16000,7 @@
    "eval_before_cp": -45,
    "eval_after_cp": -539,
    "drop_cp": 494,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -16032,7 +16032,7 @@
    "eval_before_cp": -569,
    "eval_after_cp": -1122,
    "drop_cp": 553,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7d74a905-fcdf-11f1-898e-5a07d901000f",
@@ -16064,7 +16064,7 @@
    "eval_before_cp": -586,
    "eval_after_cp": -9996,
    "drop_cp": 9410,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1bcf5dd9-fcde-11f1-bdaf-8dede301000f",
@@ -16096,7 +16096,7 @@
    "eval_before_cp": 228,
    "eval_after_cp": -393,
    "drop_cp": 621,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1bcf5dd9-fcde-11f1-bdaf-8dede301000f",
@@ -16128,7 +16128,7 @@
    "eval_before_cp": -495,
    "eval_after_cp": -783,
    "drop_cp": 288,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e9d2807a-fcdb-11f1-898e-5a07d901000f",
@@ -16160,7 +16160,7 @@
    "eval_before_cp": 156,
    "eval_after_cp": -78,
    "drop_cp": 234,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e9d2807a-fcdb-11f1-898e-5a07d901000f",
@@ -16192,7 +16192,7 @@
    "eval_before_cp": 444,
    "eval_after_cp": 68,
    "drop_cp": 376,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e9d2807a-fcdb-11f1-898e-5a07d901000f",
@@ -16224,7 +16224,7 @@
    "eval_before_cp": 107,
    "eval_after_cp": -401,
    "drop_cp": 508,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1425a434-fcd9-11f1-82f6-5410fc01000f",
@@ -16256,7 +16256,7 @@
    "eval_before_cp": -37,
    "eval_after_cp": -549,
    "drop_cp": 512,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1425a434-fcd9-11f1-82f6-5410fc01000f",
@@ -16288,7 +16288,7 @@
    "eval_before_cp": 230,
    "eval_after_cp": -720,
    "drop_cp": 950,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1425a434-fcd9-11f1-82f6-5410fc01000f",
@@ -16320,7 +16320,7 @@
    "eval_before_cp": 450,
    "eval_after_cp": 237,
    "drop_cp": 213,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3c26ff4f-fcd8-11f1-9122-60008701000f",
@@ -16352,7 +16352,7 @@
    "eval_before_cp": 840,
    "eval_after_cp": 564,
    "drop_cp": 276,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3ae2aa7c-fcd6-11f1-bdaf-8dede301000f",
@@ -16384,7 +16384,7 @@
    "eval_before_cp": -82,
    "eval_after_cp": -351,
    "drop_cp": 269,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3ae2aa7c-fcd6-11f1-bdaf-8dede301000f",
@@ -16416,7 +16416,7 @@
    "eval_before_cp": 250,
    "eval_after_cp": 19,
    "drop_cp": 231,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3ae2aa7c-fcd6-11f1-bdaf-8dede301000f",
@@ -16448,7 +16448,7 @@
    "eval_before_cp": 270,
    "eval_after_cp": -296,
    "drop_cp": 566,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "3ae2aa7c-fcd6-11f1-bdaf-8dede301000f",
@@ -16480,7 +16480,7 @@
    "eval_before_cp": -294,
    "eval_after_cp": -656,
    "drop_cp": 362,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "854aa073-fcd5-11f1-9e9b-f918f601000f",
@@ -16512,7 +16512,7 @@
    "eval_before_cp": 524,
    "eval_after_cp": 25,
    "drop_cp": 499,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "66a8a29a-fcd4-11f1-9e9b-f918f601000f",
@@ -16544,7 +16544,7 @@
    "eval_before_cp": 36,
    "eval_after_cp": -504,
    "drop_cp": 540,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "66a8a29a-fcd4-11f1-9e9b-f918f601000f",
@@ -16576,7 +16576,7 @@
    "eval_before_cp": 85,
    "eval_after_cp": -281,
    "drop_cp": 366,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "66a8a29a-fcd4-11f1-9e9b-f918f601000f",
@@ -16608,7 +16608,7 @@
    "eval_before_cp": -332,
    "eval_after_cp": -9997,
    "drop_cp": 9665,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0c67644a-fcd2-11f1-97c4-5a9c4001000f",
@@ -16640,7 +16640,7 @@
    "eval_before_cp": 192,
    "eval_after_cp": -196,
    "drop_cp": 388,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0c67644a-fcd2-11f1-97c4-5a9c4001000f",
@@ -16672,7 +16672,7 @@
    "eval_before_cp": 264,
    "eval_after_cp": -56,
    "drop_cp": 320,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0c67644a-fcd2-11f1-97c4-5a9c4001000f",
@@ -16704,7 +16704,7 @@
    "eval_before_cp": 168,
    "eval_after_cp": -137,
    "drop_cp": 305,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0c67644a-fcd2-11f1-97c4-5a9c4001000f",
@@ -16736,7 +16736,7 @@
    "eval_before_cp": 220,
    "eval_after_cp": -535,
    "drop_cp": 755,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "26348804-fcd0-11f1-9f33-71682101000f",
@@ -16768,7 +16768,7 @@
    "eval_before_cp": 12,
    "eval_after_cp": -231,
    "drop_cp": 243,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "26348804-fcd0-11f1-9f33-71682101000f",
@@ -16800,7 +16800,7 @@
    "eval_before_cp": 313,
    "eval_after_cp": 72,
    "drop_cp": 241,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "26348804-fcd0-11f1-9f33-71682101000f",
@@ -16832,7 +16832,7 @@
    "eval_before_cp": 222,
    "eval_after_cp": -18,
    "drop_cp": 240,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "26348804-fcd0-11f1-9f33-71682101000f",
@@ -16864,7 +16864,7 @@
    "eval_before_cp": 70,
    "eval_after_cp": -223,
    "drop_cp": 293,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "26348804-fcd0-11f1-9f33-71682101000f",
@@ -16896,7 +16896,7 @@
    "eval_before_cp": -127,
    "eval_after_cp": -492,
    "drop_cp": 365,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fb2a2193-dc76-11f1-a2a2-84387e01000f",
@@ -16928,7 +16928,7 @@
    "eval_before_cp": 601,
    "eval_after_cp": 333,
    "drop_cp": 268,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fb2a2193-dc76-11f1-a2a2-84387e01000f",
@@ -16960,7 +16960,7 @@
    "eval_before_cp": 351,
    "eval_after_cp": 8,
    "drop_cp": 343,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fb2a2193-dc76-11f1-a2a2-84387e01000f",
@@ -16992,7 +16992,7 @@
    "eval_before_cp": 506,
    "eval_after_cp": 149,
    "drop_cp": 357,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fb2a2193-dc76-11f1-a2a2-84387e01000f",
@@ -17024,7 +17024,7 @@
    "eval_before_cp": 730,
    "eval_after_cp": 500,
    "drop_cp": 230,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "27514d98-dc75-11f1-9d74-5e8a5d01000f",
@@ -17056,7 +17056,7 @@
    "eval_before_cp": 57,
    "eval_after_cp": -233,
    "drop_cp": 290,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "27514d98-dc75-11f1-9d74-5e8a5d01000f",
@@ -17088,7 +17088,7 @@
    "eval_before_cp": -270,
    "eval_after_cp": -622,
    "drop_cp": 352,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "27514d98-dc75-11f1-9d74-5e8a5d01000f",
@@ -17120,7 +17120,7 @@
    "eval_before_cp": -356,
    "eval_after_cp": -779,
    "drop_cp": 423,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "97f00260-dc27-11f1-bdfa-86d6d601000f",
@@ -17152,7 +17152,7 @@
    "eval_before_cp": -141,
    "eval_after_cp": -567,
    "drop_cp": 426,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "97f00260-dc27-11f1-bdfa-86d6d601000f",
@@ -17184,7 +17184,7 @@
    "eval_before_cp": -521,
    "eval_after_cp": -875,
    "drop_cp": 354,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "97f00260-dc27-11f1-bdfa-86d6d601000f",
@@ -17216,7 +17216,7 @@
    "eval_before_cp": -170,
    "eval_after_cp": -9999,
    "drop_cp": 9829,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "98deb9f9-dc25-11f1-8cee-4cc05b01000f",
@@ -17248,7 +17248,7 @@
    "eval_before_cp": -68,
    "eval_after_cp": -394,
    "drop_cp": 326,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "98deb9f9-dc25-11f1-8cee-4cc05b01000f",
@@ -17280,7 +17280,7 @@
    "eval_before_cp": 116,
    "eval_after_cp": -98,
    "drop_cp": 214,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "98deb9f9-dc25-11f1-8cee-4cc05b01000f",
@@ -17312,7 +17312,7 @@
    "eval_before_cp": 713,
    "eval_after_cp": 462,
    "drop_cp": 251,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "98deb9f9-dc25-11f1-8cee-4cc05b01000f",
@@ -17344,7 +17344,7 @@
    "eval_before_cp": 567,
    "eval_after_cp": 110,
    "drop_cp": 457,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "98deb9f9-dc25-11f1-8cee-4cc05b01000f",
@@ -17370,7 +17370,7 @@
    "eval_before_cp": 9998,
    "eval_after_cp": -9999,
    "drop_cp": 19997,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1d1f35a0-dc1e-11f1-834e-d2215a01000f",
@@ -17402,7 +17402,7 @@
    "eval_before_cp": 706,
    "eval_after_cp": 351,
    "drop_cp": 355,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1d1f35a0-dc1e-11f1-834e-d2215a01000f",
@@ -17434,7 +17434,7 @@
    "eval_before_cp": 883,
    "eval_after_cp": 477,
    "drop_cp": 406,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1d1f35a0-dc1e-11f1-834e-d2215a01000f",
@@ -17466,7 +17466,7 @@
    "eval_before_cp": 772,
    "eval_after_cp": 504,
    "drop_cp": 268,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "0dbbc303-dc1c-11f1-a2a2-84387e01000f",
@@ -17498,7 +17498,7 @@
    "eval_before_cp": -333,
    "eval_after_cp": -9998,
    "drop_cp": 9665,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0dbbc303-dc1c-11f1-a2a2-84387e01000f",
@@ -17530,7 +17530,7 @@
    "eval_before_cp": 248,
    "eval_after_cp": -172,
    "drop_cp": 420,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0dbbc303-dc1c-11f1-a2a2-84387e01000f",
@@ -17562,7 +17562,7 @@
    "eval_before_cp": 401,
    "eval_after_cp": -400,
    "drop_cp": 801,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a36aca0c-dbee-11f1-bbcf-ce32d001000f",
@@ -17594,7 +17594,7 @@
    "eval_before_cp": -2,
    "eval_after_cp": -545,
    "drop_cp": 543,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a36aca0c-dbee-11f1-bbcf-ce32d001000f",
@@ -17626,7 +17626,7 @@
    "eval_before_cp": 164,
    "eval_after_cp": -494,
    "drop_cp": 658,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a36aca0c-dbee-11f1-bbcf-ce32d001000f",
@@ -17658,7 +17658,7 @@
    "eval_before_cp": 668,
    "eval_after_cp": 438,
    "drop_cp": 230,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a36aca0c-dbee-11f1-bbcf-ce32d001000f",
@@ -17690,7 +17690,7 @@
    "eval_before_cp": 790,
    "eval_after_cp": 455,
    "drop_cp": 335,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a36aca0c-dbee-11f1-bbcf-ce32d001000f",
@@ -17722,7 +17722,7 @@
    "eval_before_cp": 529,
    "eval_after_cp": 292,
    "drop_cp": 237,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a36aca0c-dbee-11f1-bbcf-ce32d001000f",
@@ -17754,7 +17754,7 @@
    "eval_before_cp": 9993,
    "eval_after_cp": 344,
    "drop_cp": 9649,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1c3ad4f3-da5c-11f1-8983-f0570601000f",
@@ -17786,7 +17786,7 @@
    "eval_before_cp": -34,
    "eval_after_cp": -419,
    "drop_cp": 385,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "65f765e0-da5a-11f1-834e-d2215a01000f",
@@ -17818,7 +17818,7 @@
    "eval_before_cp": 280,
    "eval_after_cp": 31,
    "drop_cp": 249,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "65f765e0-da5a-11f1-834e-d2215a01000f",
@@ -17850,7 +17850,7 @@
    "eval_before_cp": 304,
    "eval_after_cp": -68,
    "drop_cp": 372,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "74673081-da59-11f1-9d74-5e8a5d01000f",
@@ -17882,7 +17882,7 @@
    "eval_before_cp": 394,
    "eval_after_cp": 159,
    "drop_cp": 235,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "74673081-da59-11f1-9d74-5e8a5d01000f",
@@ -17914,7 +17914,7 @@
    "eval_before_cp": 450,
    "eval_after_cp": 52,
    "drop_cp": 398,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "7a5f9ebf-da58-11f1-aaf4-8b40db01000f",
@@ -17946,7 +17946,7 @@
    "eval_before_cp": 501,
    "eval_after_cp": -262,
    "drop_cp": 763,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "7a5f9ebf-da58-11f1-aaf4-8b40db01000f",
@@ -17978,7 +17978,7 @@
    "eval_before_cp": 810,
    "eval_after_cp": 361,
    "drop_cp": 449,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -18010,7 +18010,7 @@
    "eval_before_cp": 6,
    "eval_after_cp": -196,
    "drop_cp": 202,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -18042,7 +18042,7 @@
    "eval_before_cp": -255,
    "eval_after_cp": -486,
    "drop_cp": 231,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -18074,7 +18074,7 @@
    "eval_before_cp": -120,
    "eval_after_cp": -417,
    "drop_cp": 297,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -18106,7 +18106,7 @@
    "eval_before_cp": 184,
    "eval_after_cp": -352,
    "drop_cp": 536,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -18138,7 +18138,7 @@
    "eval_before_cp": -161,
    "eval_after_cp": -375,
    "drop_cp": 214,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -18170,7 +18170,7 @@
    "eval_before_cp": 865,
    "eval_after_cp": 9,
    "drop_cp": 856,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -18202,7 +18202,7 @@
    "eval_before_cp": 431,
    "eval_after_cp": -494,
    "drop_cp": 925,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "d76dca23-da3e-11f1-92fe-4aedab01000f",
@@ -18234,7 +18234,7 @@
    "eval_before_cp": 463,
    "eval_after_cp": 77,
    "drop_cp": 386,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "d76dca23-da3e-11f1-92fe-4aedab01000f",
@@ -18266,7 +18266,7 @@
    "eval_before_cp": 748,
    "eval_after_cp": -605,
    "drop_cp": 1353,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "9a26a1c5-da14-11f1-834e-d2215a01000f",
@@ -18298,7 +18298,7 @@
    "eval_before_cp": 676,
    "eval_after_cp": 370,
    "drop_cp": 306,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "9a26a1c5-da14-11f1-834e-d2215a01000f",
@@ -18330,7 +18330,7 @@
    "eval_before_cp": 897,
    "eval_after_cp": 581,
    "drop_cp": 316,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bc00bcc5-da11-11f1-bd49-1bd06801000f",
@@ -18362,7 +18362,7 @@
    "eval_before_cp": 367,
    "eval_after_cp": -102,
    "drop_cp": 469,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "bc00bcc5-da11-11f1-bd49-1bd06801000f",
@@ -18394,7 +18394,7 @@
    "eval_before_cp": 497,
    "eval_after_cp": 225,
    "drop_cp": 272,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18426,7 +18426,7 @@
    "eval_before_cp": 45,
    "eval_after_cp": -326,
    "drop_cp": 371,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18458,7 +18458,7 @@
    "eval_before_cp": 58,
    "eval_after_cp": -143,
    "drop_cp": 201,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18490,7 +18490,7 @@
    "eval_before_cp": 68,
    "eval_after_cp": -472,
    "drop_cp": 540,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18522,7 +18522,7 @@
    "eval_before_cp": -279,
    "eval_after_cp": -484,
    "drop_cp": 205,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18554,7 +18554,7 @@
    "eval_before_cp": 588,
    "eval_after_cp": -164,
    "drop_cp": 752,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18586,7 +18586,7 @@
    "eval_before_cp": -140,
    "eval_after_cp": -455,
    "drop_cp": 315,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18618,7 +18618,7 @@
    "eval_before_cp": 288,
    "eval_after_cp": -289,
    "drop_cp": 577,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18644,7 +18644,7 @@
    "eval_before_cp": 9998,
    "eval_after_cp": 421,
    "drop_cp": 9577,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18676,7 +18676,7 @@
    "eval_before_cp": 650,
    "eval_after_cp": 28,
    "drop_cp": 622,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18708,7 +18708,7 @@
    "eval_before_cp": 180,
    "eval_after_cp": -47,
    "drop_cp": 227,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "483b3cf7-d9d1-11f1-8145-1e4ab101000f",
@@ -18738,7 +18738,7 @@
    "eval_before_cp": 9997,
    "eval_after_cp": -9998,
    "drop_cp": 19995,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "84e08f12-d9d0-11f1-bf5f-c5060701000f",
@@ -18770,7 +18770,7 @@
    "eval_before_cp": -195,
    "eval_after_cp": -492,
    "drop_cp": 297,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "84e08f12-d9d0-11f1-bf5f-c5060701000f",
@@ -18802,7 +18802,7 @@
    "eval_before_cp": -414,
    "eval_after_cp": -9999,
    "drop_cp": 9585,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d0c7df60-d8f6-11f1-a0bc-c09d0b01000f",
@@ -18834,7 +18834,7 @@
    "eval_before_cp": -107,
    "eval_after_cp": -369,
    "drop_cp": 262,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d0c7df60-d8f6-11f1-a0bc-c09d0b01000f",
@@ -18866,7 +18866,7 @@
    "eval_before_cp": -15,
    "eval_after_cp": -269,
    "drop_cp": 254,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d0c7df60-d8f6-11f1-a0bc-c09d0b01000f",
@@ -18898,7 +18898,7 @@
    "eval_before_cp": 499,
    "eval_after_cp": -550,
    "drop_cp": 1049,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "f83cff4c-d8f5-11f1-9154-20cab601000f",
@@ -18930,7 +18930,7 @@
    "eval_before_cp": -140,
    "eval_after_cp": -392,
    "drop_cp": 252,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "eefe82b6-d8f5-11f1-bf9c-42cc0801000f",
@@ -18962,7 +18962,7 @@
    "eval_before_cp": 23,
    "eval_after_cp": -9999,
    "drop_cp": 10022,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1dfa5c61-d8f5-11f1-be6c-6cec1d01000f",
@@ -18994,7 +18994,7 @@
    "eval_before_cp": 406,
    "eval_after_cp": -112,
    "drop_cp": 518,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1dfa5c61-d8f5-11f1-be6c-6cec1d01000f",
@@ -19026,7 +19026,7 @@
    "eval_before_cp": 542,
    "eval_after_cp": -16,
    "drop_cp": 558,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1dfa5c61-d8f5-11f1-be6c-6cec1d01000f",
@@ -19058,7 +19058,7 @@
    "eval_before_cp": 427,
    "eval_after_cp": -9999,
    "drop_cp": 10426,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e40a6b02-d8ee-11f1-923d-e43e0a01000f",
@@ -19090,7 +19090,7 @@
    "eval_before_cp": 147,
    "eval_after_cp": -328,
    "drop_cp": 475,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e40a6b02-d8ee-11f1-923d-e43e0a01000f",
@@ -19122,7 +19122,7 @@
    "eval_before_cp": 237,
    "eval_after_cp": 12,
    "drop_cp": 225,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e40a6b02-d8ee-11f1-923d-e43e0a01000f",
@@ -19154,7 +19154,7 @@
    "eval_before_cp": 604,
    "eval_after_cp": 192,
    "drop_cp": 412,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "16052f19-d8b3-11f1-96a9-83ceb601000f",
@@ -19186,7 +19186,7 @@
    "eval_before_cp": -125,
    "eval_after_cp": -386,
    "drop_cp": 261,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "16052f19-d8b3-11f1-96a9-83ceb601000f",
@@ -19218,7 +19218,7 @@
    "eval_before_cp": -362,
    "eval_after_cp": -589,
    "drop_cp": 227,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
@@ -19250,7 +19250,7 @@
    "eval_before_cp": 882,
    "eval_after_cp": 355,
    "drop_cp": 527,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
@@ -19282,7 +19282,7 @@
    "eval_before_cp": 837,
    "eval_after_cp": 439,
    "drop_cp": 398,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
@@ -19314,7 +19314,7 @@
    "eval_before_cp": 698,
    "eval_after_cp": 341,
    "drop_cp": 357,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
@@ -19346,7 +19346,7 @@
    "eval_before_cp": 639,
    "eval_after_cp": 183,
    "drop_cp": 456,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
@@ -19378,7 +19378,7 @@
    "eval_before_cp": 758,
    "eval_after_cp": 486,
    "drop_cp": 272,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19410,7 +19410,7 @@
    "eval_before_cp": 429,
    "eval_after_cp": 209,
    "drop_cp": 220,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19442,7 +19442,7 @@
    "eval_before_cp": 243,
    "eval_after_cp": 9,
    "drop_cp": 234,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19474,7 +19474,7 @@
    "eval_before_cp": -25,
    "eval_after_cp": -385,
    "drop_cp": 360,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19506,7 +19506,7 @@
    "eval_before_cp": -101,
    "eval_after_cp": -533,
    "drop_cp": 432,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19538,7 +19538,7 @@
    "eval_before_cp": 14,
    "eval_after_cp": -189,
    "drop_cp": 203,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19570,7 +19570,7 @@
    "eval_before_cp": 536,
    "eval_after_cp": -214,
    "drop_cp": 750,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19602,7 +19602,7 @@
    "eval_before_cp": 473,
    "eval_after_cp": 17,
    "drop_cp": 456,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19634,7 +19634,7 @@
    "eval_before_cp": 659,
    "eval_after_cp": 287,
    "drop_cp": 372,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19666,7 +19666,7 @@
    "eval_before_cp": 601,
    "eval_after_cp": 385,
    "drop_cp": 216,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19692,7 +19692,7 @@
    "eval_before_cp": 9998,
    "eval_after_cp": 564,
    "drop_cp": 9434,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19724,7 +19724,7 @@
    "eval_before_cp": 630,
    "eval_after_cp": 429,
    "drop_cp": 201,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "278b2522-d836-11f1-a833-32aa9601000f",
@@ -19756,7 +19756,7 @@
    "eval_before_cp": 9995,
    "eval_after_cp": 96,
    "drop_cp": 9899,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "bb39c375-d834-11f1-91fc-94c43d01000f",
@@ -19788,7 +19788,7 @@
    "eval_before_cp": 419,
    "eval_after_cp": 196,
    "drop_cp": 223,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bb39c375-d834-11f1-91fc-94c43d01000f",
@@ -19820,7 +19820,7 @@
    "eval_before_cp": 61,
    "eval_after_cp": -317,
    "drop_cp": 378,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "bb39c375-d834-11f1-91fc-94c43d01000f",
@@ -19852,7 +19852,7 @@
    "eval_before_cp": 731,
    "eval_after_cp": 499,
    "drop_cp": 232,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a55e7af6-d833-11f1-96a9-83ceb601000f",
@@ -19884,7 +19884,7 @@
    "eval_before_cp": 287,
    "eval_after_cp": 29,
    "drop_cp": 258,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c5cbfb9a-d832-11f1-a833-32aa9601000f",
@@ -19916,7 +19916,7 @@
    "eval_before_cp": 241,
    "eval_after_cp": -454,
    "drop_cp": 695,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "c5cbfb9a-d832-11f1-a833-32aa9601000f",
@@ -19948,7 +19948,7 @@
    "eval_before_cp": 222,
    "eval_after_cp": -9998,
    "drop_cp": 10220,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "f711e20e-d830-11f1-ba0a-68874401000f",
@@ -19980,7 +19980,7 @@
    "eval_before_cp": 27,
    "eval_after_cp": -175,
    "drop_cp": 202,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f711e20e-d830-11f1-ba0a-68874401000f",
@@ -20012,7 +20012,7 @@
    "eval_before_cp": -39,
    "eval_after_cp": -252,
    "drop_cp": 213,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f711e20e-d830-11f1-ba0a-68874401000f",
@@ -20044,7 +20044,7 @@
    "eval_before_cp": -188,
    "eval_after_cp": -389,
    "drop_cp": 201,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f711e20e-d830-11f1-ba0a-68874401000f",
@@ -20076,7 +20076,7 @@
    "eval_before_cp": -93,
    "eval_after_cp": -384,
    "drop_cp": 291,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f711e20e-d830-11f1-ba0a-68874401000f",
@@ -20108,7 +20108,7 @@
    "eval_before_cp": -288,
    "eval_after_cp": -521,
    "drop_cp": 233,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f711e20e-d830-11f1-ba0a-68874401000f",
@@ -20140,7 +20140,7 @@
    "eval_before_cp": -513,
    "eval_after_cp": -751,
    "drop_cp": 238,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "217c4838-d812-11f1-923d-e43e0a01000f",
@@ -20172,7 +20172,7 @@
    "eval_before_cp": -10,
    "eval_after_cp": -249,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "217c4838-d812-11f1-923d-e43e0a01000f",
@@ -20204,7 +20204,7 @@
    "eval_before_cp": -304,
    "eval_after_cp": -657,
    "drop_cp": 353,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fe9b22d2-d763-11f1-bc99-11dfea01000f",
@@ -20236,7 +20236,7 @@
    "eval_before_cp": 414,
    "eval_after_cp": -184,
    "drop_cp": 598,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fe9b22d2-d763-11f1-bc99-11dfea01000f",
@@ -20268,7 +20268,7 @@
    "eval_before_cp": 91,
    "eval_after_cp": -299,
    "drop_cp": 390,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "fe9b22d2-d763-11f1-bc99-11dfea01000f",
@@ -20300,7 +20300,7 @@
    "eval_before_cp": 787,
    "eval_after_cp": 338,
    "drop_cp": 449,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4ff98434-d74a-11f1-9b77-03eb4701000f",
@@ -20332,7 +20332,7 @@
    "eval_before_cp": 666,
    "eval_after_cp": 344,
    "drop_cp": 322,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4ff98434-d74a-11f1-9b77-03eb4701000f",
@@ -20364,7 +20364,7 @@
    "eval_before_cp": 733,
    "eval_after_cp": 267,
    "drop_cp": 466,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4ff98434-d74a-11f1-9b77-03eb4701000f",
@@ -20396,7 +20396,7 @@
    "eval_before_cp": 721,
    "eval_after_cp": 290,
    "drop_cp": 431,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "4ff98434-d74a-11f1-9b77-03eb4701000f",
@@ -20428,7 +20428,7 @@
    "eval_before_cp": 767,
    "eval_after_cp": -273,
    "drop_cp": 1040,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "4ff98434-d74a-11f1-9b77-03eb4701000f",
@@ -20460,7 +20460,7 @@
    "eval_before_cp": 371,
    "eval_after_cp": 148,
    "drop_cp": 223,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7c06c9e7-d749-11f1-bf8b-9d324101000f",
@@ -20492,7 +20492,7 @@
    "eval_before_cp": 43,
    "eval_after_cp": -197,
    "drop_cp": 240,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "7c06c9e7-d749-11f1-bf8b-9d324101000f",
@@ -20524,7 +20524,7 @@
    "eval_before_cp": 525,
    "eval_after_cp": 264,
    "drop_cp": 261,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "2c7af9cc-d748-11f1-9b77-03eb4701000f",
@@ -20556,7 +20556,7 @@
    "eval_before_cp": 41,
    "eval_after_cp": -435,
    "drop_cp": 476,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2c7af9cc-d748-11f1-9b77-03eb4701000f",
@@ -20588,7 +20588,7 @@
    "eval_before_cp": 254,
    "eval_after_cp": -153,
    "drop_cp": 407,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "59abffc3-d747-11f1-ad82-7f235901000f",
@@ -20620,7 +20620,7 @@
    "eval_before_cp": 512,
    "eval_after_cp": 195,
    "drop_cp": 317,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "59abffc3-d747-11f1-ad82-7f235901000f",
@@ -20652,7 +20652,7 @@
    "eval_before_cp": 343,
    "eval_after_cp": -316,
    "drop_cp": 659,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "59abffc3-d747-11f1-ad82-7f235901000f",
@@ -20684,7 +20684,7 @@
    "eval_before_cp": 78,
    "eval_after_cp": -263,
    "drop_cp": 341,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "59abffc3-d747-11f1-ad82-7f235901000f",
@@ -20716,7 +20716,7 @@
    "eval_before_cp": 567,
    "eval_after_cp": -452,
    "drop_cp": 1019,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca7200b9-d745-11f1-b662-f50b4301000f",
@@ -20748,7 +20748,7 @@
    "eval_before_cp": -103,
    "eval_after_cp": -357,
    "drop_cp": 254,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca7200b9-d745-11f1-b662-f50b4301000f",
@@ -20780,7 +20780,7 @@
    "eval_before_cp": -63,
    "eval_after_cp": -562,
    "drop_cp": 499,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca7200b9-d745-11f1-b662-f50b4301000f",
@@ -20812,7 +20812,7 @@
    "eval_before_cp": -78,
    "eval_after_cp": -451,
    "drop_cp": 373,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "ca7200b9-d745-11f1-b662-f50b4301000f",
@@ -20844,7 +20844,7 @@
    "eval_before_cp": -165,
    "eval_after_cp": -697,
    "drop_cp": 532,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -20876,7 +20876,7 @@
    "eval_before_cp": 550,
    "eval_after_cp": -95,
    "drop_cp": 645,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -20908,7 +20908,7 @@
    "eval_before_cp": 241,
    "eval_after_cp": -69,
    "drop_cp": 310,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -20938,7 +20938,7 @@
    "eval_before_cp": 9997,
    "eval_after_cp": 296,
    "drop_cp": 9701,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -20970,7 +20970,7 @@
    "eval_before_cp": 666,
    "eval_after_cp": 427,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -21002,7 +21002,7 @@
    "eval_before_cp": 981,
    "eval_after_cp": 480,
    "drop_cp": 501,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -21034,7 +21034,7 @@
    "eval_before_cp": 377,
    "eval_after_cp": -20,
    "drop_cp": 397,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -21066,7 +21066,7 @@
    "eval_before_cp": 315,
    "eval_after_cp": -13,
    "drop_cp": 328,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -21098,7 +21098,7 @@
    "eval_before_cp": -17,
    "eval_after_cp": -486,
    "drop_cp": 469,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "5201b453-d743-11f1-8957-15977101000f",
@@ -21130,7 +21130,7 @@
    "eval_before_cp": -10,
    "eval_after_cp": -472,
    "drop_cp": 462,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "017a034a-d743-11f1-bf8b-9d324101000f",
@@ -21162,7 +21162,7 @@
    "eval_before_cp": 23,
    "eval_after_cp": -183,
    "drop_cp": 206,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2131c8b0-d742-11f1-9b77-03eb4701000f",
@@ -21194,7 +21194,7 @@
    "eval_before_cp": -215,
    "eval_after_cp": -514,
    "drop_cp": 299,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "2131c8b0-d742-11f1-9b77-03eb4701000f",
@@ -21226,7 +21226,7 @@
    "eval_before_cp": -188,
    "eval_after_cp": -736,
    "drop_cp": 548,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b405492d-d740-11f1-8957-15977101000f",
@@ -21258,7 +21258,7 @@
    "eval_before_cp": 56,
    "eval_after_cp": -152,
    "drop_cp": 208,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b405492d-d740-11f1-8957-15977101000f",
@@ -21290,7 +21290,7 @@
    "eval_before_cp": 0,
    "eval_after_cp": -205,
    "drop_cp": 205,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "b405492d-d740-11f1-8957-15977101000f",
@@ -21322,7 +21322,7 @@
    "eval_before_cp": -235,
    "eval_after_cp": -641,
    "drop_cp": 406,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f6376bea-d73d-11f1-84bd-2fe6da01000f",
@@ -21354,7 +21354,7 @@
    "eval_before_cp": 273,
    "eval_after_cp": 73,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "f6376bea-d73d-11f1-84bd-2fe6da01000f",
@@ -21386,7 +21386,7 @@
    "eval_before_cp": 815,
    "eval_after_cp": 279,
    "drop_cp": 536,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "a1155cdb-d73b-11f1-9e10-24852401000f",
@@ -21418,7 +21418,7 @@
    "eval_before_cp": 353,
    "eval_after_cp": 140,
    "drop_cp": 213,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a1155cdb-d73b-11f1-9e10-24852401000f",
@@ -21450,7 +21450,7 @@
    "eval_before_cp": 257,
    "eval_after_cp": -134,
    "drop_cp": 391,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a1155cdb-d73b-11f1-9e10-24852401000f",
@@ -21482,7 +21482,7 @@
    "eval_before_cp": 145,
    "eval_after_cp": -242,
    "drop_cp": 387,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "a1155cdb-d73b-11f1-9e10-24852401000f",
@@ -21514,7 +21514,7 @@
    "eval_before_cp": -65,
    "eval_after_cp": -295,
    "drop_cp": 230,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a1155cdb-d73b-11f1-9e10-24852401000f",
@@ -21546,7 +21546,7 @@
    "eval_before_cp": -471,
    "eval_after_cp": -965,
    "drop_cp": 494,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a1155cdb-d73b-11f1-9e10-24852401000f",
@@ -21578,7 +21578,7 @@
    "eval_before_cp": -306,
    "eval_after_cp": -599,
    "drop_cp": 293,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a1155cdb-d73b-11f1-9e10-24852401000f",
@@ -21610,7 +21610,7 @@
    "eval_before_cp": -584,
    "eval_after_cp": -9997,
    "drop_cp": 9413,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "39f6a171-d678-11f1-bf8b-9d324101000f",
@@ -21642,7 +21642,7 @@
    "eval_before_cp": 16,
    "eval_after_cp": -235,
    "drop_cp": 251,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "39f6a171-d678-11f1-bf8b-9d324101000f",
@@ -21674,7 +21674,7 @@
    "eval_before_cp": -241,
    "eval_after_cp": -455,
    "drop_cp": 214,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "39f6a171-d678-11f1-bf8b-9d324101000f",
@@ -21706,7 +21706,7 @@
    "eval_before_cp": -133,
    "eval_after_cp": -367,
    "drop_cp": 234,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "39f6a171-d678-11f1-bf8b-9d324101000f",
@@ -21738,7 +21738,7 @@
    "eval_before_cp": -270,
    "eval_after_cp": -752,
    "drop_cp": 482,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21770,7 +21770,7 @@
    "eval_before_cp": 85,
    "eval_after_cp": -123,
    "drop_cp": 208,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21802,7 +21802,7 @@
    "eval_before_cp": -34,
    "eval_after_cp": -372,
    "drop_cp": 338,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21834,7 +21834,7 @@
    "eval_before_cp": 46,
    "eval_after_cp": -167,
    "drop_cp": 213,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21866,7 +21866,7 @@
    "eval_before_cp": 46,
    "eval_after_cp": -336,
    "drop_cp": 382,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21898,7 +21898,7 @@
    "eval_before_cp": -57,
    "eval_after_cp": -296,
    "drop_cp": 239,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21930,7 +21930,7 @@
    "eval_before_cp": 130,
    "eval_after_cp": -248,
    "drop_cp": 378,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21962,7 +21962,7 @@
    "eval_before_cp": 130,
    "eval_after_cp": -227,
    "drop_cp": 357,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "d77c2fe0-d66f-11f1-bc99-11dfea01000f",
@@ -21994,7 +21994,7 @@
    "eval_before_cp": 146,
    "eval_after_cp": -277,
    "drop_cp": 423,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1eae9e06-d66f-11f1-9b77-03eb4701000f",
@@ -22026,7 +22026,7 @@
    "eval_before_cp": 282,
    "eval_after_cp": 82,
    "drop_cp": 200,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1eae9e06-d66f-11f1-9b77-03eb4701000f",
@@ -22058,7 +22058,7 @@
    "eval_before_cp": 442,
    "eval_after_cp": 108,
    "drop_cp": 334,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1eae9e06-d66f-11f1-9b77-03eb4701000f",
@@ -22090,7 +22090,7 @@
    "eval_before_cp": 451,
    "eval_after_cp": 13,
    "drop_cp": 438,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "10f8405c-d66d-11f1-bc99-11dfea01000f",
@@ -22122,7 +22122,7 @@
    "eval_before_cp": 213,
    "eval_after_cp": -256,
    "drop_cp": 469,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "10f8405c-d66d-11f1-bc99-11dfea01000f",
@@ -22154,7 +22154,7 @@
    "eval_before_cp": 11,
    "eval_after_cp": -202,
    "drop_cp": 213,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "10f8405c-d66d-11f1-bc99-11dfea01000f",
@@ -22186,7 +22186,7 @@
    "eval_before_cp": -1,
    "eval_after_cp": -427,
    "drop_cp": 426,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "10f8405c-d66d-11f1-bc99-11dfea01000f",
@@ -22218,7 +22218,7 @@
    "eval_before_cp": -503,
    "eval_after_cp": -933,
    "drop_cp": 430,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "6aa49999-d66c-11f1-8747-63457701000f",
@@ -22250,7 +22250,7 @@
    "eval_before_cp": -12,
    "eval_after_cp": -9999,
    "drop_cp": 9987,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e69e7396-d669-11f1-88d4-fc890901000f",
@@ -22282,7 +22282,7 @@
    "eval_before_cp": -114,
    "eval_after_cp": -501,
    "drop_cp": 387,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a8709733-d61e-11f1-9b77-03eb4701000f",
@@ -22314,7 +22314,7 @@
    "eval_before_cp": -145,
    "eval_after_cp": -482,
    "drop_cp": 337,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "a8709733-d61e-11f1-9b77-03eb4701000f",
@@ -22346,7 +22346,7 @@
    "eval_before_cp": -451,
    "eval_after_cp": -691,
    "drop_cp": 240,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "41947cd4-d61a-11f1-bf8b-9d324101000f",
@@ -22378,7 +22378,7 @@
    "eval_before_cp": -96,
    "eval_after_cp": -501,
    "drop_cp": 405,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "41947cd4-d61a-11f1-bf8b-9d324101000f",
@@ -22410,7 +22410,7 @@
    "eval_before_cp": 169,
    "eval_after_cp": -444,
    "drop_cp": 613,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "41947cd4-d61a-11f1-bf8b-9d324101000f",
@@ -22442,7 +22442,7 @@
    "eval_before_cp": 309,
    "eval_after_cp": 41,
    "drop_cp": 268,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "41947cd4-d61a-11f1-bf8b-9d324101000f",
@@ -22474,7 +22474,7 @@
    "eval_before_cp": 180,
    "eval_after_cp": -124,
    "drop_cp": 304,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "be2b8bd9-d618-11f1-88d4-fc890901000f",
@@ -22506,7 +22506,7 @@
    "eval_before_cp": -19,
    "eval_after_cp": -227,
    "drop_cp": 208,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "be2b8bd9-d618-11f1-88d4-fc890901000f",
@@ -22538,7 +22538,7 @@
    "eval_before_cp": -205,
    "eval_after_cp": -452,
    "drop_cp": 247,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "be2b8bd9-d618-11f1-88d4-fc890901000f",
@@ -22570,7 +22570,7 @@
    "eval_before_cp": -265,
    "eval_after_cp": -475,
    "drop_cp": 210,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1ea4e1a2-d617-11f1-bf8b-9d324101000f",
@@ -22602,7 +22602,7 @@
    "eval_before_cp": 442,
    "eval_after_cp": -627,
    "drop_cp": 1069,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1ea4e1a2-d617-11f1-bf8b-9d324101000f",
@@ -22634,7 +22634,7 @@
    "eval_before_cp": 516,
    "eval_after_cp": 261,
    "drop_cp": 255,
-   "status": "new"
+   "status": "puzzle"
   },
   {
    "game": "1ea4e1a2-d617-11f1-bf8b-9d324101000f",
@@ -22666,7 +22666,7 @@
    "eval_before_cp": 185,
    "eval_after_cp": -150,
    "drop_cp": 335,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1ea4e1a2-d617-11f1-bf8b-9d324101000f",
@@ -22698,7 +22698,7 @@
    "eval_before_cp": -467,
    "eval_after_cp": -744,
    "drop_cp": 277,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1ea4e1a2-d617-11f1-bf8b-9d324101000f",
@@ -22730,7 +22730,7 @@
    "eval_before_cp": -500,
    "eval_after_cp": -823,
    "drop_cp": 323,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1ea4e1a2-d617-11f1-bf8b-9d324101000f",
@@ -22762,7 +22762,7 @@
    "eval_before_cp": -478,
    "eval_after_cp": -9998,
    "drop_cp": 9520,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "1ea4e1a2-d617-11f1-bf8b-9d324101000f",
@@ -22794,7 +22794,7 @@
    "eval_before_cp": -501,
    "eval_after_cp": -911,
    "drop_cp": 410,
-   "status": "new"
+   "status": "skipped"
   },
   {
    "game": "e8f9427e-d616-11f1-84bd-2fe6da01000f",
@@ -22826,8 +22826,8 @@
    "eval_before_cp": -443,
    "eval_after_cp": -721,
    "drop_cp": 278,
-   "status": "new"
+   "status": "skipped"
   }
  ],
- "updated": "2026-12-22T19:04:26Z"
+ "updated": "2026-12-23T00:41:04Z"
 }

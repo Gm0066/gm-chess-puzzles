@@ -1,1 +1,1754 @@
-[]
+[
+ {
+  "id": "AG-4befa46f-fb5e-11f1-97c4-5a9c4001000f-29b",
+  "fen": "6k1/p4pp1/7p/2b5/6n1/6PP/P1q2PK1/4QR2 b - - 0 29",
+  "solution": [
+   "g4e3",
+   "g2g1",
+   "e3f1"
+  ],
+  "theme": "fork",
+  "date": "2026-12-19",
+  "link": "https://www.chess.com/game/live/4befa46f-fb5e-11f1-97c4-5a9c4001000f",
+  "played": "Nxf2",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-de93e616-fa78-11f1-bcf6-879ced01000f-27b",
+  "fen": "3q2k1/5p1p/Q3p3/1P6/6n1/2P5/P4PP1/6K1 b - - 0 27",
+  "solution": [
+   "d8d1"
+  ],
+  "theme": "mateIn1",
+  "date": "2026-12-18",
+  "link": "https://www.chess.com/game/live/de93e616-fa78-11f1-bcf6-879ced01000f",
+  "played": "Qh4",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-80d39a72-f9f9-11f1-a931-847bb001000f-18w",
+  "fen": "r4rk1/pppQ1ppp/6q1/3pp3/3P1P2/2PBPN1P/PP4K1/R4R2 w - - 1 18",
+  "solution": [
+   "d3g6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-17",
+  "link": "https://www.chess.com/game/live/80d39a72-f9f9-11f1-a931-847bb001000f",
+  "played": "Kh1",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-7f59e49b-f9f4-11f1-a7c7-04eefe01000f-15w",
+  "fen": "3r2k1/pbpNprbp/1p3np1/8/4pB2/1N6/PPP2PPP/R2Q1RK1 w - - 1 15",
+  "solution": [
+   "d7f6",
+   "f7f6",
+   "d1d8"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-12-17",
+  "link": "https://www.chess.com/game/live/7f59e49b-f9f4-11f1-a7c7-04eefe01000f",
+  "played": "Bxc7",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-65e93b30-f9fa-11f1-8d9b-cadc1d01000f-6w",
+  "fen": "r1bqkbnr/pp2pppp/8/3p4/4nB2/4PN2/PPP2PPP/RN1QKB1R w KQkq - 2 6",
+  "solution": [
+   "f1b5",
+   "c8d7",
+   "d1d5"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-12-17",
+  "link": "https://www.chess.com/game/live/65e93b30-f9fa-11f1-8d9b-cadc1d01000f",
+  "played": "Bd3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-d8a811bb-f83e-11f1-911c-5ed63201000f-17b",
+  "fen": "2r2rk1/1p1N1ppp/pb2pq2/3p4/B2PbP1P/2N5/PPP5/R1BQ1RK1 b - - 0 17",
+  "solution": [
+   "b6d4"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-12-15",
+  "link": "https://www.chess.com/game/live/d8a811bb-f83e-11f1-911c-5ed63201000f",
+  "played": "Qg6+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-c686e3c8-f7eb-11f1-afa5-32b3f701000f-8w",
+  "fen": "rnb1k2r/ppp2ppp/3q1n2/3pp3/3P4/3BPNP1/PPP2PP1/RN1QK2R w KQkq - 0 8",
+  "solution": [
+   "d4e5",
+   "d6b4",
+   "c2c3",
+   "b4b2",
+   "e5f6"
+  ],
+  "theme": "fork",
+  "date": "2026-12-14",
+  "link": "https://www.chess.com/game/live/c686e3c8-f7eb-11f1-afa5-32b3f701000f",
+  "played": "Nxe5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-7518430b-f7ed-11f1-a993-9bd55201000f-27w",
+  "fen": "3r1kr1/pp3b2/n4Q2/2p1P3/q7/P1P5/2P2PPP/R3R1K1 w - - 1 27",
+  "solution": [
+   "e5e6",
+   "d8d7",
+   "e6d7"
+  ],
+  "theme": "advantage",
+  "date": "2026-12-14",
+  "link": "https://www.chess.com/game/live/7518430b-f7ed-11f1-a993-9bd55201000f",
+  "played": "Qxd8+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-6a7f9c81-f7e7-11f1-921f-972bf401000f-14w",
+  "fen": "r1b1k2r/2p2ppp/p3pq2/3pb3/8/4P1B1/PPP3PP/RN1Q1RK1 w kq - 0 14",
+  "solution": [
+   "f1f6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-14",
+  "link": "https://www.chess.com/game/live/6a7f9c81-f7e7-11f1-921f-972bf401000f",
+  "played": "Bxe5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-6a7f9c81-f7e7-11f1-921f-972bf401000f-12w",
+  "fen": "r1b1k2r/2p2ppp/p1nbpq2/3pN3/3Q1P2/4P1B1/PPP3PP/RN3RK1 w kq - 3 12",
+  "solution": [
+   "e5c6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-14",
+  "link": "https://www.chess.com/game/live/6a7f9c81-f7e7-11f1-921f-972bf401000f",
+  "played": "Qd1",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-d74c13b0-f5ec-11f1-a9a1-2146e701000f-15b",
+  "fen": "2r2rk1/pp1qnppp/4p1b1/3pP3/N2Q1PPP/5N2/PPP5/2KR1B1R b - - 0 15",
+  "solution": [
+   "c8c2"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-12-12",
+  "link": "https://www.chess.com/game/live/d74c13b0-f5ec-11f1-a9a1-2146e701000f",
+  "played": "Bxc2",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a516d21c-f2e3-11f1-8c94-91998401000f-17b",
+  "fen": "2kr1b1r/ppp2pp1/2q4p/3pN3/8/1PN3Pb/P1P1QP2/2KRR3 b - - 0 17",
+  "solution": [
+   "c6c3",
+   "c1b1",
+   "f8a3"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-08",
+  "link": "https://www.chess.com/game/live/a516d21c-f2e3-11f1-8c94-91998401000f",
+  "played": "Qf6",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-526a2022-f29d-11f1-ac27-aeef6201000f-11w",
+  "fen": "r1bqk2r/ppp3pp/2nb1p2/8/2Bpn2B/P3PN2/1P1N1PPP/R2QK2R w KQkq - 0 11",
+  "solution": [
+   "d2e4"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-08",
+  "link": "https://www.chess.com/game/live/526a2022-f29d-11f1-ac27-aeef6201000f",
+  "played": "exd4",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-552078f2-f1d7-11f1-b839-734f5801000f-31b",
+  "fen": "1k3r2/ppp4p/4Q1pb/4p3/1P3P2/P4K2/3P1RP1/4q1r1 b - - 2 31",
+  "solution": [
+   "f8f4",
+   "f3g3",
+   "e1f2"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-12-07",
+  "link": "https://www.chess.com/game/live/552078f2-f1d7-11f1-b839-734f5801000f",
+  "played": "Qxf2+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-d4457a40-f0d1-11f1-a361-a8d58a01000f-12b",
+  "fen": "r3k2r/ppp3pp/2np4/2bbp1q1/P2P4/5P1B/1P5P/R1BQK1NR b KQkq - 0 12",
+  "solution": [
+   "g5h4"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/d4457a40-f0d1-11f1-a361-a8d58a01000f",
+  "played": "Bxd4",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a70ebeaa-f07f-11f1-8c94-91998401000f-33b",
+  "fen": "2Q5/pp3pk1/2p4p/2P5/1P6/P4p2/2P1qP2/6K1 b - - 3 33",
+  "solution": [
+   "e2e1",
+   "g1h2",
+   "e1f2",
+   "h2h3",
+   "f2g2"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/a70ebeaa-f07f-11f1-8c94-91998401000f",
+  "played": "Qxf2+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a70ebeaa-f07f-11f1-8c94-91998401000f-31b",
+  "fen": "3Q4/pp3pk1/2p4p/2P1R3/1P6/P4p2/2P2P1q/5K2 b - - 0 31",
+  "solution": [
+   "h2h1"
+  ],
+  "theme": "mateIn1",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/a70ebeaa-f07f-11f1-8c94-91998401000f",
+  "played": "Qxe5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a70ebeaa-f07f-11f1-8c94-91998401000f-27b",
+  "fen": "4k3/pp3p2/2p4p/2P5/1P1Q1b2/P4p2/2P2P1q/R4K2 b - - 3 27",
+  "solution": [
+   "h2h1"
+  ],
+  "theme": "mateIn1",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/a70ebeaa-f07f-11f1-8c94-91998401000f",
+  "played": "Bc7",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a70ebeaa-f07f-11f1-8c94-91998401000f-23b",
+  "fen": "2krR3/pp3p2/2pP3p/2P5/1P3b2/P4p1q/2P2P2/R2Q2K1 b - - 0 23",
+  "solution": [
+   "h3g2"
+  ],
+  "theme": "mateIn1",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/a70ebeaa-f07f-11f1-8c94-91998401000f",
+  "played": "Rxe8",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-41a02753-f084-11f1-a361-a8d58a01000f-8w",
+  "fen": "rnb1k2r/pp3ppp/4pn2/q2p4/1bpP1B2/P1N1PNP1/1PP2P1P/R2QKB1R w KQkq - 1 8",
+  "solution": [
+   "a3b4"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/41a02753-f084-11f1-a361-a8d58a01000f",
+  "played": "Nd2",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-41a02753-f084-11f1-a361-a8d58a01000f-25w",
+  "fen": "3r2k1/p2R1p1p/bp3qp1/8/2p3Q1/P1P3P1/2n2P1P/5RK1 w - - 0 25",
+  "solution": [
+   "g4f4",
+   "d8d7",
+   "f4f6"
+  ],
+  "theme": "advantage",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/41a02753-f084-11f1-a361-a8d58a01000f",
+  "played": "Rxd8+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-41a02753-f084-11f1-a361-a8d58a01000f-19w",
+  "fen": "3r1rk1/p2n1ppp/bp6/q2B2B1/2pnN3/P5P1/2P2P1P/R2Q1RK1 w - - 3 19",
+  "solution": [
+   "d1d4",
+   "d7e5",
+   "d4e5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/41a02753-f084-11f1-a361-a8d58a01000f",
+  "played": "Bxd8",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-15286e4c-f0d4-11f1-b839-734f5801000f-15w",
+  "fen": "r2q1rk1/p4ppp/2Q2n2/1p1pn3/3P4/1B2PP2/PPP4P/2KR3R w - - 1 15",
+  "solution": [
+   "d4e5",
+   "d8e8",
+   "c6e8"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-05",
+  "link": "https://www.chess.com/game/live/15286e4c-f0d4-11f1-b839-734f5801000f",
+  "played": "Qxb5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-cd0b8561-ec7c-11f1-8a35-9f6b7c01000f-19b",
+  "fen": "3r2nB/Q1pk3p/2p2p2/3p4/Pb1P4/1P2PN1P/4KPP1/Rb5q b - - 0 19",
+  "solution": [
+   "b1d3",
+   "e2d3",
+   "h1a1",
+   "d3c2",
+   "a1a2"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-30",
+  "link": "https://www.chess.com/game/live/cd0b8561-ec7c-11f1-8a35-9f6b7c01000f",
+  "played": "Qe1+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-cd0b8561-ec7c-11f1-8a35-9f6b7c01000f-15b",
+  "fen": "3r2nB/Q1pk3p/2pb1pb1/3p4/P2P4/1P2PN2/2q2PPP/RN2K2R b KQ - 1 15",
+  "solution": [
+   "c2c1",
+   "e1e2",
+   "c1h1"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-30",
+  "link": "https://www.chess.com/game/live/cd0b8561-ec7c-11f1-8a35-9f6b7c01000f",
+  "played": "Bb4+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-4e05953d-ecf4-11f1-a12c-bed76f01000f-32w",
+  "fen": "2B4r/p4kpp/2Q5/8/3P1B2/4P3/b2q1PPP/1R4K1 w - - 3 32",
+  "solution": [
+   "b1b7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-30",
+  "link": "https://www.chess.com/game/live/4e05953d-ecf4-11f1-a12c-bed76f01000f",
+  "played": "Qe6+",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-e501e6d9-ebde-11f1-9aae-3c219501000f-31b",
+  "fen": "1k1r4/p1p3pp/2N1Q3/1p6/3p4/7P/PP1p1qP1/7K b - - 1 31",
+  "solution": [
+   "b8a8"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-29",
+  "link": "https://www.chess.com/game/live/e501e6d9-ebde-11f1-9aae-3c219501000f",
+  "played": "Kb7",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-e352b66d-ec30-11f1-af89-cba78e01000f-22w",
+  "fen": "3qr1k1/3b1ppp/1pnb4/r2pN3/3P1Q2/P2BP3/1P3PPP/2R2RK1 w - - 4 22",
+  "solution": [
+   "f4f7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-29",
+  "link": "https://www.chess.com/game/live/e352b66d-ec30-11f1-af89-cba78e01000f",
+  "played": "Rfe1",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-e352b66d-ec30-11f1-af89-cba78e01000f-21w",
+  "fen": "1n1qr1k1/3b1ppp/1p1b4/r2pN3/3P4/P2BPQ2/1P3PPP/2R2RK1 w - - 2 21",
+  "solution": [
+   "f3f7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-29",
+  "link": "https://www.chess.com/game/live/e352b66d-ec30-11f1-af89-cba78e01000f",
+  "played": "Qf4",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-4a4d1a27-ec33-11f1-9286-75b54501000f-11b",
+  "fen": "r1bq1rk1/ppp2pbp/3p2p1/3PP3/2BQ1Bn1/8/PPP2PPP/RN2R1K1 b - - 1 11",
+  "solution": [
+   "d6e5"
+  ],
+  "theme": "fork",
+  "date": "2026-11-29",
+  "link": "https://www.chess.com/game/live/4a4d1a27-ec33-11f1-9286-75b54501000f",
+  "played": "Bf5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-eac16ae2-e947-11f1-99c9-00282801000f-9w",
+  "fen": "r3kb1r/pp2pppp/n3bn2/q2P4/2B2B2/2N5/PP3PPP/R2QK1NR w KQkq - 3 9",
+  "solution": [
+   "d5e6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-26",
+  "link": "https://www.chess.com/game/live/eac16ae2-e947-11f1-99c9-00282801000f",
+  "played": "Bb5+",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-87ea6c27-e879-11f1-90fa-d9e74401000f-8b",
+  "fen": "r1b2knr/pp2qppp/2n5/2b5/5B2/4Q3/PPP1PPPP/RN2KBNR b KQ - 3 8",
+  "solution": [
+   "c5e3"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/87ea6c27-e879-11f1-90fa-d9e74401000f",
+  "played": "Qxe3",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-87ea6c27-e879-11f1-90fa-d9e74401000f-15b",
+  "fen": "r1b3kr/p4p1p/1pn2np1/4N3/8/8/PPP1PPPP/3RKBNR b K - 1 15",
+  "solution": [
+   "c6e5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/87ea6c27-e879-11f1-90fa-d9e74401000f",
+  "played": "Kg7",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2d0c50e9-e877-11f1-85c3-d9fa4401000f-65w",
+  "fen": "8/3K1Pk1/8/8/2B5/8/8/8 w - - 4 65",
+  "solution": [
+   "d7e6",
+   "g7f8",
+   "c4d3",
+   "f8g7",
+   "e6e7"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/2d0c50e9-e877-11f1-85c3-d9fa4401000f",
+  "played": "f8=Q+",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2d0c50e9-e877-11f1-85c3-d9fa4401000f-40w",
+  "fen": "8/q6p/6pk/8/4Q2P/5BP1/5PK1/8 w - - 4 40",
+  "solution": [
+   "e4e5",
+   "a7a5",
+   "e5a5",
+   "h6g7",
+   "a5e5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/2d0c50e9-e877-11f1-85c3-d9fa4401000f",
+  "played": "Qg4",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2d0c50e9-e877-11f1-85c3-d9fa4401000f-39w",
+  "fen": "8/1Q5p/6pk/8/7P/5BP1/q4PK1/8 w - - 2 39",
+  "solution": [
+   "g3g4",
+   "a2d2",
+   "b7e7",
+   "d2f4",
+   "g4g5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/2d0c50e9-e877-11f1-85c3-d9fa4401000f",
+  "played": "Qe4",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2d0c50e9-e877-11f1-85c3-d9fa4401000f-36w",
+  "fen": "8/pQ5p/2p3pk/8/1P5P/q4BP1/5PK1/8 w - - 0 36",
+  "solution": [
+   "g3g4",
+   "g6g5",
+   "b7e7",
+   "a3f3",
+   "g2f3"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/2d0c50e9-e877-11f1-85c3-d9fa4401000f",
+  "played": "Bxc6",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2d0c50e9-e877-11f1-85c3-d9fa4401000f-27w",
+  "fen": "6k1/ppn4p/2p3p1/3p4/1P1Q4/P4BP1/2P2PKP/4q3 w - - 3 27",
+  "solution": [
+   "d4a7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/2d0c50e9-e877-11f1-85c3-d9fa4401000f",
+  "played": "c4",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1e8c2210-e8de-11f1-9085-ab301801000f-9w",
+  "fen": "r2q1rk1/pp1n1ppp/2pbpn2/3p1b2/2PP4/2N1PNB1/PP2BPPP/R2QK2R w KQ - 4 9",
+  "solution": [
+   "g3d6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-25",
+  "link": "https://www.chess.com/game/live/1e8c2210-e8de-11f1-9085-ab301801000f",
+  "played": "O-O",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-bba32c0a-e7d1-11f1-9972-1b556d01000f-18b",
+  "fen": "r3k2r/p4p2/2pp1p1p/4p2Q/4P3/2NK1N2/Pqn2PPP/1R6 b kq - 3 18",
+  "solution": [
+   "c2b4",
+   "d3c4",
+   "d6d5",
+   "e4d5",
+   "c6d5"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-24",
+  "link": "https://www.chess.com/game/live/bba32c0a-e7d1-11f1-9972-1b556d01000f",
+  "played": "Qa3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-eaf10769-e715-11f1-86f3-b0464e01000f-52b",
+  "fen": "1k6/1p6/8/1p4p1/6P1/1KR5/8/6q1 b - - 3 52",
+  "solution": [
+   "g1b1",
+   "b3a3",
+   "b5b4",
+   "a3a4",
+   "b4c3"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-23",
+  "link": "https://www.chess.com/game/live/eaf10769-e715-11f1-86f3-b0464e01000f",
+  "played": "Qxg4",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-eaf10769-e715-11f1-86f3-b0464e01000f-37b",
+  "fen": "2N2R2/1p6/k1p5/6p1/p7/3K4/q1Nn2P1/8 b - - 1 37",
+  "solution": [
+   "a2d5"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-23",
+  "link": "https://www.chess.com/game/live/eaf10769-e715-11f1-86f3-b0464e01000f",
+  "played": "Nb3",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a229f967-e722-11f1-9085-ab301801000f-16b",
+  "fen": "r4rk1/1pp2ppp/p1n1b3/2bq4/3p1PP1/PPPP3P/1B1QN3/RN3RK1 b - - 0 16",
+  "solution": [
+   "d4c3",
+   "g1h2",
+   "c3d2"
+  ],
+  "theme": "fork",
+  "date": "2026-11-23",
+  "link": "https://www.chess.com/game/live/a229f967-e722-11f1-9085-ab301801000f",
+  "played": "f5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-bc6a90cf-e579-11f1-af33-2b31e401000f-7w",
+  "fen": "r3kb1r/pppq1ppp/2n1pn2/1B1p1b2/3P1B2/2N1PN2/PPP2PPP/R2QK2R w KQkq - 4 7",
+  "solution": [
+   "f3e5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-21",
+  "link": "https://www.chess.com/game/live/bc6a90cf-e579-11f1-af33-2b31e401000f",
+  "played": "O-O",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-751b56a8-e57b-11f1-86f3-b0464e01000f-49b",
+  "fen": "8/5pk1/7p/5P1P/4P3/2R4r/4K3/r3B3 b - - 4 49",
+  "solution": [
+   "a1e1",
+   "e2e1",
+   "h3c3"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-21",
+  "link": "https://www.chess.com/game/live/751b56a8-e57b-11f1-86f3-b0464e01000f",
+  "played": "Rxh5",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-751b56a8-e57b-11f1-86f3-b0464e01000f-10b",
+  "fen": "r2qkb1r/1ppb1pp1/p2p1n1p/8/B2QP3/2N5/PPP2PPP/R1B1K2R b KQkq - 1 10",
+  "solution": [
+   "b7b5",
+   "a4b3",
+   "c7c5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-21",
+  "link": "https://www.chess.com/game/live/751b56a8-e57b-11f1-86f3-b0464e01000f",
+  "played": "Bxa4",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-db4e744e-e459-11f1-b5d2-8d30a901000f-43b",
+  "fen": "8/4b2P/8/6k1/1p6/1Kp5/2P5/8 b - - 0 43",
+  "solution": [
+   "e7f6"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-19",
+  "link": "https://www.chess.com/game/live/db4e744e-e459-11f1-b5d2-8d30a901000f",
+  "played": "Kg6",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-472d23ec-e460-11f1-8c1f-bbcb5f01000f-13w",
+  "fen": "r1b1k1nr/1p1p1p1p/p4p2/8/Nbn1p3/1P2PNB1/P1P2PPP/R4RK1 w kq - 0 13",
+  "solution": [
+   "b3c4"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-19",
+  "link": "https://www.chess.com/game/live/472d23ec-e460-11f1-8c1f-bbcb5f01000f",
+  "played": "Nd4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1754f734-e465-11f1-baf4-33d19f01000f-20b",
+  "fen": "r6r/ppp2kb1/5Np1/2qNp1Q1/3nP3/8/PP4PP/1K1R1B1R b - - 3 20",
+  "solution": [
+   "c5c2",
+   "b1a1",
+   "c2d1",
+   "g5c1",
+   "d1c1"
+  ],
+  "theme": "mateIn3",
+  "date": "2026-11-19",
+  "link": "https://www.chess.com/game/live/1754f734-e465-11f1-baf4-33d19f01000f",
+  "played": "Ne6",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2e99b05f-e30d-11f1-a659-2a0f5901000f-9w",
+  "fen": "r1b1k1nr/ppp2ppp/2n5/3pp3/3P1q2/P1NB1N2/1PP2PPP/R2QK2R w KQkq - 0 9",
+  "solution": [
+   "c3d5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-18",
+  "link": "https://www.chess.com/game/live/2e99b05f-e30d-11f1-a659-2a0f5901000f",
+  "played": "O-O",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-f14878b8-e252-11f1-a529-87591001000f-8b",
+  "fen": "2kr1bnr/ppp2ppp/2n5/4Nb2/8/2N5/PPPBPPPP/R2K1B1R b - - 4 8",
+  "solution": [
+   "c6e5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/f14878b8-e252-11f1-a529-87591001000f",
+  "played": "Bb4",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f-29b",
+  "fen": "5rk1/5ppp/pB1b4/3p4/1PpPpP2/2P1PN2/P6q/2Q2K2 b - - 0 29",
+  "solution": [
+   "e4f3",
+   "c1d1",
+   "h2g2",
+   "f1e1",
+   "f8e8"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f",
+  "played": "Qg3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f-18b",
+  "fen": "4qrk1/3b1ppp/p2b4/B2p4/1PpPp1n1/2P1PP2/P2N2PP/3QRRK1 b - - 0 18",
+  "solution": [
+   "d6h2",
+   "g1h1",
+   "e8e7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/a61a73ad-e2c2-11f1-a5ef-ba0f2a01000f",
+  "played": "Nxh2",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-79b293c2-e2cf-11f1-9d84-c780d401000f-35w",
+  "fen": "2r3k1/p6p/6p1/4r3/3R3P/P2p1P2/1P6/K1R5 w - - 0 35",
+  "solution": [
+   "c1c8"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/79b293c2-e2cf-11f1-9d84-c780d401000f",
+  "played": "Rxd3",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-7600d077-e2c7-11f1-afe9-18956601000f-11b",
+  "fen": "r3k2r/ppp2ppp/3p4/2b1p1Q1/2BnP2P/3P1q2/PPP2P2/RN2KR2 b Qkq - 3 11",
+  "solution": [
+   "f3e2"
+  ],
+  "theme": "mateIn1",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/7600d077-e2c7-11f1-afe9-18956601000f",
+  "played": "O-O",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-4671ba8f-e252-11f1-9e74-d4775601000f-22w",
+  "fen": "8/p1B1qkpB/2p2p1n/1p1p4/3P3P/2P2P2/2P2P2/4Q1K1 w - - 1 22",
+  "solution": [
+   "h7g6",
+   "f7g6",
+   "e1e7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/4671ba8f-e252-11f1-9e74-d4775601000f",
+  "played": "Qd2",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-4571b78e-e24f-11f1-a994-2bd35a01000f-22w",
+  "fen": "3r1rk1/1pp2ppp/p4q2/R6b/3N4/P2Q1N1P/1PP2PP1/1R4K1 w - - 1 22",
+  "solution": [
+   "a5h5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/4571b78e-e24f-11f1-a994-2bd35a01000f",
+  "played": "Ng5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-4571b78e-e24f-11f1-a994-2bd35a01000f-19w",
+  "fen": "1r3rk1/ppp2ppp/5q2/b3R3/3N2b1/P4N2/1PP2PPP/1R1Q2K1 w - - 1 19",
+  "solution": [
+   "e5a5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/4571b78e-e24f-11f1-a994-2bd35a01000f",
+  "played": "Qd3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-22446121-e255-11f1-9e74-d4775601000f-52w",
+  "fen": "8/8/5P2/4P1k1/P2RK1p1/6p1/2r3P1/8 w - - 1 52",
+  "solution": [
+   "f6f7"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/22446121-e255-11f1-9e74-d4775601000f",
+  "played": "Ke3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-22446121-e255-11f1-9e74-d4775601000f-40w",
+  "fen": "2r5/2P5/1R6/pP3Pk1/b3P1pp/P3K1P1/6P1/8 w - - 1 40",
+  "solution": [
+   "g3h4",
+   "g5h5",
+   "b6b8",
+   "a4b5",
+   "b8c8"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/22446121-e255-11f1-9e74-d4775601000f",
+  "played": "e5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-22446121-e255-11f1-9e74-d4775601000f-38w",
+  "fen": "3r4/8/1R6/pPP2Pkp/b3P1p1/P3K1P1/6P1/8 w - - 1 38",
+  "solution": [
+   "b6g6"
+  ],
+  "theme": "mateIn1",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/22446121-e255-11f1-9e74-d4775601000f",
+  "played": "c6",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-22446121-e255-11f1-9e74-d4775601000f-37w",
+  "fen": "5r2/8/1R6/pP3Pkp/b1P1P1p1/P3K1P1/6P1/8 w - - 1 37",
+  "solution": [
+   "b6g6"
+  ],
+  "theme": "mateIn1",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/22446121-e255-11f1-9e74-d4775601000f",
+  "played": "c5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-20861477-e268-11f1-9e7c-18b81601000f-12w",
+  "fen": "r2qk2r/2pb1ppp/ppn1p3/8/B2Pp3/4PNP1/PPP3PP/R2Q1RK1 w kq - 0 12",
+  "solution": [
+   "a4c6",
+   "d7c6",
+   "f3e5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/20861477-e268-11f1-9e7c-18b81601000f",
+  "played": "Nd2",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-0b9f8638-e254-11f1-8e38-2f40b901000f-14w",
+  "fen": "rnb1kb1r/3pqp2/4p1p1/pB4N1/3P1P2/P6p/1PQ2PPP/RN2R1K1 w kq - 0 14",
+  "solution": [
+   "c2c8",
+   "e7d8",
+   "c8d8"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/0b9f8638-e254-11f1-8e38-2f40b901000f",
+  "played": "Nxh3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-002b0bc2-e2cd-11f1-a5ef-ba0f2a01000f-5w",
+  "fen": "rnbqkbnr/ppp4p/4p3/3p1pp1/3P4/4P1B1/PPP2PPP/RN1QKBNR w KQkq - 0 5",
+  "solution": [
+   "d1h5"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-17",
+  "link": "https://www.chess.com/game/live/002b0bc2-e2cd-11f1-a5ef-ba0f2a01000f",
+  "played": "h3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-cc4bc892-e183-11f1-8e38-2f40b901000f-11b",
+  "fen": "r2qkb1r/ppp1pppp/5n2/8/2Q1bB2/5B2/PPn3PP/RN3KNR b kq - 1 11",
+  "solution": [
+   "e4d3",
+   "c4d3",
+   "d8d3"
+  ],
+  "theme": "fork",
+  "date": "2026-11-16",
+  "link": "https://www.chess.com/game/live/cc4bc892-e183-11f1-8e38-2f40b901000f",
+  "played": "Nxa1",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-60cb2534-e182-11f1-bcaa-9ce65f01000f-6b",
+  "fen": "r1bqk1nr/ppp2ppp/2n5/2bPp1N1/2B5/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 6",
+  "solution": [
+   "d8g5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-16",
+  "link": "https://www.chess.com/game/live/60cb2534-e182-11f1-bcaa-9ce65f01000f",
+  "played": "Na5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-60cb2534-e182-11f1-bcaa-9ce65f01000f-5b",
+  "fen": "r1bqk1nr/ppp2ppp/2np4/2b1p1N1/2B1P3/2N5/PPPP1PPP/R1BQK2R b KQkq - 1 5",
+  "solution": [
+   "d8g5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-16",
+  "link": "https://www.chess.com/game/live/60cb2534-e182-11f1-bcaa-9ce65f01000f",
+  "played": "d5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-585ec67b-e177-11f1-a529-87591001000f-13b",
+  "fen": "r2qk2r/ppp2pp1/5n1p/b2Pp3/2BBP1b1/2N5/PPP2QPP/R3K2R b KQkq - 6 13",
+  "solution": [
+   "e5d4"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-16",
+  "link": "https://www.chess.com/game/live/585ec67b-e177-11f1-a529-87591001000f",
+  "played": "Nxe4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-46b98cbf-e17e-11f1-9e74-d4775601000f-14b",
+  "fen": "1r1q1rk1/p1p1npp1/2Bp3p/PPn1pb2/8/2P1P1PP/3PN1K1/RNBQ3R b - - 4 14",
+  "solution": [
+   "e7c6"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-16",
+  "link": "https://www.chess.com/game/live/46b98cbf-e17e-11f1-9e74-d4775601000f",
+  "played": "Bd7",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-ba0f402b-e016-11f1-9e74-d4775601000f-5b",
+  "fen": "r1bqk1nr/ppp2ppp/2n5/2bPp1N1/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 5",
+  "solution": [
+   "d8g5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-14",
+  "link": "https://www.chess.com/game/live/ba0f402b-e016-11f1-9e74-d4775601000f",
+  "played": "Na5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-ba0f402b-e016-11f1-9e74-d4775601000f-4b",
+  "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4",
+  "solution": [
+   "d8g5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-14",
+  "link": "https://www.chess.com/game/live/ba0f402b-e016-11f1-9e74-d4775601000f",
+  "played": "d5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-5711b5f9-de7e-11f1-8d3b-d5b1b401000f-29b",
+  "fen": "r7/ppkbRB2/n2q1B1p/3p1N2/6r1/P7/1PP3P1/2K2R2 b - - 4 29",
+  "solution": [
+   "d6f6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-12",
+  "link": "https://www.chess.com/game/live/5711b5f9-de7e-11f1-8d3b-d5b1b401000f",
+  "played": "Qc5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2f314df0-de7b-11f1-8db1-a05fa501000f-9w",
+  "fen": "r2qkbnr/ppp1pppp/8/5b2/1n1PNB1N/8/PPP2PPP/R2QKB1R w KQkq - 1 9",
+  "solution": [
+   "h4f5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-12",
+  "link": "https://www.chess.com/game/live/2f314df0-de7b-11f1-8db1-a05fa501000f",
+  "played": "f3",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-2e8cf4de-de77-11f1-a6c9-d4fc8201000f-28w",
+  "fen": "4Q3/pp3Rpk/7p/4N3/1P1q4/P7/6PP/R6K w - - 0 28",
+  "solution": [
+   "f7g7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-12",
+  "link": "https://www.chess.com/game/live/2e8cf4de-de77-11f1-a6c9-d4fc8201000f",
+  "played": "Ng6",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-ce24a7fb-dceb-11f1-92fe-4aedab01000f-52b",
+  "fen": "8/2p5/7p/8/1pkr3P/5K1Q/8/8 b - - 1 52",
+  "solution": [
+   "d4d3",
+   "f3e2",
+   "d3h3"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-10",
+  "link": "https://www.chess.com/game/live/ce24a7fb-dceb-11f1-92fe-4aedab01000f",
+  "played": "b3",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-9ae31d3f-dce6-11f1-9d74-5e8a5d01000f-32w",
+  "fen": "5r2/1pp3k1/2n3p1/r5pp/p2N3P/P2R4/2P3K1/5R2 w - - 0 32",
+  "solution": [
+   "d4e6",
+   "g7h7",
+   "d3d7",
+   "c6e7",
+   "d7e7"
+  ],
+  "theme": "fork",
+  "date": "2026-11-10",
+  "link": "https://www.chess.com/game/live/9ae31d3f-dce6-11f1-9d74-5e8a5d01000f",
+  "played": "Nxc6",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-841d54c1-dcb2-11f1-92fe-4aedab01000f-31b",
+  "fen": "8/2p2k2/1p1p1BR1/p4r2/3q4/1r1p1P2/1P6/R3N2K b - - 2 31",
+  "solution": [
+   "f5h5",
+   "h1g2",
+   "b3b2",
+   "e1c2",
+   "b2c2"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-10",
+  "link": "https://www.chess.com/game/live/841d54c1-dcb2-11f1-92fe-4aedab01000f",
+  "played": "Kxg6",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a36aca0c-dbee-11f1-bbcf-ce32d001000f-37b",
+  "fen": "3k2R1/8/6P1/3bP3/8/1p6/6r1/2K5 b - - 3 37",
+  "solution": [
+   "d5g8"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-09",
+  "link": "https://www.chess.com/game/live/a36aca0c-dbee-11f1-bbcf-ce32d001000f",
+  "played": "Ke7",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-98deb9f9-dc25-11f1-8cee-4cc05b01000f-31b",
+  "fen": "2kr3r/b1p5/p4q2/1p1N4/3n4/6Q1/PB4BP/4R1K1 b - - 0 31",
+  "solution": [
+   "d4e2",
+   "g1h1",
+   "e2g3"
+  ],
+  "theme": "mateIn2",
+  "date": "2026-11-09",
+  "link": "https://www.chess.com/game/live/98deb9f9-dc25-11f1-8cee-4cc05b01000f",
+  "played": "Qf5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1d1f35a0-dc1e-11f1-834e-d2215a01000f-13w",
+  "fen": "r3kbnr/1pp4p/p1n1qp2/1B1N1p2/2PPp3/P3P1B1/1P3PPP/R2QK2R w KQkq - 0 13",
+  "solution": [
+   "d5c7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-09",
+  "link": "https://www.chess.com/game/live/1d1f35a0-dc1e-11f1-834e-d2215a01000f",
+  "played": "Ba4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1d1f35a0-dc1e-11f1-834e-d2215a01000f-12w",
+  "fen": "r3kbnr/ppp4p/2n1qp2/1B1N1p2/3Pp3/P3P1B1/1PP2PPP/R2QK2R w KQkq - 1 12",
+  "solution": [
+   "d5c7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-09",
+  "link": "https://www.chess.com/game/live/1d1f35a0-dc1e-11f1-834e-d2215a01000f",
+  "played": "c4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-d76dca23-da3e-11f1-92fe-4aedab01000f-8b",
+  "fen": "r1b1k1nr/pppp3p/2n5/2b1ppq1/2BP4/5Q2/PPP2PPP/RNB1K2R b KQkq - 0 8",
+  "solution": [
+   "g5c1"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/d76dca23-da3e-11f1-92fe-4aedab01000f",
+  "played": "d6",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-d76dca23-da3e-11f1-92fe-4aedab01000f-3b",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/4p1N1/4P3/8/PPPP1PPP/RNBQKB1R b KQkq - 3 3",
+  "solution": [
+   "d8g5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/d76dca23-da3e-11f1-92fe-4aedab01000f",
+  "played": "Bc5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-9c10d711-da3f-11f1-9d74-5e8a5d01000f-56w",
+  "fen": "8/5k2/6R1/6K1/2r3P1/8/8/8 w - - 1 56",
+  "solution": [
+   "g5h6",
+   "c4c2",
+   "g6g7",
+   "f7f8",
+   "g4g5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/9c10d711-da3f-11f1-9d74-5e8a5d01000f",
+  "played": "Kf5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-9c10d711-da3f-11f1-9d74-5e8a5d01000f-41w",
+  "fen": "5rk1/7p/2p2Rp1/4Q3/8/7P/6PK/3q4 w - - 11 41",
+  "solution": [
+   "e5e6",
+   "g8g7",
+   "e6e7",
+   "g7h6",
+   "e7f8"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/9c10d711-da3f-11f1-9d74-5e8a5d01000f",
+  "played": "Rxc6",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-7a5f9ebf-da58-11f1-aaf4-8b40db01000f-19w",
+  "fen": "1rbq1rk1/5p2/ppnp1p1p/8/1P1P1Q2/P2B1N2/2P2PPP/R4RK1 w - - 0 19",
+  "solution": [
+   "f4h6",
+   "f6f5",
+   "f3g5",
+   "d8g5",
+   "h6g5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/7a5f9ebf-da58-11f1-aaf4-8b40db01000f",
+  "played": "Qe4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-7a5f9ebf-da58-11f1-aaf4-8b40db01000f-10w",
+  "fen": "r1bq1rk1/ppp2ppp/2nb1n2/3pp3/1P1P1B2/P1NBPN2/2P2PPP/R2Q1RK1 w - - 0 10",
+  "solution": [
+   "d4e5"
+  ],
+  "theme": "fork",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/7a5f9ebf-da58-11f1-aaf4-8b40db01000f",
+  "played": "Bg3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-74673081-da59-11f1-9d74-5e8a5d01000f-11b",
+  "fen": "r1bqk2r/1pp1n1pp/2np4/2b1p3/1P2p3/2N2N2/2PPBPPP/1RBQ1RK1 b kq - 0 11",
+  "solution": [
+   "e4f3"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/74673081-da59-11f1-9d74-5e8a5d01000f",
+  "played": "Bb6",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-74673081-da59-11f1-9d74-5e8a5d01000f-10b",
+  "fen": "r1bqk2r/1pp1n1pp/2np4/p1b1p3/1P2p3/P1N2N2/2PPBPPP/1RBQ1RK1 b kq - 0 10",
+  "solution": [
+   "e4f3"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-07",
+  "link": "https://www.chess.com/game/live/74673081-da59-11f1-9d74-5e8a5d01000f",
+  "played": "axb4",
+  "result": "draw",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-bc00bcc5-da11-11f1-bd49-1bd06801000f-29w",
+  "fen": "1n1q1k2/4bppB/r1p5/pp4N1/P2P1P2/8/2Q2P1P/4R1K1 w - - 2 29",
+  "solution": [
+   "g5f7"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-06",
+  "link": "https://www.chess.com/game/live/bc00bcc5-da11-11f1-bd49-1bd06801000f",
+  "played": "Qf5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-bc00bcc5-da11-11f1-bd49-1bd06801000f-22w",
+  "fen": "1n1qr1k1/rp3ppp/b1pb4/p1N5/P2PBp2/5N2/2Q2PPP/1R2R1K1 w - - 1 22",
+  "solution": [
+   "e4h7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-06",
+  "link": "https://www.chess.com/game/live/bc00bcc5-da11-11f1-bd49-1bd06801000f",
+  "played": "g3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-9a26a1c5-da14-11f1-834e-d2215a01000f-14w",
+  "fen": "r2qk2r/2pn1ppp/p7/1Bb1P3/8/P1N1PQ2/1P2KPPP/R6R w kq - 0 14",
+  "solution": [
+   "b5d7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-06",
+  "link": "https://www.chess.com/game/live/9a26a1c5-da14-11f1-834e-d2215a01000f",
+  "played": "Ba4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-483b3cf7-d9d1-11f1-8145-1e4ab101000f-46b",
+  "fen": "8/pkpRQ3/1p2P3/8/1KP5/1P2q3/P5r1/8 b - - 9 46",
+  "solution": [
+   "e3e1",
+   "d7d2",
+   "e1d2",
+   "b4a3",
+   "d2a5"
+  ],
+  "theme": "mateIn3",
+  "date": "2026-11-06",
+  "link": "https://www.chess.com/game/live/483b3cf7-d9d1-11f1-8145-1e4ab101000f",
+  "played": "Rxa2",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-483b3cf7-d9d1-11f1-8145-1e4ab101000f-38b",
+  "fen": "2k5/p1p1n3/1p2P3/4q3/2P1P3/1P1r4/P1K2QP1/3R4 b - - 1 38",
+  "solution": [
+   "e5c3",
+   "c2b1",
+   "d3d1"
+  ],
+  "theme": "mateIn2",
+  "date": "2026-11-06",
+  "link": "https://www.chess.com/game/live/483b3cf7-d9d1-11f1-8145-1e4ab101000f",
+  "played": "Rg3",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-483b3cf7-d9d1-11f1-8145-1e4ab101000f-36b",
+  "fen": "2k5/p1p1N3/1p2P1n1/4n1q1/2P1P3/1P1r2B1/P1K2QP1/4R3 b - - 3 36",
+  "solution": [
+   "g5e7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-06",
+  "link": "https://www.chess.com/game/live/483b3cf7-d9d1-11f1-8145-1e4ab101000f",
+  "played": "Nxe7",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-483b3cf7-d9d1-11f1-8145-1e4ab101000f-22b",
+  "fen": "2k4r/ppp5/3bN1n1/n3p3/q1PpP3/1P1P2B1/P2QNPP1/2KR4 b - - 0 22",
+  "solution": [
+   "a5b3",
+   "c1b1",
+   "b3d2",
+   "d1d2",
+   "h8h1"
+  ],
+  "theme": "fork",
+  "date": "2026-11-06",
+  "link": "https://www.chess.com/game/live/483b3cf7-d9d1-11f1-8145-1e4ab101000f",
+  "played": "Qa3+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-d0c7df60-d8f6-11f1-a0bc-c09d0b01000f-35w",
+  "fen": "1k1r2r1/2p5/Bp6/7n/3p1P2/3Q1K2/P7/8 w - - 2 35",
+  "solution": [
+   "d3e4",
+   "g8g3",
+   "f3f2",
+   "c7c6",
+   "e4c6"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-05",
+  "link": "https://www.chess.com/game/live/d0c7df60-d8f6-11f1-a0bc-c09d0b01000f",
+  "played": "f5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1dfa5c61-d8f5-11f1-be6c-6cec1d01000f-11w",
+  "fen": "r1bqk2r/p1p2ppp/4pB2/3p4/1b6/3nPN2/PP1N1PPP/R2QKB1R w KQkq - 1 11",
+  "solution": [
+   "f1d3"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-05",
+  "link": "https://www.chess.com/game/live/1dfa5c61-d8f5-11f1-be6c-6cec1d01000f",
+  "played": "Ke2",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-c5cbfb9a-d832-11f1-a833-32aa9601000f-13b",
+  "fen": "r4r1k/ppp1qp1p/3p2p1/2b1p1B1/2BnP1NP/3P1Q2/PPP2PP1/R3K2R b KQ - 2 13",
+  "solution": [
+   "d4f3"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/c5cbfb9a-d832-11f1-a833-32aa9601000f",
+  "played": "Qd7",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-278b2522-d836-11f1-a833-32aa9601000f-7w",
+  "fen": "rn1qk2r/ppp1p2p/5p1n/3p1b2/3P4/4P3/PPP2PPP/RN1QKBNR w KQkq - 0 7",
+  "solution": [
+   "d1h5",
+   "f5g6",
+   "h5h6"
+  ],
+  "theme": "fork",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/278b2522-d836-11f1-a833-32aa9601000f",
+  "played": "Nf3",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-278b2522-d836-11f1-a833-32aa9601000f-38w",
+  "fen": "8/p4k1p/1q3p1Q/5Nr1/8/P2B2P1/1P3P1P/3R2K1 w - - 9 38",
+  "solution": [
+   "h6h7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/278b2522-d836-11f1-a833-32aa9601000f",
+  "played": "Qg7+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-278b2522-d836-11f1-a833-32aa9601000f-26w",
+  "fen": "3q4/p6p/2Q2p1n/1B3k1n/3p2r1/P4NP1/1P3P1P/2R3K1 w - - 5 26",
+  "solution": [
+   "b5d3",
+   "g4e4",
+   "c6e4"
+  ],
+  "theme": "mateIn2",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/278b2522-d836-11f1-a833-32aa9601000f",
+  "played": "Qc5+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-278b2522-d836-11f1-a833-32aa9601000f-19w",
+  "fen": "r2qk1r1/pp5p/5p1n/7n/2Bpb2N/P5P1/1P3P1P/2RQ1RK1 w q - 0 19",
+  "solution": [
+   "d1h5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/278b2522-d836-11f1-a833-32aa9601000f",
+  "played": "Qe1",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-278b2522-d836-11f1-a833-32aa9601000f-18w",
+  "fen": "r2qk1r1/pp5p/5p1n/4p2n/2Bpb2N/P1P3P1/1P3P1P/2RQ1RK1 w q - 0 18",
+  "solution": [
+   "d1h5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/278b2522-d836-11f1-a833-32aa9601000f",
+  "played": "cxd4",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-278b2522-d836-11f1-a833-32aa9601000f-17w",
+  "fen": "r2qk1r1/pp5p/5p1n/2p1p2n/2BPb2N/P5P1/1PP2P1P/2RQ1RK1 w q - 0 17",
+  "solution": [
+   "d1h5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/278b2522-d836-11f1-a833-32aa9601000f",
+  "played": "c3",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-0c2f17c9-d897-11f1-a0bc-c09d0b01000f-16w",
+  "fen": "r3k2r/p4pbp/2p4p/3N2q1/Q3P3/2P5/PP3PPP/2KR3R w kq - 1 16",
+  "solution": [
+   "f2f4",
+   "e8g8",
+   "f4g5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
+  "played": "Kc2",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-0c2f17c9-d897-11f1-a0bc-c09d0b01000f-15w",
+  "fen": "r3k2r/p4pbp/2p4p/3Nq3/Q3P3/8/PPP2PPP/2KR3R w kq - 2 15",
+  "solution": [
+   "a4c6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
+  "played": "c3",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-0c2f17c9-d897-11f1-a0bc-c09d0b01000f-13w",
+  "fen": "r3k2r/pp3pbp/2Nq3p/3N4/3QP3/8/PPP2PPP/R3K2R w KQkq - 1 13",
+  "solution": [
+   "d4g7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-04",
+  "link": "https://www.chess.com/game/live/0c2f17c9-d897-11f1-a0bc-c09d0b01000f",
+  "played": "Qa4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-fe9b22d2-d763-11f1-bc99-11dfea01000f-15b",
+  "fen": "2kr1b1r/ppp2pp1/2nq1n2/5bP1/3P4/1N6/PP2B1PP/R1BQ1RK1 b - - 0 15",
+  "solution": [
+   "d6h2",
+   "g1f2",
+   "f6e4",
+   "f2e3",
+   "h2g3"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/fe9b22d2-d763-11f1-bc99-11dfea01000f",
+  "played": "Ne4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-f6376bea-d73d-11f1-84bd-2fe6da01000f-11w",
+  "fen": "r2qkb1r/pp2pppp/8/2pp4/3P1B2/P1P1PQ2/n1PK1PPP/3R1B1R w kq - 0 11",
+  "solution": [
+   "f1b5",
+   "d8d7",
+   "b5d7"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/f6376bea-d73d-11f1-84bd-2fe6da01000f",
+  "played": "Ra1",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-a1155cdb-d73b-11f1-9e10-24852401000f-18w",
+  "fen": "rn2k2r/ppp1p3/3q4/3p1p2/5Pp1/2PB2P1/P1P3P1/R2Q1RK1 w kq - 2 18",
+  "solution": [
+   "d3f5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/a1155cdb-d73b-11f1-9e10-24852401000f",
+  "played": "Kf2",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-7c06c9e7-d749-11f1-bf8b-9d324101000f-8b",
+  "fen": "rnb1k2r/pp3ppp/4pn2/2bp4/8/2N1P3/PqP1QPPP/2BRKBNR b Kkq - 3 8",
+  "solution": [
+   "b2c3"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/7c06c9e7-d749-11f1-bf8b-9d324101000f",
+  "played": "Qb6",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-5201b453-d743-11f1-8957-15977101000f-48b",
+  "fen": "8/7p/8/4N3/4K1k1/7b/4P2P/6b1 b - - 9 48",
+  "solution": [
+   "g4h5"
+  ],
+  "theme": "advantage",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/5201b453-d743-11f1-8957-15977101000f",
+  "played": "Kg5",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-5201b453-d743-11f1-8957-15977101000f-41b",
+  "fen": "8/7p/5k1b/1K3b2/3N1P2/2r4B/4P2P/2r5 b - - 3 41",
+  "solution": [
+   "c1b1",
+   "b5a4",
+   "f5c2",
+   "d4c2",
+   "c3c2"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/5201b453-d743-11f1-8957-15977101000f",
+  "played": "Rb3+",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-5201b453-d743-11f1-8957-15977101000f-25b",
+  "fen": "1r6/3kbp1p/7R/3bp3/8/2KP4/Pr2PPPP/5BNR b - - 1 25",
+  "solution": [
+   "b2a2"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/5201b453-d743-11f1-8957-15977101000f",
+  "played": "e4",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-5201b453-d743-11f1-8957-15977101000f-19b",
+  "fen": "2b4r/1rk1Np1p/2n2n2/3pp3/1b6/3P4/PP2PPPP/2RK1BNR b - - 1 19",
+  "solution": [
+   "b4e7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/5201b453-d743-11f1-8957-15977101000f",
+  "played": "Be6",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-4ff98434-d74a-11f1-9b77-03eb4701000f-11w",
+  "fen": "r3k1nr/ppp2ppp/3bb3/6B1/3q4/2NB4/PPP2PPP/R2Q1RK1 w kq - 0 11",
+  "solution": [
+   "d3b5"
+  ],
+  "theme": "exposedKing",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/4ff98434-d74a-11f1-9b77-03eb4701000f",
+  "played": "Re1",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-4ff98434-d74a-11f1-9b77-03eb4701000f-10w",
+  "fen": "r3k1nr/ppp2ppp/3bb3/3q2B1/3n4/2NB1N2/PPP2PPP/R2Q1RK1 w kq - 0 10",
+  "solution": [
+   "c3d5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-03",
+  "link": "https://www.chess.com/game/live/4ff98434-d74a-11f1-9b77-03eb4701000f",
+  "played": "Nxd4",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1eae9e06-d66f-11f1-9b77-03eb4701000f-13b",
+  "fen": "r3kb1r/1bp2ppp/p7/4Pn2/3P1P2/1P1K4/P5PP/RNB3NR b kq - 2 13",
+  "solution": [
+   "b7g2"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-02",
+  "link": "https://www.chess.com/game/live/1eae9e06-d66f-11f1-9b77-03eb4701000f",
+  "played": "Be7",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1eae9e06-d66f-11f1-9b77-03eb4701000f-12b",
+  "fen": "r3kb1r/1bp1nppp/p7/4P3/3P1P2/1P6/P3K1PP/RNB3NR b kq - 0 12",
+  "solution": [
+   "b7g2"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-02",
+  "link": "https://www.chess.com/game/live/1eae9e06-d66f-11f1-9b77-03eb4701000f",
+  "played": "Nf5",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-41947cd4-d61a-11f1-bf8b-9d324101000f-11w",
+  "fen": "rnbqk1n1/ppp2p2/6p1/4p1p1/3P3r/2P2P2/P1P4P/R1BQKBR1 w Qq - 0 11",
+  "solution": [
+   "c1g5",
+   "d8d6",
+   "g5h4"
+  ],
+  "theme": "fork",
+  "date": "2026-11-01",
+  "link": "https://www.chess.com/game/live/41947cd4-d61a-11f1-bf8b-9d324101000f",
+  "played": "Qd2",
+  "result": "win",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1ea4e1a2-d617-11f1-bf8b-9d324101000f-15b",
+  "fen": "r1b1r1k1/p1pq1p1N/1p1p2p1/nN1Pp3/4P3/3BP1P1/PPP4P/R4RK1 b - - 0 15",
+  "solution": [
+   "g8h7"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-01",
+  "link": "https://www.chess.com/game/live/1ea4e1a2-d617-11f1-bf8b-9d324101000f",
+  "played": "Kh8",
+  "result": "loss",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "AG-1ea4e1a2-d617-11f1-bf8b-9d324101000f-13b",
+  "fen": "r1b1r1k1/p1pq1ppp/1p1p1n2/nN1Pp1NQ/4P3/3BP1P1/PPP4P/R4RK1 b - - 3 13",
+  "solution": [
+   "f6h5"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-11-01",
+  "link": "https://www.chess.com/game/live/1ea4e1a2-d617-11f1-bf8b-9d324101000f",
+  "played": "g6",
+  "result": "loss",
+  "added": "2026-12-23"
+ }
+]
