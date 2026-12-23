@@ -43,12 +43,12 @@ MATE = 10000
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for attempt in range(4):
+    for attempt in range(6):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except Exception as e:  # rate limit / network blip
-            if attempt == 3:
+            if attempt == 5:
                 raise
             print(f"retry {url}: {e}", file=sys.stderr)
             time.sleep(2 ** attempt * 5)

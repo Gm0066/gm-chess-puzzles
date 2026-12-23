@@ -1,5 +1,5 @@
-const CACHE = 'gm-puzzles-v8';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'sync.js', 'sync-config.js', 'vendor-supabase.js', 'chess.js', 'puzzles.json', 'my_games.json', 'warmups.json', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'gm-puzzles-v9';
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'sync.js', 'sync-config.js', 'vendor-supabase.js', 'chess.js', 'puzzles.json', 'my_games.json', 'warmups.json', 'games/auto_puzzles.json', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))))); self.clients.claim(); });
 // network first so updates show up, cache as the offline fallback

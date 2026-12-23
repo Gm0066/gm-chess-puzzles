@@ -2,7 +2,7 @@ name: Fetch chess.com games
 
 on:
   schedule:
-    - cron: "0 12 * * *"   # 7 AM Toronto (EST), before the 9 AM session
+    - cron: "0 0,12 * * *"   # every 12 hours: 7 AM and 7 PM Toronto (GitHub often starts late)
   workflow_dispatch: {}
 
 permissions:
@@ -28,6 +28,8 @@ jobs:
           pip install chess
       - name: Fetch and analyse games
         run: python tools/fetch_games.py --engine /usr/games/stockfish
+      - name: Turn new mistakes into puzzles
+        run: python tools/make_puzzles.py --engine /usr/games/stockfish
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"

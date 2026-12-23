@@ -1,7 +1,7 @@
 import { Chess } from './chess.js';
 import { syncConfigured, initSync, signInOrUp, setPassword, signOut, scheduleSync, syncNow, getStatus, linkErrorInUrl } from './sync.js';
 
-const VERSION = '2026-12-17.2';
+const VERSION = '2026-12-23.1';
 
 // ---------- constants from the spec ----------
 const SESSION_SECS = 600, WARM_END = 60, PUZZLE_END = 480, MAX_PUZZLES = 10;
@@ -85,7 +85,7 @@ function normLichess(p) {
 function normMG(p) {
   const color = p.fen.split(' ')[1];
   return { id: p.id, src: 'mine', fen: p.fen, pre: null, line: p.solution, rating: null, themes: [p.theme],
-    tag: p.theme, cat: catOf([p.theme]), color, mine: true };
+    tag: p.theme, cat: catOf([p.theme]), color, mine: true, auto: p.id.startsWith('AG-'), date: p.date || '', link: p.link };
 }
 const isMate = (p) => p.themes.some((t) => /^mateIn\d$/.test(t)) || (p.src === 'mine' && /^mateIn/.test(p.tag));
 const ruleFor = (p) => RULES[p.tag] || 'Checks, captures and threats first.';
@@ -96,8 +96,11 @@ function pickPuzzles(n) {
   // 1. repeats that are due
   Object.entries(S.repeats).filter(([, r]) => r.due <= t).sort((a, b) => a[1].due.localeCompare(b[1].due))
     .forEach(([id]) => { if (BYID[id] && out.length < n - 1) { out.push(BYID[id]); seen.add(id); } });
-  // 2. today's puzzle from my games (rotation until learned)
-  for (let i = 0; i < MG.length; i++) {
+  // 2. today's puzzle from my games: the newest auto-made one not yet learned, else rotation until learned
+  const fresh = MG.filter((p) => p.auto && !S.mg.learned.includes(p.id) && !S.repeats[p.id] && !seen.has(p.id) && !(S.mg.run[p.id] > 0))
+    .sort((a, b) => b.date.localeCompare(a.date))[0];
+  if (fresh) { out.splice(0, 0, fresh); seen.add(fresh.id); }
+  else for (let i = 0; i < MG.length; i++) {
     const p = MG[(S.mg.next + i) % MG.length];
     if (!S.mg.learned.includes(p.id) && !seen.has(p.id)) { out.splice(0, 0, p); seen.add(p.id); S.mg.next = (MG.indexOf(p) + 1) % MG.length; break; }
   }
@@ -675,7 +678,9 @@ async function init() {
   bind();
   try {
     const [pz, mg, cw] = await Promise.all(['puzzles.json', 'my_games.json', 'warmups.json'].map((f) => fetch(f).then((r) => r.json())));
-    POOL = pz.map(normLichess); MG = mg.map(normMG); CW = cw;
+    // puzzles made automatically from new chess.com games (refreshed every 12 hours); optional
+    const ag = await fetch('games/auto_puzzles.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    POOL = pz.map(normLichess); MG = [...mg, ...ag].map(normMG); CW = cw;
     for (const p of [...POOL, ...MG]) BYID[p.id] = p;
   } catch (e) { toast('Could not load puzzles', 5000); }
   show('home');
