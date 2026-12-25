@@ -1,5 +1,70 @@
 [
  {
+  "id": "AG-3be387d1-0044-11f2-85d9-c8405601000f-47w",
+  "fen": "8/2P5/1K1kb3/5p2/8/2B1P3/8/8 w - - 1 47",
+  "solution": [
+   "b6b7"
+  ],
+  "theme": "advantage",
+  "date": "2026-12-25",
+  "link": "https://www.chess.com/game/live/3be387d1-0044-11f2-85d9-c8405601000f",
+  "played": "Bb4+",
+  "result": "win",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "AG-3be387d1-0044-11f2-85d9-c8405601000f-41w",
+  "fen": "8/8/4k3/2PbPp2/2K5/2B1P3/8/8 w - - 5 41",
+  "solution": [
+   "c4b5"
+  ],
+  "theme": "advantage",
+  "date": "2026-12-25",
+  "link": "https://www.chess.com/game/live/3be387d1-0044-11f2-85d9-c8405601000f",
+  "played": "Kb4",
+  "result": "win",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "AG-3be387d1-0044-11f2-85d9-c8405601000f-21w",
+  "fen": "2b1kb2/8/p1nr4/2N2p2/1p4rp/4PN2/PPP1KPPB/R5R1 w - - 0 21",
+  "solution": [
+   "h2d6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-25",
+  "link": "https://www.chess.com/game/live/3be387d1-0044-11f2-85d9-c8405601000f",
+  "played": "Rad1",
+  "result": "win",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "AG-3be387d1-0044-11f2-85d9-c8405601000f-20w",
+  "fen": "2b1kb2/8/p1nr1p2/2p5/Np4rp/4PN2/PPP1KPPB/R5R1 w - - 2 20",
+  "solution": [
+   "h2d6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-25",
+  "link": "https://www.chess.com/game/live/3be387d1-0044-11f2-85d9-c8405601000f",
+  "played": "Nxc5",
+  "result": "win",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "AG-3be387d1-0044-11f2-85d9-c8405601000f-12w",
+  "fen": "1nb1kbr1/r5p1/p4p2/1pp4p/8/2N1P1B1/PPP2PPP/R2K2NR w - - 0 12",
+  "solution": [
+   "g3b8"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-25",
+  "link": "https://www.chess.com/game/live/3be387d1-0044-11f2-85d9-c8405601000f",
+  "played": "Nf3",
+  "result": "win",
+  "added": "2026-12-25"
+ },
+ {
   "id": "AG-4befa46f-fb5e-11f1-97c4-5a9c4001000f-29b",
   "fen": "6k1/p4pp1/7p/2b5/6n1/6PP/P1q2PK1/4QR2 b - - 0 29",
   "solution": [
