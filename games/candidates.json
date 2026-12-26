@@ -142,6 +142,7 @@
   "9814d468-f5df-11f1-9337-ac181801000f",
   "98ca147b-d811-11f1-923d-e43e0a01000f",
   "98deb9f9-dc25-11f1-8cee-4cc05b01000f",
+  "98df9d34-00a2-11f2-abce-4e823d01000f",
   "9a26a1c5-da14-11f1-834e-d2215a01000f",
   "9ae31d3f-dce6-11f1-9d74-5e8a5d01000f",
   "9c10d711-da3f-11f1-9d74-5e8a5d01000f",
@@ -23345,7 +23346,71 @@
    "eval_after_cp": -576,
    "drop_cp": 212,
    "status": "skipped"
+  },
+  {
+   "game": "98df9d34-00a2-11f2-abce-4e823d01000f",
+   "link": "https://www.chess.com/game/live/98df9d34-00a2-11f2-abce-4e823d01000f",
+   "date": "2026.12.25",
+   "color": "black",
+   "opponent": "Bignic2000",
+   "result": "win",
+   "move_no": 6,
+   "fen": "r1bqk2r/pp1pbppp/2n1pn2/2p5/2B1P3/2NPBN2/PPP2PPP/R2QK2R b KQkq - 2 6",
+   "played": "O-O",
+   "best": "d5",
+   "best_uci": [
+    "d7d5",
+    "c4b5",
+    "d5d4",
+    "e3d2",
+    "d4c3",
+    "b5c6"
+   ],
+   "best_line_san": [
+    "d5",
+    "Bb5",
+    "d4",
+    "Bd2",
+    "dxc3",
+    "Bxc6+"
+   ],
+   "eval_before_cp": 327,
+   "eval_after_cp": 45,
+   "drop_cp": 282,
+   "status": "skipped"
+  },
+  {
+   "game": "98df9d34-00a2-11f2-abce-4e823d01000f",
+   "link": "https://www.chess.com/game/live/98df9d34-00a2-11f2-abce-4e823d01000f",
+   "date": "2026.12.25",
+   "color": "black",
+   "opponent": "Bignic2000",
+   "result": "win",
+   "move_no": 41,
+   "fen": "3r4/Pk4pp/2R1K3/2p5/2Pb3P/8/8/8 b - - 2 41",
+   "played": "Kxa7",
+   "best": "Kxc6",
+   "best_uci": [
+    "b7c6",
+    "a7a8q",
+    "d8a8",
+    "h4h5",
+    "a8a1",
+    "h5h6"
+   ],
+   "best_line_san": [
+    "Kxc6",
+    "a8=Q+",
+    "Rxa8",
+    "h5",
+    "Ra1",
+    "h6"
+   ],
+   "eval_before_cp": 801,
+   "eval_after_cp": 434,
+   "drop_cp": 367,
+   "status": "puzzle"
   }
  ],
- "updated": "2026-12-25T18:04:12Z"
+ "updated": "2026-12-26T03:47:21Z"
 }

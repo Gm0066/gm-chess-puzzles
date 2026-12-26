@@ -1,5 +1,18 @@
 [
  {
+  "id": "AG-98df9d34-00a2-11f2-abce-4e823d01000f-41b",
+  "fen": "3r4/Pk4pp/2R1K3/2p5/2Pb3P/8/8/8 b - - 2 41",
+  "solution": [
+   "b7c6"
+  ],
+  "theme": "hangingPiece",
+  "date": "2026-12-25",
+  "link": "https://www.chess.com/game/live/98df9d34-00a2-11f2-abce-4e823d01000f",
+  "played": "Kxa7",
+  "result": "win",
+  "added": "2026-12-26"
+ },
+ {
   "id": "AG-3be387d1-0044-11f2-85d9-c8405601000f-47w",
   "fen": "8/2P5/1K1kb3/5p2/8/2B1P3/8/8 w - - 1 47",
   "solution": [
